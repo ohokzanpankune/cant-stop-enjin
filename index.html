@@ -1,0 +1,2081 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<meta name="theme-color" content="#141414" />
+<link rel="icon" href="data:," />
+<title>Can't ストップ 円陣ッ!! 公式サイト | 残飯処理パン</title>
+<meta name="description" content="『Can't ストップ 円陣ッ!!』公式サイト。スターティングライトの熱血青春群像劇――あらすじ、キャラクター、漫画（第1巻試し読み）、小説 第一部「まだ知らない世界」、WORLD FORMULAと倉地邸の設定資料を掲載。著・残飯処理パン。" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Can't ストップ 円陣ッ!! 公式サイト" />
+<meta property="og:title" content="Can't ストップ 円陣ッ!! 公式サイト | 残飯処理パン" />
+<meta property="og:description" content="スターティングライトの熱血青春群像劇！ あらすじ・キャラクター・漫画・小説・設定資料を掲載する公式サイト。著・残飯処理パン。" />
+<meta property="og:image" content="assets/settings/trio.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Can't ストップ 円陣ッ!! 公式サイト" />
+<meta name="twitter:description" content="スターティングライトの熱血青春群像劇！ あらすじ・キャラクター・漫画・小説・設定資料を掲載。著・残飯処理パン。" />
+<meta name="twitter:image" content="assets/settings/trio.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --red:#e60012;
+    --red-dark:#b3000e;
+    --yellow:#ffd900;
+    --green:#1f9d55;
+    --yellow-soft:#f3f3f3;
+    --paper:#ffffff;
+    --paper-2:#fffdf4;
+    --sheet:#ffffff;
+    --ink:#141414;
+    --ink-2:#333333;
+    --muted:#6b6b6b;
+    --line:#141414;
+    --yamabuki:#e9a800;
+    --falcon:#1f9d55;
+    --shark:#e60012;
+    --bar:#141414;
+    --bar-ink:#ffffff;
+    --shadow:7px 7px 0 #141414;
+    --shadow-sm:4px 4px 0 #141414;
+    --radius:8px;
+  }
+  *{box-sizing:border-box}
+  [hidden]{display:none !important}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;color:var(--ink);
+    background-color:#f7f7f7;
+    background-image:radial-gradient(rgba(20,20,20,.10) 1.6px, transparent 1.7px);
+    background-size:22px 22px;
+    font-family:"Zen Kaku Gothic New",system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;
+    font-weight:500;
+    line-height:1.75;-webkit-font-smoothing:antialiased;
+  }
+  .serif{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900}
+  button,[role="button"],a.btn,input{ min-height:2.75rem; }
+  a{color:inherit}
+  :focus-visible{outline:3px solid #141414;outline-offset:2px;border-radius:4px}
+  .tbtn:focus-visible{outline-color:#fff}
+
+  /* ---------- top bar ---------- */
+  .topbar{
+    position:sticky;top:0;z-index:40;background:#141414;color:#fff;
+    border-bottom:4px solid #141414;
+  }
+  .topbar-in{
+    max-width:1080px;margin:0 auto;padding:.5rem 1rem;display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;
+  }
+  .topbar .t{font-weight:900;font-size:1rem;letter-spacing:.02em;white-space:nowrap;text-shadow:2px 2px 0 #141414}
+  .topbar nav{margin-left:auto;display:flex;gap:.4rem;flex-wrap:wrap}
+  .topbar nav a{
+    color:#141414;background:#fff;text-decoration:none;font-size:.82rem;font-weight:900;
+    padding:.35rem .75rem;border:2px solid #141414;border-radius:6px;box-shadow:3px 3px 0 rgba(255,255,255,.45);
+    display:inline-flex;align-items:center;min-height:2.4rem;
+  }
+  .topbar nav a:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 rgba(255,255,255,.45)}
+  .topbar nav a:nth-child(3n+1):hover{background:var(--yellow)}
+  .topbar nav a:nth-child(3n+2):hover{background:var(--green);color:#fff}
+  .topbar nav a:nth-child(3n):hover{background:var(--red);color:#fff}
+
+  /* ---------- top bar 開閉（メニューボタン） ---------- */
+  .brand{order:0}
+  .topbar nav{order:1}
+  .menu-btn{
+    order:2;margin-left:.5rem;
+    color:#141414;background:#fff;font-family:inherit;font-size:.82rem;font-weight:900;
+    padding:.35rem .75rem;border:2px solid #141414;border-radius:6px;box-shadow:3px 3px 0 rgba(255,255,255,.45);
+    display:inline-flex;align-items:center;gap:.35rem;min-height:2.75rem;cursor:pointer;white-space:nowrap;
+  }
+  .menu-btn:hover{background:var(--yellow)}
+  .menu-btn:focus-visible{outline-color:#fff}
+  .menu-btn .arr{display:inline-block;font-size:.7rem;line-height:1;transition:transform .2s ease}
+  .menu-btn[aria-expanded="true"] .arr{transform:rotate(180deg)}
+  @media (prefers-reduced-motion: reduce){ .menu-btn .arr{transition:none} }
+  /* スマホ：初期状態は閉（ロゴ＋メニューボタンだけ）。開くとボタン群が下に展開 */
+  @media (max-width:720px){
+    .menu-btn{margin-left:auto}
+    .topbar nav{display:none;width:100%;margin-left:0}
+    .topbar.menu-open nav{display:flex}
+  }
+  /* PC：ボタンで閉じられる */
+  @media (min-width:721px){
+    .topbar.menu-closed nav{display:none}
+  }
+
+  .wrap{max-width:1080px;margin:0 auto;padding:0 1rem}
+
+  /* ---------- hero / magazine cover ---------- */
+  .hero{padding:2.2rem 0 1.6rem}
+  .cover{
+    background:
+      repeating-linear-gradient(-45deg, rgba(20,20,20,.045) 0 14px, rgba(20,20,20,0) 14px 28px),
+      linear-gradient(160deg,#ffffff 0%, #ffffff 55%, #f1f1f1 100%);
+    border:4px solid #141414;border-radius:10px;
+    box-shadow:10px 10px 0 #141414;
+    padding:clamp(1.4rem,4.5vw,2.6rem);position:relative;overflow:hidden;
+  }
+  .cover-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(1.2rem,3.5vw,2.4rem);align-items:center}
+  @media (max-width:820px){ .cover-grid{grid-template-columns:1fr} }
+  .lights{display:flex;gap:.55rem;margin-bottom:1rem}
+  .lights span{width:16px;height:16px;border-radius:50%;border:2.5px solid #141414;box-shadow:2px 2px 0 rgba(20,20,20,.55)}
+  .lights .y{background:#ffcf00}.lights .g{background:#1fbf5f}.lights .r{background:var(--red)}
+  h1.title{
+    font-weight:900;
+    font-size:clamp(2.3rem,7.4vw,4.2rem);line-height:1.22;margin:.95rem 0 .4rem;letter-spacing:.01em;
+    color:#fff;
+    -webkit-text-stroke:2px #141414;
+    text-shadow:3px 3px 0 var(--red), 6px 6px 0 #141414;
+  }
+  h1.title .ex{color:var(--red);-webkit-text-stroke:2px #141414}
+  .author{margin:1rem 0 0;font-size:1rem;color:var(--ink);font-weight:700}
+  .author b{font-size:1.15rem;font-weight:900}
+  section[id],#manga-reader{scroll-margin-top:4.75rem}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:1rem 1.2rem;margin-top:1.7rem;align-items:flex-start}
+  .hero-act{display:flex;flex-direction:column;align-items:flex-start;gap:.3rem}
+  .hero-act-label{font-weight:900;font-size:.88rem;letter-spacing:.06em;color:var(--ink);line-height:1.3;padding-left:.15rem}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.5rem;text-decoration:none;
+    font-weight:900;font-size:1rem;border-radius:8px;padding:.7rem 1.4rem;border:3px solid #141414;
+    box-shadow:var(--shadow-sm);cursor:pointer;background:#fff;color:var(--ink);font-family:inherit;
+    transition:transform .08s ease, box-shadow .08s ease;
+  }
+  .btn:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 #141414}
+  .btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 #141414}
+  .btn.primary{background:#141414;color:#fff;font-size:1.08rem}
+  .btn.gold{background:var(--yellow);color:#141414}
+  .btn[aria-disabled="true"]{opacity:.55;cursor:not-allowed}
+  .cover-art{position:relative;line-height:0}
+  .art-frame{position:relative;line-height:0}
+  .cover-art img{
+    width:100%;height:auto;display:block;border:4px solid #141414;border-radius:8px;box-shadow:var(--shadow);
+    aspect-ratio:4/4.6;object-fit:cover;object-position:50% 15%;
+  }
+  @media (max-width:820px){ .cover-art img{aspect-ratio:16/10;object-position:50% 20%} }
+  .cap-row{display:flex;align-items:center;justify-content:center;margin-top:1rem}
+  .burst{
+    position:relative;flex:0 0 auto;width:138px;height:138px;
+    display:flex;align-items:center;justify-content:center;text-align:center;
+    background:var(--green);color:#fff;font-weight:900;font-size:.8rem;line-height:1.32;
+    clip-path:polygon(50% 0%,59% 12%,72% 5%,76% 19%,90% 15%,89% 30%,100% 33%,94% 46%,100% 57%,88% 62%,90% 76%,76% 76%,74% 90%,61% 84%,52% 97%,42% 86%,28% 92%,26% 77%,11% 79%,13% 64%,2% 55%,11% 45%,4% 32%,18% 29%,21% 14%,35% 19%);
+    transform:rotate(-8deg);
+    filter:drop-shadow(3px 3px 0 #141414);
+    padding:.5rem;
+  }
+  .burst small{font-size:.66rem;letter-spacing:.02em}
+  @media (max-width:480px){ .burst{width:118px;height:118px;font-size:.7rem} .burst small{font-size:.6rem} }
+
+  /* ---------- sections ---------- */
+  section{padding:2.6rem 0 .4rem}
+  .sec-head{
+    display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+    background:#141414;border:3px solid #141414;border-radius:8px;box-shadow:var(--shadow-sm);
+    padding:.55rem 1.1rem;margin-bottom:1.4rem;transform:rotate(-.6deg);
+  }
+  main > section:nth-of-type(3n+1) .sec-head{background:var(--yellow)}
+  main > section:nth-of-type(3n+2) .sec-head{background:var(--green)}
+  main > section:nth-of-type(3n) .sec-head{background:var(--red)}
+  .sec-head h2{font-size:clamp(1.45rem,4.5vw,2rem);margin:0;font-weight:900;color:#fff;text-shadow:2px 2px 0 #141414;letter-spacing:.03em}
+  main > section:nth-of-type(3n+1) .sec-head h2{color:#141414;text-shadow:2px 2px 0 rgba(255,255,255,.65)}
+  .sec-head .en{font-family:"Archivo Black",sans-serif;font-size:.72rem;letter-spacing:.18em;color:var(--yellow);font-weight:400}
+  main > section:nth-of-type(3n+1) .sec-head .en{color:#141414}
+  main > section:nth-of-type(3n+2) .sec-head .en{color:#fff}
+  .lead{font-size:1rem;line-height:2;color:var(--ink-2);max-width:46em;font-weight:500}
+  .lead b{color:var(--ink);font-weight:900;background:linear-gradient(transparent 62%, var(--yellow) 62%)}
+  .quote{
+    position:relative;font-weight:900;font-size:clamp(1.15rem,4vw,1.5rem);line-height:1.9;
+    background:#fff;border:3px solid #141414;border-radius:12px;box-shadow:var(--shadow-sm);
+    padding:1rem 1.3rem;margin:1.6rem 0;
+  }
+  .quote::after{
+    content:"";position:absolute;left:44px;bottom:-16px;width:26px;height:26px;background:#fff;
+    border-right:3px solid #141414;border-bottom:3px solid #141414;transform:rotate(45deg) skew(8deg,8deg);
+  }
+  .chars{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;margin-top:1.6rem}
+  .char{
+    background:#fff;border:3px solid #141414;border-radius:8px;padding:1.1rem 1.1rem 1rem;box-shadow:var(--shadow-sm);
+  }
+  .char .dot{width:15px;height:15px;border-radius:50%;border:2.5px solid #141414;margin-bottom:.55rem}
+  .char h3{margin:0 0 .15rem;font-size:1.22rem;font-weight:900}
+  .char .team{font-size:.76rem;font-weight:900;letter-spacing:.06em;color:#fff;background:#141414;display:inline-block;padding:.1rem .55rem;border-radius:4px}
+  .char p{margin:.6rem 0 0;font-size:.9rem;color:var(--ink-2);line-height:1.85}
+  @media (max-width:720px){ .chars{grid-template-columns:1fr} }
+
+  /* ---------- TOC ---------- */
+  .toc{display:grid;grid-template-columns:1fr 1fr;gap:0 2.2rem;list-style:none;margin:0;padding:0;counter-reset:toc}
+  .toc li{border-bottom:2px dotted #141414}
+  .toc button{
+    width:100%;background:none;border:0;cursor:pointer;font-family:inherit;text-align:left;color:var(--ink);
+    display:flex;align-items:baseline;gap:.85rem;padding:.62rem .3rem;font-size:.98rem;font-weight:700;min-height:3rem;
+  }
+  .toc button:hover{background:#f0f0f0}
+  .toc .no{
+    font-weight:900;color:#141414;
+    font-size:.86rem;white-space:nowrap;min-width:4.6em;
+  }
+  .mkdot{
+    display:inline-block;flex:0 0 auto;width:13px;height:13px;border-radius:50%;
+    border:2.5px solid #141414;vertical-align:-2px;
+  }
+  .toc .mkdot{align-self:center}
+  .toc .pg{
+    margin-left:auto;font-size:.8rem;font-weight:900;color:var(--muted);
+    font-variant-numeric:tabular-nums;white-space:nowrap;align-self:center;
+  }
+  .mkdot.gear{background:var(--yellow)}
+  .mkdot.bureki{background:var(--green)}
+  .mkdot.engine{background:var(--red)}
+  .mkdot.none{background:#d9d9d9}
+  .toc li.main-gear .no{color:#a87400}
+  .toc li.main-bureki .no{color:#177245}
+  .toc li.main-engine .no{color:#cc0010}
+  .toc li.main-gear button:hover{background:#fff3b0}
+  .toc li.main-bureki button:hover{background:#dcf5e6}
+  .toc li.main-engine button:hover{background:#ffe0e2}
+  .toc-legend{
+    display:flex;flex-wrap:wrap;gap:.45rem 1rem;margin:0 0 1rem;
+    font-size:.82rem;font-weight:900;color:var(--ink-2);line-height:1.6;
+  }
+  .toc-legend .lg{display:inline-flex;align-items:center;gap:.38rem}
+  .toc .omake-head{
+    grid-column:1/-1;font-weight:900;font-size:1.05rem;
+    padding:1.2rem .3rem .3rem;border-bottom:3px solid #141414;
+  }
+  @media (max-width:720px){ .toc{grid-template-columns:1fr} }
+
+  /* ---------- viewer ---------- */
+  .viewer-shell{
+    background:#141414;border:4px solid #141414;border-radius:12px;padding:clamp(.7rem,2.5vw,1.4rem);
+    box-shadow:8px 8px 0 rgba(20,20,20,.3);
+  }
+  .viewer-status{
+    display:none;color:#141414;background:#fff;border:2.5px solid #fff;border-radius:8px;
+    padding:.7rem 1rem;font-size:.9rem;font-weight:900;line-height:1.7;margin-bottom:.9rem;
+  }
+  .viewer-status.show{display:block}
+  .toolbar{
+    display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;color:var(--bar-ink);margin-bottom:.8rem;
+  }
+  .tbtn{
+    background:#fff;color:#141414;border:2.5px solid #141414;border-radius:8px;font-family:inherit;font-weight:900;font-size:.92rem;cursor:pointer;
+    padding:.5rem 1rem;display:inline-flex;align-items:center;gap:.35rem;box-shadow:3px 3px 0 rgba(255,255,255,.85);
+  }
+  .tbtn:hover:not(:disabled){background:var(--yellow)}
+  .tbtn:disabled{opacity:.35;cursor:not-allowed}
+  .page-ind{display:inline-flex;align-items:center;gap:.45rem;font-weight:900;font-variant-numeric:tabular-nums;color:#fff}
+  .page-ind input{
+    width:4.2em;text-align:center;border-radius:8px;border:2.5px solid #fff;
+    background:#2a2a2a;color:#fff;font:inherit;font-weight:900;padding:.35rem .2rem;
+  }
+  .toolbar .spacer{flex:1}
+  .progress{height:9px;background:rgba(255,255,255,.2);border:2px solid #fff;border-radius:99px;overflow:hidden;margin-bottom:.9rem}
+  .progress i{display:block;height:100%;width:0;background:var(--green);transition:width .25s ease}
+  .sheet-wrap{
+    display:flex;justify-content:center;align-items:flex-start;min-height:280px;
+    background:radial-gradient(ellipse at 50% 0%,rgba(255,255,255,.09),transparent 60%);
+    border-radius:8px;padding:.4rem 0 .2rem;
+  }
+  .sheet{
+    background:var(--sheet);border-radius:3px;box-shadow:0 10px 34px rgba(0,0,0,.5);
+    width:100%;max-width:840px;line-height:0;overflow:hidden;position:relative;
+  }
+  .sheet canvas,.sheet img{display:block;width:100%;height:auto}
+  .sheet iframe{display:block;width:100%;aspect-ratio:210/297;border:0;background:#fff}
+  .sheet.turning{animation:turn .28s ease}
+  @keyframes turn{from{opacity:.25;transform:translateX(-10px)}to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion: reduce){ .sheet.turning{animation:none} html{scroll-behavior:auto} }
+  .sheet .loading{
+    line-height:1.8;color:#5a5344;padding:4.5rem 2.5rem;text-align:center;font-size:.98rem;font-weight:700;
+  }
+  .bottom-nav{display:flex;justify-content:space-between;align-items:center;gap:.6rem;margin-top:.9rem;flex-wrap:wrap}
+  .bottom-nav .chap-now{color:#fff;font-size:.88rem;font-weight:900;opacity:.9}
+  .viewer-help{color:var(--muted);font-size:.85rem;margin-top:.9rem;line-height:1.8;font-weight:700}
+  .dl-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem}
+
+  /* ---------- characters / settings ---------- */
+  .fig{margin:0}
+  .fig img{display:block;width:100%;height:auto;border-radius:8px;border:3px solid #141414;box-shadow:var(--shadow-sm)}
+  .fig figcaption{font-size:.82rem;color:var(--ink-2);font-weight:700;margin-top:.55rem;line-height:1.7}
+  .trio-fig{margin-top:1.4rem}
+  .trio-fig img{aspect-ratio:1160/1536;object-fit:cover;object-position:50% 18%;max-height:560px}
+  @media (min-width:721px){ .trio-fig img{aspect-ratio:16/8.2;object-position:50% 22%} }
+
+  .hcompare{
+    --hb:400px;
+    background:#fff;border:3px solid #141414;border-radius:8px;box-shadow:var(--shadow-sm);
+    padding:1.2rem clamp(.6rem,3vw,1.6rem) 1.1rem;margin-top:1.5rem;
+  }
+  @media (max-width:720px){ .hcompare{--hb:240px} }
+  .hgrid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:clamp(.3rem,2vw,1rem)}
+  .hfig{display:flex;flex-direction:column;align-items:center;margin:0;min-width:0}
+  .hfig .himg{margin-top:auto;width:100%;display:flex;justify-content:center;line-height:0;border-bottom:4px solid #141414}
+  .hfig .himg img{height:calc(var(--hb)*var(--k,1));width:auto;max-width:100%;display:block}
+  .hfig .cm{font-weight:900;font-size:clamp(1.25rem,4.5vw,1.7rem);line-height:1.15;margin-top:.55rem}
+  .hfig .cm small{font-size:.6em;font-weight:900}
+  .hfig .who{font-weight:900;font-size:clamp(.85rem,3.4vw,.98rem);text-align:center}
+
+  .profile{
+    background:#fff;border:3.5px solid #141414;border-radius:10px;
+    box-shadow:var(--shadow);margin-top:1.8rem;overflow:hidden;
+  }
+  .profile .p-head{
+    display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;
+    padding:.85rem 1.2rem;border-bottom:3px solid #141414;background:var(--yellow-soft);
+  }
+  .p-head .chip{
+    font-weight:900;font-size:.8rem;letter-spacing:.06em;color:#fff;border:2.5px solid #141414;border-radius:6px;padding:.22rem .8rem;box-shadow:2.5px 2.5px 0 #141414;
+  }
+  .p-head .code{font-family:"Archivo Black",sans-serif;font-weight:400;letter-spacing:.08em}
+  .p-head .no{margin-left:auto;font-weight:900;font-size:1.3rem;color:#141414}
+  .profile .p-body{display:grid;grid-template-columns:290px 1fr;gap:0}
+  .profile .p-photo{line-height:0;background:#8f8b80}
+  .profile .p-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 0%;display:block;aspect-ratio:3/4.2}
+  .profile .p-main{padding:1.25rem 1.35rem 1.35rem}
+  .profile h3{font-size:clamp(1.55rem,4.5vw,2rem);margin:0;line-height:1.3;font-weight:900}
+  .profile h3 .yomi{font-size:.52em;color:#141414;font-weight:900;letter-spacing:.05em}
+  .profile .catch{font-weight:900;font-size:1.02rem;margin:.6rem 0 0;line-height:1.8;background:#e8e8e8;padding:.55rem .85rem;border-radius:6px}
+  .profile:nth-of-type(1) h3 .yomi{color:#b97e00}
+  .profile:nth-of-type(2) h3 .yomi{color:#1f7a44}
+  .profile:nth-of-type(3) h3 .yomi{color:#cc0010}
+  .profile:nth-of-type(1) .catch{background:#ffe98a}
+  .profile:nth-of-type(2) .catch{background:#a9e6c3}
+  .profile:nth-of-type(3) .catch{background:#ffb3b8}
+  .spec-table{width:100%;border-collapse:collapse;margin-top:1rem;font-size:.92rem}
+  .spec-table th,.spec-table td{border-bottom:2px solid #e3e3e3;padding:.42rem .5rem;text-align:left;vertical-align:top;line-height:1.65}
+  .spec-table th{width:7.2em;color:#141414;font-weight:900;font-size:.82rem;white-space:nowrap;padding-top:.55rem}
+  .spec-table td b{font-weight:900}
+  .profile .p-text{margin-top:1rem;font-size:.95rem;line-height:1.95;color:var(--ink-2)}
+  .profile .p-text p{margin:0 0 .7rem}
+  .profile .p-text p:last-child{margin-bottom:0}
+  .profile .p-text b{color:var(--ink);font-weight:900}
+  .voice-row{display:flex;flex-direction:column;gap:.6rem;margin-top:1.1rem;padding-top:1rem;border-top:2px dotted #141414;min-width:0}
+  .voice-label{font-weight:900;font-size:.82rem;letter-spacing:.08em;color:var(--ink);display:inline-flex;align-items:center;gap:.4rem}
+  .voice-btns{display:flex;flex-wrap:nowrap;gap:.55rem}
+  .voice-btns .voice-btn{flex:1 1 0;justify-content:center;min-width:0;white-space:nowrap;padding-left:.5rem;padding-right:.6rem}
+  @media (max-width:820px){ .voice-btns{gap:.4rem} .voice-btns .voice-btn{font-size:.84rem;gap:.3rem} .voice-btns .voice-btn .v-ico{width:1.45rem;height:1.45rem} }
+  @media (max-width:480px){ .voice-btns{gap:.35rem} .voice-btns .voice-btn{font-size:.74rem;gap:.2rem;padding-left:.35rem;padding-right:.4rem} .voice-btns .voice-btn .v-ico{width:1.1rem;height:1.1rem;font-size:.58rem} }
+  @media (max-width:350px){ .voice-btns{flex-direction:column} }
+  /* グリッドの子要素が内容の最小幅でトラックを押し広げないようにする（狭い画面での横はみ出し防止） */
+  .profile .p-body>*,.support>*,.mini-gallery>*,.house-grid>*,.gloss-grid>*,.steps>*,.chores>*,.chars>*,.toc>li{min-width:0}
+  .voice-label::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--green);border:2px solid #141414;display:inline-block}
+  .voice-btn{
+    display:inline-flex;align-items:center;gap:.45rem;font-family:inherit;font-weight:900;font-size:.92rem;cursor:pointer;
+    background:#fff;color:#141414;border:2.5px solid #141414;border-radius:999px;padding:.45rem 1rem .45rem .7rem;
+    box-shadow:3px 3px 0 #141414;min-height:2.75rem;transition:transform .08s ease, box-shadow .08s ease, background .15s ease;
+  }
+  .voice-btn:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 #141414;background:#e6f7ec}
+  .voice-btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #141414}
+  .voice-btn .v-ico{
+    display:inline-flex;align-items:center;justify-content:center;width:1.65rem;height:1.65rem;border-radius:50%;
+    background:var(--green);color:#fff;border:2px solid #141414;font-size:.72rem;line-height:1;flex:0 0 auto;
+  }
+  .voice-btn.is-playing{background:var(--green);color:#fff}
+  .voice-btn.is-playing .v-ico{background:#fff;color:var(--green)}
+  .voice-row--gia .voice-label::before{background:var(--yellow)}
+  .voice-row--gia .voice-btn .v-ico{background:var(--yellow);color:#141414}
+  .voice-row--gia .voice-btn:hover{background:#fff3b0}
+  .voice-row--gia .voice-btn.is-playing{background:var(--yellow);color:#141414}
+  .voice-row--gia .voice-btn.is-playing .v-ico{background:#141414;color:var(--yellow)}
+  .voice-row--gasorin .voice-label::before{background:var(--yellow)}
+  .voice-row--gasorin .voice-btn .v-ico{background:var(--yellow);color:#141414}
+  .voice-row--gasorin .voice-btn:hover{background:#fff3b0}
+  .voice-row--gasorin .voice-btn.is-playing{background:var(--yellow);color:#141414}
+  .voice-row--gasorin .voice-btn.is-playing .v-ico{background:#141414;color:var(--yellow)}
+  .voice-row--enjin .voice-label::before{background:var(--red)}
+  .voice-row--enjin .voice-btn .v-ico{background:var(--red);color:#fff}
+  .voice-row--enjin .voice-btn:hover{background:#ffe0e2}
+  .voice-row--enjin .voice-btn.is-playing{background:var(--red);color:#fff}
+  .voice-row--enjin .voice-btn.is-playing .v-ico{background:#fff;color:var(--red)}
+  .mini-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;padding:0 1.35rem 1.35rem}
+  .mini-gallery .fig img{aspect-ratio:3/3.4;object-fit:cover;object-position:50% 10%}
+  @media (max-width:720px){
+    .profile .p-body{grid-template-columns:1fr}
+    .profile .p-main{padding:1.1rem 1rem 1.2rem}
+    .profile .p-photo img{aspect-ratio:3/3.6;object-position:50% 0%}
+    .mini-gallery{grid-template-columns:repeat(3,1fr);gap:.5rem;padding:0 1rem 1.1rem}
+    .mini-gallery .fig figcaption{font-size:.72rem}
+    .spec-table th{width:6.2em}
+  }
+
+  .flip-viewport{overflow:hidden;transition:height .45s ease}
+  .flip-track{display:flex;align-items:flex-start;transition:transform .45s cubic-bezier(.45,.05,.25,1)}
+  .flip-panel{flex:0 0 100%;min-width:0}
+  .profile.show-machine .flip-track{transform:translateX(-100%)}
+  .flip-bar{display:flex;justify-content:flex-end;padding:0 1.35rem 1.3rem}
+  .flip-bar.start{justify-content:flex-start}
+  .flip-btn{
+    display:inline-flex;align-items:center;gap:.45rem;font-family:inherit;font-weight:900;font-size:.95rem;cursor:pointer;
+    background:#141414;color:#fff;border:3px solid #141414;border-radius:8px;padding:.55rem 1.15rem;box-shadow:var(--shadow-sm);
+    transition:transform .08s ease, box-shadow .08s ease;min-height:2.75rem;
+  }
+  .flip-btn:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 #141414}
+  .flip-btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 #141414}
+  .flip-btn.back{background:#141414;color:#fff}
+  .profile:nth-of-type(1) .flip-btn{background:var(--yellow);color:#141414}
+  .profile:nth-of-type(2) .flip-btn{background:var(--green);color:#fff}
+  .profile:nth-of-type(3) .flip-btn{background:var(--red);color:#fff}
+  .profile:nth-of-type(1) .flip-btn.back,.profile:nth-of-type(2) .flip-btn.back,.profile:nth-of-type(3) .flip-btn.back{background:#141414;color:#fff}
+  .m-panel .m-fig{padding:1.1rem 1.35rem 0}
+  .m-panel .m-fig img{box-shadow:none}
+  .m-panel .m-main{padding:1rem 1.35rem .5rem}
+  .m-panel .m-driver{font-weight:900;font-size:.85rem;color:var(--muted);margin:.4rem 0 0}
+  @media (max-width:720px){
+    .flip-bar{padding:0 1rem 1.1rem}
+    .m-panel .m-fig{padding:.9rem 1rem 0}
+    .m-panel .m-main{padding:.9rem 1rem .4rem}
+  }
+  @media (prefers-reduced-motion: reduce){ .flip-track,.flip-viewport{transition:none} }
+
+  .support{
+    display:grid;grid-template-columns:148px 1fr;gap:1rem;align-items:start;
+    background:#fff;border:3px dashed #141414;border-radius:8px;
+    padding:.95rem 1.05rem;margin-top:1.5rem;
+  }
+  .support .fig img{aspect-ratio:3/3.2;object-fit:cover;object-position:50% 6%}
+  .support .fig figcaption{font-size:.78rem;margin-top:.45rem;line-height:1.55}
+  .support h3{margin:0;font-size:1.22rem;font-weight:900}
+  .support h3 .yomi{font-size:.6em;color:#b97e00;font-weight:900}
+  .support p{margin:.42rem 0 0;font-size:.92rem;line-height:1.74;color:var(--ink-2)}
+  .support .voice-row{grid-column:1/-1;margin-top:.85rem;padding-top:.8rem}
+  .support p b{color:var(--ink);font-weight:900}
+  @media (max-width:720px){
+    /* モバイルは画像を左にフロートさせ、本文を回り込ませて全幅を使う（縦長化を防ぐ） */
+    .support{display:block;padding:.9rem .95rem}
+    .support .fig{float:left;width:104px;margin:.15rem .85rem .3rem 0}
+    .support .fig img{aspect-ratio:3/3.3}
+    .support .fig figcaption{font-size:.7rem;line-height:1.5;margin-top:.4rem}
+    .support h3{font-size:1.18rem}
+    .support p{font-size:.9rem;line-height:1.72}
+    .support .voice-row{clear:both;margin-top:.8rem;padding-top:.75rem}
+  }
+
+  .contrast{width:100%;border-collapse:collapse;margin-top:1.3rem;font-size:.95rem;background:#fff;box-shadow:var(--shadow-sm)}
+  .contrast th,.contrast td{border:2.5px solid #141414;padding:.65rem .8rem;text-align:left;line-height:1.7;vertical-align:top}
+  .contrast th{background:#f0f0f0;font-weight:900;white-space:nowrap;width:11em}
+  .contrast td b{font-weight:900}
+  @media (max-width:720px){ .contrast th{white-space:normal;width:8.5em} }
+  .team-link{
+    display:inline-flex;align-items:center;gap:.45rem;margin-top:.65rem;text-decoration:none;
+    font-weight:900;font-size:.88rem;line-height:1.4;color:#141414;
+    border:2.5px solid #141414;border-radius:8px;padding:.45rem .95rem;box-shadow:3px 3px 0 #141414;
+    transition:transform .08s ease, box-shadow .08s ease;min-height:2.75rem;
+  }
+  .team-link:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 #141414}
+  .team-link:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #141414}
+  .team-link .arr{font-size:.78rem;line-height:1}
+  .team-link--yamabuki{background:var(--yellow);color:#141414}
+  .team-link--wakaba{background:var(--green);color:#fff}
+  .team-link--momiji{background:var(--red);color:#fff}
+
+  .machine{
+    background:#fff;border:3px solid #141414;border-radius:8px;box-shadow:var(--shadow-sm);overflow:hidden;margin-top:1.4rem;
+  }
+  .machine .m-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap;padding:.9rem 1.15rem .2rem}
+  .machine .m-head h3{margin:0;font-size:1.35rem;font-weight:900}
+  .machine .m-head .concept{font-weight:900;color:#141414}
+  .machine .fig{padding:.7rem 1.15rem 0}
+  .machine .fig img{box-shadow:none}
+  .machine .m-body{padding:.4rem 1.15rem 1.15rem}
+  .machine .m-body p{margin:.5rem 0 0;font-size:.93rem;line-height:1.9;color:var(--ink-2)}
+  .machine .m-body p b{color:var(--ink);font-weight:900}
+  .wide-fig{margin-top:1.4rem}
+  .machines-real{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.4rem}
+  .machines-real .fig img{aspect-ratio:2/1;object-fit:cover}
+  .machines-real .fig figcaption{font-weight:900;color:var(--ink)}
+  @media (max-width:720px){ .machines-real{grid-template-columns:1fr} }
+
+  .house-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem;margin-top:1.4rem}
+  @media (max-width:720px){ .house-grid{grid-template-columns:1fr} }
+  .floor-list{list-style:none;margin:1rem 0 0;padding:0}
+  .floor-list li{border-bottom:2px dotted #141414;padding:.55rem .2rem;font-size:.94rem;line-height:1.8;color:var(--ink-2)}
+  .floor-list li b{color:var(--ink);font-weight:900}
+  .floor-list .fl{display:inline-block;font-weight:900;font-size:.78rem;background:#141414;color:#fff;border:2px solid #141414;border-radius:6px;padding:.02rem .55rem;margin-right:.6rem}
+  .floor-list li:nth-child(1) .fl{background:var(--yellow);color:#141414}
+  .floor-list li:nth-child(2) .fl{background:var(--green);color:#fff}
+  .floor-list li:nth-child(3) .fl{background:var(--red);color:#fff}
+  .chores{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.1rem}
+  .chore{border:3px solid #141414;border-radius:8px;padding:.95rem 1rem;background:#fff;box-shadow:var(--shadow-sm)}
+  .chore .who{font-weight:900;font-size:.95rem;display:flex;align-items:center;gap:.5rem}
+  .chore .who .dot{width:12px;height:12px;border-radius:50%;border:2px solid #141414}
+  .chore p{margin:.4rem 0 0;font-size:.9rem;color:var(--ink-2);line-height:1.8}
+  @media (max-width:720px){ .chores{grid-template-columns:1fr} }
+  .src-note{font-size:.82rem;color:var(--muted);font-weight:700;line-height:1.8;margin-top:1.1rem}
+
+  /* ---------- manga ---------- */
+  .manga-vols{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;margin-top:1.5rem}
+  .vol{
+    background:#fff;border:3px solid #141414;border-radius:8px;box-shadow:var(--shadow-sm);
+    padding:.9rem .9rem 1rem;position:relative;
+  }
+  .vol .v-cover{position:relative;line-height:0}
+  .vol .v-cover img{width:100%;height:auto;display:block;border:3px solid #141414;border-radius:6px;aspect-ratio:2/3;object-fit:cover}
+  .vol.soon .v-cover img{filter:grayscale(.55) brightness(.82)}
+  .vol .v-badge{
+    position:absolute;top:.6rem;left:-.35rem;z-index:2;
+    background:var(--red);color:#fff;font-weight:900;font-size:.86rem;letter-spacing:.03em;
+    border:2.5px solid #141414;border-radius:6px;padding:.28rem .7rem;box-shadow:3px 3px 0 #141414;
+    transform:rotate(-3deg);line-height:1.4;
+  }
+  .vol .v-soon{
+    position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  }
+  .vol .v-soon span{
+    font-family:"Archivo Black",sans-serif;font-size:clamp(1.15rem,3.4vw,1.5rem);letter-spacing:.06em;
+    color:#fff;border:3.5px solid #fff;border-radius:8px;padding:.3rem 1rem;transform:rotate(-8deg);
+    background:rgba(20,20,20,.55);text-shadow:2px 2px 0 rgba(20,20,20,.6);line-height:1.3;text-align:center;
+  }
+  .vol h3{margin:.85rem 0 0;font-size:1.18rem;font-weight:900;display:flex;align-items:center;gap:.55rem;flex-wrap:wrap}
+  .vol h3 .v-code{font-family:"Archivo Black",sans-serif;font-weight:400;font-size:.92rem;letter-spacing:.06em}
+  .vol p{margin:.45rem 0 0;font-size:.9rem;color:var(--ink-2);line-height:1.8}
+  .vol .v-actions{margin-top:.8rem}
+  @media (max-width:720px){
+    .manga-vols{grid-template-columns:1fr;max-width:330px;margin-left:auto;margin-right:auto}
+  }
+  .manga-reader-wrap{margin-top:1.8rem}
+
+  /* ---------- 小説表紙 ---------- */
+  .novel-cover{margin:1.6rem auto 0;max-width:360px;text-align:center}
+  .novel-cover a{
+    display:block;line-height:0;border:4px solid #141414;border-radius:8px;
+    box-shadow:var(--shadow);overflow:hidden;background:#141414;
+    transition:transform .08s ease, box-shadow .08s ease;
+  }
+  .novel-cover a:hover{transform:translate(-2px,-2px);box-shadow:9px 9px 0 #141414}
+  .novel-cover a:active{transform:translate(3px,3px);box-shadow:1px 1px 0 #141414}
+  .novel-cover img{width:100%;height:auto;display:block;aspect-ratio:1232/1632;object-fit:cover}
+  .novel-cover figcaption{margin-top:.85rem;font-size:.88rem;font-weight:900;color:var(--ink-2);line-height:1.6}
+  @media (max-width:720px){ .novel-cover{max-width:300px} }
+
+  /* ---------- AIチャット ---------- */
+  .aichat-box{
+    display:flex;gap:1.3rem;align-items:center;flex-wrap:wrap;
+    background:#fff;border:3.5px solid #141414;border-radius:10px;box-shadow:var(--shadow);
+    padding:1.4rem clamp(1rem,3.5vw,1.6rem);margin-top:1.5rem;
+  }
+  .aichat-stamp{
+    font-family:"Archivo Black",sans-serif;font-size:clamp(1.2rem,3.6vw,1.6rem);letter-spacing:.05em;
+    color:var(--red);border:3.5px solid var(--red);border-radius:8px;padding:.35rem 1rem;
+    transform:rotate(-6deg);line-height:1.25;text-align:center;flex:0 0 auto;
+  }
+  .aichat-box .ai-body{flex:1 1 260px;min-width:0}
+  .aichat-box h3{margin:0;font-size:1.2rem;font-weight:900}
+  .aichat-box p{margin:.5rem 0 0;font-size:.93rem;line-height:1.9;color:var(--ink-2)}
+  .aichat-box p b{color:var(--ink);font-weight:900}
+
+  /* ---------- サウンドトラック ---------- */
+  .ost-box{
+    background:#fff;border:3.5px solid #141414;border-radius:10px;box-shadow:var(--shadow);
+    padding:1.3rem clamp(1rem,3.5vw,1.6rem);margin-top:1.5rem;
+  }
+  .ost-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+  .ost-title{font-weight:900;font-size:1.2rem}
+  .ost-meta{font-size:.85rem;font-weight:900;color:var(--muted)}
+  .tracklist{list-style:none;margin:1rem 0 0;padding:0}
+  .tracklist li{
+    display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;
+    border-bottom:2px dotted #141414;padding:.6rem .2rem;font-size:.98rem;
+  }
+  .tracklist li:last-child{border-bottom:0}
+  .t-no{font-family:"Archivo Black",sans-serif;font-size:.9rem;min-width:1.2em;text-align:center}
+  .t-dot{width:13px;height:13px;border-radius:50%;border:2.5px solid #141414;flex:0 0 auto}
+  .t-name{font-weight:900}
+  .t-time{margin-left:auto;font-weight:900;font-variant-numeric:tabular-nums}
+  .ost-actions{margin-top:1.2rem}
+
+  /* ---------- スターティングライト ---------- */
+  .sl-box{
+    background:#fff;border:3.5px solid #141414;border-radius:10px;box-shadow:var(--shadow);
+    padding:1.3rem clamp(1rem,3.5vw,1.6rem);margin-top:1.5rem;
+  }
+  .sl-head{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap}
+  .sl-dots{display:inline-flex;gap:.4rem}
+  .sl-dots span{width:14px;height:14px;border-radius:50%;border:2.5px solid #141414}
+  .sl-dots .y{background:#ffcf00}.sl-dots .g{background:#1fbf5f}.sl-dots .r{background:var(--red)}
+  .sl-head h3{margin:0;font-size:1.25rem;font-weight:900;line-height:1.4}
+  .sl-head .en{font-family:"Archivo Black",sans-serif;font-size:.72rem;letter-spacing:.16em;color:var(--muted)}
+  .sl-quote{
+    margin:1.1rem 0 0;background:var(--paper-2);border:3px solid #141414;border-radius:8px;
+    padding:1rem 1.15rem;font-weight:700;font-size:.98rem;line-height:2;color:var(--ink);
+  }
+  .sl-src{margin:.6rem 0 0;font-size:.84rem;font-weight:900;color:var(--muted)}
+  .sl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.1rem}
+  @media (max-width:720px){ .sl-grid{grid-template-columns:1fr} }
+  .sl-item{border:2.5px solid #141414;border-radius:8px;padding:.85rem .95rem;background:#fff}
+  .sl-item h4{margin:0;font-size:.95rem;font-weight:900;display:flex;align-items:center;gap:.45rem}
+  .sl-item h4 .dot{width:11px;height:11px;border-radius:50%;border:2px solid #141414;flex:0 0 auto}
+  .sl-item p{margin:.45rem 0 0;font-size:.9rem;line-height:1.85;color:var(--ink-2)}
+  .sl-item p b{color:var(--ink);font-weight:900}
+
+  /* ---------- 用語集 ---------- */
+  .gloss-search{
+    display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem;
+    background:#fff;border:3.5px solid #141414;border-radius:10px;box-shadow:var(--shadow);
+    padding:.9rem 1.1rem;
+  }
+  .gloss-search label{font-weight:900;font-size:.98rem;white-space:nowrap}
+  .gloss-search input{
+    flex:1 1 220px;font-family:inherit;font-size:1rem;font-weight:700;color:var(--ink);
+    border:3px solid #141414;border-radius:8px;padding:.55rem .8rem;background:#fffdf4;min-height:2.9rem;
+  }
+  .gloss-search input::placeholder{color:#9a9a9a;font-weight:500}
+  .gloss-count{font-weight:900;font-size:.88rem;color:var(--ink-2);white-space:nowrap;font-variant-numeric:tabular-nums}
+  .gloss-group{
+    font-weight:900;font-size:1.12rem;margin:1.9rem 0 0;
+    padding:.35rem .3rem .45rem;border-bottom:3px solid #141414;
+    display:flex;align-items:center;gap:.55rem;
+  }
+  .gloss-group .g-dot{width:14px;height:14px;border-radius:50%;border:2.5px solid #141414;flex:0 0 auto}
+  .gloss-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1rem}
+  @media (max-width:720px){ .gloss-grid{grid-template-columns:1fr} }
+  .term{
+    background:#fff;border:3px solid #141414;border-radius:8px;box-shadow:var(--shadow-sm);
+    padding:.95rem 1.05rem 1rem;
+  }
+  .term h3{margin:0;font-size:1.12rem;font-weight:900;line-height:1.45}
+  .term .yomi{font-size:.8rem;font-weight:900;color:var(--muted);letter-spacing:.04em;margin-top:.1rem}
+  .term p{margin:.5rem 0 0;font-size:.92rem;line-height:1.85;color:var(--ink-2)}
+  .term p b{color:var(--ink);font-weight:900}
+  .term .wf-tag{
+    display:inline-block;font-size:.72rem;font-weight:900;letter-spacing:.05em;
+    background:#141414;color:#fff;border-radius:4px;padding:.08rem .5rem;margin-left:.5rem;vertical-align:.18em;
+  }
+  .gloss-empty{
+    margin-top:1.2rem;background:#fff;border:3px dashed #141414;border-radius:8px;
+    padding:1.2rem 1.2rem;font-weight:900;font-size:.98rem;line-height:1.8;
+  }
+
+  /* ---------- publish / share ---------- */
+  .steps{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem;margin-top:1.4rem}
+  @media (max-width:720px){ .steps{grid-template-columns:1fr} }
+  .step{background:#fff;border:3px solid #141414;border-radius:8px;box-shadow:var(--shadow-sm);padding:1.1rem 1.15rem;position:relative}
+  .step .num{
+    display:inline-flex;align-items:center;justify-content:center;width:2.3rem;height:2.3rem;border-radius:50%;
+    background:var(--red);color:#fff;border:2.5px solid #141414;font-weight:900;font-size:1.1rem;box-shadow:2.5px 2.5px 0 #141414;
+  }
+  .step:nth-child(2) .num{background:var(--yellow);color:#141414}
+  .step:nth-child(3) .num{background:#1fbf5f;color:#141414}
+  .step:nth-child(4) .num{background:#141414;color:#fff}
+  .step h3{display:inline;font-size:1.08rem;font-weight:900;margin:0 0 0 .6rem;vertical-align:middle}
+  .step p{margin:.65rem 0 0;font-size:.92rem;line-height:1.85;color:var(--ink-2)}
+  .step p b{color:var(--ink);font-weight:900}
+  .step code{background:var(--yellow-soft);border:1.5px solid #141414;border-radius:4px;padding:.02rem .4rem;font-weight:700;font-size:.86em}
+  .share-box{
+    margin-top:1.4rem;background:#fff;border:3.5px solid #141414;border-radius:10px;box-shadow:var(--shadow);
+    padding:1.3rem clamp(1rem,3.5vw,1.6rem);
+  }
+  .share-box h3{margin:0;font-size:1.25rem;font-weight:900}
+  .share-box p{margin:.55rem 0 0;font-size:.93rem;line-height:1.85;font-weight:700;color:var(--ink)}
+  .share-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.1rem;align-items:center}
+  .share-msg{font-weight:900;font-size:.9rem;color:#141414;min-height:1.4em}
+
+  footer{
+    margin-top:3.6rem;background:#141414;padding:1.8rem 1rem 2.6rem;position:relative;
+    color:#cfcfcf;font-size:.88rem;text-align:center;line-height:2;font-weight:700;
+  }
+  footer::before{
+    content:"";position:absolute;top:0;left:0;right:0;height:8px;
+    background:linear-gradient(90deg,var(--yellow) 0 33.34%,var(--green) 33.34% 66.67%,var(--red) 66.67% 100%);
+  }
+  footer .ft{color:#fff;font-weight:900;font-size:1.15rem}
+
+  /* ---------- logo ---------- */
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+  .brand{display:inline-flex;align-items:center;background:#fff;border:2.5px solid #141414;border-radius:6px;padding:.18rem .55rem;box-shadow:3px 3px 0 rgba(255,255,255,.45);text-decoration:none}
+  .brand img{height:30px;width:auto;display:block}
+  h1.title{-webkit-text-stroke:0;text-shadow:none;margin:.9rem 0 .2rem}
+  .logo-img{width:100%;max-width:620px;height:auto;display:block;filter:drop-shadow(5px 5px 0 rgba(20,20,20,.85))}
+
+</style>
+</head>
+<body>
+
+<div class="topbar" id="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="#top" aria-label="トップへ戻る"><img src="assets/logo.png" alt="Can't ストップ 円陣ッ!!" /></a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="true" aria-controls="siteNav">メニュー <span class="arr" aria-hidden="true">▾</span></button>
+    <nav id="siteNav" aria-label="ページ内メニュー">
+      <a href="#about">あらすじ</a>
+      <a href="#characters">キャラクター</a>
+      <a href="#glossary">用語集</a>
+      <a href="#manga">漫画</a>
+      <a href="#novel">小説</a>
+      <a href="#soundtrack">サウンドトラック</a>
+      <a href="#world">設定資料</a>
+      <a href="#share">公開・シェア</a>
+    </nav>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <!-- ===== 表紙 ===== -->
+  <div class="hero" id="top">
+    <div class="cover">
+      <div class="cover-grid">
+        <div class="cover-text">
+          <div class="lights" aria-hidden="true"><span class="y"></span><span class="g"></span><span class="r"></span></div>
+          <h1 class="title"><img class="logo-img" src="assets/logo.png" alt="Can't ストップ 円陣ッ!!" /><span class="sr-only">Can't ストップ 円陣ッ!!</span></h1>
+          <p class="author">著 ― <b>残飯処理パン</b></p>
+          <p class="lead" style="margin-top:1rem">元トップモデルの倉地義亜、テストドライバー上がりの番鳥武歴、元メカニックの阿久瀬炎迅。出会うはずのなかった3人が、国際フォーミュラレース <b>WORLD FORMULA</b> を転戦し、大田区・倉地邸で同居する――笑って、競って、夢を追う、<b>スターティングライト</b>の<b>熱血青春群像劇</b>。</p>
+          <div class="hero-actions">
+            <div class="hero-act">
+              <span class="hero-act-label">漫画</span>
+              <a class="btn" href="#manga">▶ 読む</a>
+            </div>
+            <div class="hero-act">
+              <span class="hero-act-label">小説</span>
+              <a class="btn" href="#novel">▶ 読む</a>
+            </div>
+            <div class="hero-act">
+              <span class="hero-act-label">AIチャット</span>
+              <a class="btn" href="#aichat">▶ 彼らと話す</a>
+            </div>
+            <div class="hero-act">
+              <span class="hero-act-label">サウンドトラック</span>
+              <a class="btn" href="#soundtrack">▶ 聴く</a>
+            </div>
+          </div>
+        </div>
+        <div class="cover-art">
+          <div class="art-frame">
+            <img src="assets/settings/trio.png" alt="私服姿で並ぶ倉地義亜、番鳥武歴、阿久瀬炎迅の三人" />
+          </div>
+          <div class="cap-row">
+            <div class="burst" aria-hidden="true"><span>止まれない<br />3人!!<br /><small>全力疾走中</small></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== あらすじ ===== -->
+  <section id="about">
+    <div class="sec-head"><h2>あらすじ</h2><span class="en">STORY</span></div>
+    <p class="quote">退屈には輪郭がない。<br />ただ薄く、緩慢に、時間の表面へ降り積もってゆく。</p>
+    <p class="lead">
+      元トップモデルでヴァイオリニストの<b>倉地義亜</b>は、完璧な容姿と完璧な日常のなかで、どうしようもなく退屈していた。
+      仕事の付き合いで訪れたサーキットで、譲り合うことなく線を奪い合う二台のマシンに目を奪われるまでは。
+      カートに乗り、走り、勝ち続ける王者になった義亜の前に現れるのは、想定の外側から来る走りを見せるテストドライバー上がりの<b>番鳥武歴</b>と、
+      元メカニックの<b>阿久瀬炎迅</b>。国際フォーミュラレース <b>WORLD FORMULA</b> を転戦する三人の、同居とレースの日々を描く熱血青春群像劇が始まる――。
+      第一部「まだ知らない世界」は、義亜の出会いから、初めての疾走、王者の孤独を経て、<b>初優勝</b>までの物語。
+    </p>
+  </section>
+
+  <!-- ===== キャラクター ===== -->
+  <section id="characters">
+    <div class="sec-head"><h2>キャラクター</h2><span class="en">CHARACTERS ― スターティングライト</span></div>
+    <p class="lead">
+      日本を代表する若手レーサー3人、異名<b>「スターティングライト」</b>。互いに競り合うライバルであり、互いの人生を変えた仲間。
+      ジャンルは熱血青春群像劇。三人とも別方向に騒がしく、全員に主人公級の過去がある。
+      義亜が火をつけ、武歴が油を注ぎ、炎迅が大爆発――まともなツッコミ役は不在。
+      それでも三人は互いの夢を後押しし、対等な信頼を育てていく。
+    </p>
+
+    <div class="sl-box">
+      <div class="sl-head">
+        <span class="sl-dots" aria-hidden="true"><span class="y"></span><span class="g"></span><span class="r"></span></span>
+        <h3>異名 ― スターティングライト</h3>
+        <span class="en">STARTING LIGHTS</span>
+      </div>
+      <blockquote class="sl-quote">
+        「世界の頂点を争うレーシングドライバーが、この時代、日本から同時に三人も現れた。<br />
+        倉地義亜、番鳥武歴、阿久瀬炎迅。<br />
+        異なるチームに所属し、異なる哲学を持ちながら、彼らは世界最高峰の舞台で互いに競い合っている。<br />
+        黄色、緑、赤。<br />
+        奇しくも、彼らのマシンはそれぞれ異なるシグナルカラーを纏っている。<br />
+        日本のモータースポーツは、今まさに新たな時代を迎えようとしている。<br />
+        彼ら三人は、その幕開けを告げる『スターティングライト』となるだろう。」
+      </blockquote>
+      <p class="sl-src">海外の著名レース評論家によるコラムの締めくくり。若き3人への期待を込めた一文。</p>
+      <div class="sl-grid">
+        <div class="sl-item">
+          <h4><span class="dot" style="background:var(--yellow)" aria-hidden="true"></span>異名の誕生</h4>
+          <p>コラム発表の翌日、世界中のスポーツメディアが<b>「STARTING LIGHTS」</b>と引用。新時代の象徴だった比喩が、やがて3人そのものを指す固有の異名へ。</p>
+        </div>
+        <div class="sl-item">
+          <h4><span class="dot" style="background:var(--green)" aria-hidden="true"></span>予言の現実化</h4>
+          <p>数年後、3人が<b>世界ランキング1位・2位・3位を独占</b>。評論家の予言が現実になった瞬間。異名に歴史が生まれた転機。</p>
+        </div>
+        <div class="sl-item">
+          <h4><span class="dot" style="background:var(--red)" aria-hidden="true"></span>ファンからの愛称</h4>
+          <p>海外ファンは赤・黄・緑の組み合わせから<b>「クリスマスツリー」</b>。日本のファンは<b>「信号機組」「信号機トリオ」</b>。格好いい由来と信号機扱いのギャップも、愛されポイント。</p>
+        </div>
+      </div>
+    </div>
+
+    <figure class="fig trio-fig">
+      <img src="assets/settings/trio.png" alt="私服姿で並ぶ倉地義亜、番鳥武歴、阿久瀬炎迅の三人" loading="lazy" />
+    </figure>
+
+    <div class="hcompare" role="img" aria-label="身長比較：番鳥武歴187センチ、阿久瀬炎迅180センチ、倉地義亜178センチ。三人の全身立ち絵を、身長に比例した高さ・足元を揃えて並べたもの">
+      <div class="hgrid" aria-hidden="true">
+        <figure class="hfig" style="--k:1">
+          <span class="himg"><img src="assets/settings/height-bureki.webp" alt="" loading="lazy" /></span>
+          <span class="cm">187<small>cm</small></span>
+          <span class="who">番鳥 武歴</span>
+        </figure>
+        <figure class="hfig" style="--k:.9625">
+          <span class="himg"><img src="assets/settings/height-enjin.webp" alt="" loading="lazy" /></span>
+          <span class="cm">180<small>cm</small></span>
+          <span class="who">阿久瀬 炎迅</span>
+        </figure>
+        <figure class="hfig" style="--k:.9521">
+          <span class="himg"><img src="assets/settings/height-gia.webp" alt="" loading="lazy" /></span>
+          <span class="cm">178<small>cm</small></span>
+          <span class="who">倉地 義亜</span>
+        </figure>
+      </div>
+    </div>
+
+    <!-- 義亜 -->
+    <article class="profile" data-flip>
+      <div class="flip-viewport">
+      <div class="flip-track">
+      <div class="flip-panel">
+      <div class="p-head">
+        <span class="code">GEAR</span>
+        <span class="no">#01</span>
+      </div>
+      <div class="p-body">
+        <div class="p-photo"><img src="assets/settings/gia-main.webp" alt="黄と黒のレーシングスーツを着た倉地義亜（正面）" loading="lazy" /></div>
+        <div class="p-main">
+          <h3>倉地 義亜 <span class="yomi">くらち ぎあ</span></h3>
+          <p class="catch">変態的技巧派。相手の予測を裏切る駆け引きと技術で魅せる、黄金の狐。</p>
+          <table class="spec-table">
+            <tr><th>年齢</th><td><b>24歳</b></td></tr>
+            <tr><th>誕生日</th><td><b>8月17日</b></td></tr>
+            <tr><th>身長</th><td><b>178cm</b></td></tr>
+            <tr><th>元の立場</th><td>トップモデル</td></tr>
+            <tr><th>所属</th><td><b>山吹モータース ／ YELLOW FOXES</b>（モチーフ：狐）</td></tr>
+            <tr><th>マシン</th><td><b>#01 GEAR号</b></td></tr>
+            <tr><th>ルーツ</th><td>日仏ハーフ（母親がフランス人、父親が日本人）</td></tr>
+            <tr><th>一人称</th><td>オレ様（時には「ボク」やフランス語が出ることも）</td></tr>
+            <tr><th>家事分担</th><td>掃除・洗濯・衣類ケア</td></tr>
+          </table>
+          <div class="p-text">
+            <p>プラチナブロンドの長いストレートヘア、額を出した髪型、白い肌、暗い琥珀金色の細い狐目、小さな八重歯。自分の美貌と魅せ方を熟知した<b>ナルシスト</b>で、褒められて当然だと思い、人を笑顔で煽る。人の感情を読むことに長け、自身の魅せ方を熟知している。人を翻弄しては楽しんでいる。</p>
+            <p>ヴァイオリンで培った<b>音を聴き分ける力と音楽的リズム感</b>が武器。エンジン音・タイヤ音の微細な変化から独創的なラインを組み立てる。ヴァイオリンは、幼い頃の数ある習い事の中で初めて「一番になれなくても、弾くこと自体が楽しい」と思えたもの。</p>
+            <p><b>3人でいちばんの負けず嫌い。</b>モデル時代の知名度・人脈・PR力で二人の転身を助けた「侮られがちだが実は恩人」。母親からは今も <i>Mon trésor</i>（私の宝物）と呼ばれている。</p>
+          </div>
+          <div class="voice-row voice-row--gia" aria-label="倉地義亜 ボイス">
+            <span class="voice-label">VOICE</span>
+            <div class="voice-btns">
+            <button class="voice-btn" type="button" data-voice-btn="gia-1" aria-label="倉地義亜 ボイス1を再生"><span class="v-ico" aria-hidden="true">▶</span> ボイス①</button>
+            <button class="voice-btn" type="button" data-voice-btn="gia-2" aria-label="倉地義亜 ボイス2を再生"><span class="v-ico" aria-hidden="true">▶</span> ボイス②</button>
+            <button class="voice-btn" type="button" data-voice-btn="gia-3" aria-label="倉地義亜 ボイス3を再生"><span class="v-ico" aria-hidden="true">▶</span> ボイス③</button>
+            </div>
+            <audio id="voice-gia-1" src="assets/gia-voice-1.mp3" preload="none"></audio>
+            <audio id="voice-gia-2" src="assets/gia-voice-2.mp3" preload="none"></audio>
+            <audio id="voice-gia-3" src="assets/gia-voice-3.mp3" preload="none"></audio>
+          </div>
+        </div>
+      </div>
+      <div class="mini-gallery">
+        <figure class="fig"><img src="assets/settings/gia-suit.webp" alt="金のレーシングスーツ姿の倉地義亜（斜め）" loading="lazy" /><figcaption>レーシングスーツ（斜め）</figcaption></figure>
+        <figure class="fig"><img src="assets/settings/gia-violin.webp" alt="コンサートホールでヴァイオリンを弾く倉地義亜" loading="lazy" /><figcaption>リセ時代</figcaption></figure>
+        <figure class="fig"><img src="assets/settings/gia-full.webp" alt="黒ジャケットとマスタード色タートルの私服で立つ倉地義亜（全身）" loading="lazy" /><figcaption>私服（全身）</figcaption></figure>
+      </div>
+      <div class="flip-bar"><button class="flip-btn" type="button" data-flip-go="machine">愛機 GEAR号を見る <span aria-hidden="true">→</span></button></div>
+      </div>
+      <div class="flip-panel m-panel" aria-hidden="true">
+        <div class="p-head">
+          <span class="chip" style="background:#c9930a">愛機 ・ MACHINE</span>
+          <span class="code">#01 GEAR号</span>
+        </div>
+        <figure class="fig m-fig"><img src="assets/settings/machine-gear-real.jpg" alt="サーキットに停まる #01 GEAR号（実車）― 黄・白・黒のYELLOW FOXESカラー。背景にYELLOW FOXESのボードとWORLD FORMULAのゲート" loading="lazy" /></figure>
+        <div class="m-main">
+          <h3>#01 GEAR号</h3>
+          <p class="catch">「自由自在にラインを描く、黄金のキツネ」</p>
+          <p class="m-driver">倉地義亜 専用マシン ／ 山吹モータース ・ YELLOW FOXES</p>
+          <table class="spec-table">
+            <tr><th>全長</th><td>5,375 mm</td></tr>
+            <tr><th>セッティング</th><td>ステアリングの応答性を最優先。フロント寄りの空力バランス、コースに応じた柔軟なギア比変更</td></tr>
+            <tr><th>得意な場面</th><td>複雑なコーナーが続くテクニカルセクション、ラインの選択肢が多いコース、状況に応じた即興のライン変更</td></tr>
+            <tr><th>注意点</th><td>反応が鋭く、操作が雑だと挙動が不安定になりやすい</td></tr>
+          </table>
+          <figure class="fig" style="margin-top:1rem"><img src="assets/settings/machine-gear.png" alt="#01 GEAR号のマシン設定シート（構造透視図と基本諸元）" loading="lazy" /><figcaption>設定シート ― 構造透視図と基本諸元</figcaption></figure>
+        </div>
+        <div class="flip-bar start"><button class="flip-btn back" type="button" data-flip-go="char"><span aria-hidden="true">←</span> キャラ紹介に戻る</button></div>
+      </div>
+      </div>
+      </div>
+    </article>
+
+    <!-- 武歴 -->
+    <article class="profile" data-flip>
+      <div class="flip-viewport">
+      <div class="flip-track">
+      <div class="flip-panel">
+      <div class="p-head">
+        <span class="code">BUREKI</span>
+        <span class="no">#02</span>
+      </div>
+      <div class="p-body">
+        <div class="p-photo"><img src="assets/settings/bureki-main.webp" alt="緑のレーシングスーツを着た番鳥武歴（正面）" loading="lazy" /></div>
+        <div class="p-main">
+          <h3>番鳥 武歴 <span class="yomi">はんどり ぶれき</span></h3>
+          <p class="catch">精密なハンドリングとコーナリング。再現性の高い走りで狙いを射抜く、緑の隼。</p>
+          <table class="spec-table">
+            <tr><th>年齢</th><td><b>25歳</b></td></tr>
+            <tr><th>誕生日</th><td><b>10月24日</b></td></tr>
+            <tr><th>身長</th><td><b>187cm</b></td></tr>
+            <tr><th>元の立場</th><td>モータースポーツ開発テストドライバー</td></tr>
+            <tr><th>所属</th><td><b>若葉精機 ／ GREEN FALCONS</b>（モチーフ：隼）</td></tr>
+            <tr><th>マシン</th><td><b>#02 BUREKI号</b></td></tr>
+            <tr><th>家族</th><td>父親は言語学者、母親は著名な歌人。「武歴」の名は母の代表歌から贈られた</td></tr>
+            <tr><th>家事分担</th><td>料理・生活管理（体調に合わせた塩分調整まで）</td></tr>
+          </table>
+          <div class="p-text">
+            <p>濃いエメラルドグリーンの髪、刈り上げ、サイドの細い編み込み、肩に流れる長い三つ編み。暗い深緑の目。<b>眉のバーベルピアスと下唇のリング</b>がトレードマーク。整った鋭い美貌と無愛想な表情。</p>
+            <p>口は荒いが、<b>ことわざ・慣用句が大好き</b>で、既存のものに混ぜて自作の謎ことわざを真顔で言う（例：「アクセルを踏む足に、脳みそは生えん」）。<b>時間間隔の感覚と動作の再現精度</b>に優れ、日常では料理を目分量・タイマーなしで作っても寸分違わぬ仕上がりに。数字と現象を結びつけて記憶するのも彼の強みで、ゲームも得意。自宅では敷布団派で、遠征には自分の枕を持参する。</p>
+            <p>考え方に少し古風なところがあり、大切な人を守りたい気持ちが強い。</p>
+          </div>
+          <div class="voice-row voice-row--bureki" aria-label="番鳥武歴 ボイス">
+            <span class="voice-label">VOICE</span>
+            <div class="voice-btns">
+            <button class="voice-btn" type="button" data-voice-btn="bureki-1" aria-label="番鳥武歴 ボイス1を再生"><span class="v-ico" aria-hidden="true">▶</span> ボイス①</button>
+            <button class="voice-btn" type="button" data-voice-btn="bureki-2" aria-label="番鳥武歴 ボイス2を再生"><span class="v-ico" aria-hidden="true">▶</span> ボイス②</button>
+            <button class="voice-btn" type="button" data-voice-btn="bureki-3" aria-label="番鳥武歴 ボイス3を再生"><span class="v-ico" aria-hidden="true">▶</span> ボイス③</button>
+            </div>
+            <audio id="voice-bureki-1" src="assets/bureki-voice-1.mp3" preload="none"></audio>
+            <audio id="voice-bureki-2" src="assets/bureki-voice-2.mp3" preload="none"></audio>
+            <audio id="voice-bureki-3" src="assets/bureki-voice-3.mp3" preload="none"></audio>
+          </div>
+        </div>
+      </div>
+      <div class="mini-gallery">
+        <figure class="fig"><img src="assets/settings/bureki-suit.webp" alt="緑のレーシングスーツで腕を組む番鳥武歴（斜め）" loading="lazy" /><figcaption>レーシングスーツ（斜め）</figcaption></figure>
+        <figure class="fig"><img src="assets/settings/bureki-baseball.jpg" alt="野球のユニフォームで投球する若い番鳥武歴" loading="lazy" /><figcaption>甲子園球児時代</figcaption></figure>
+        <figure class="fig"><img src="assets/settings/bureki-full.webp" alt="黒いライダースとカーゴパンツの私服で立つ番鳥武歴（全身）" loading="lazy" /><figcaption>私服（全身）</figcaption></figure>
+      </div>
+      <div class="flip-bar"><button class="flip-btn" type="button" data-flip-go="machine">愛機 BUREKI号を見る <span aria-hidden="true">→</span></button></div>
+      </div>
+      <div class="flip-panel m-panel" aria-hidden="true">
+        <div class="p-head">
+          <span class="chip" style="background:#2e7d4f">愛機 ・ MACHINE</span>
+          <span class="code">#02 BUREKI号</span>
+        </div>
+        <figure class="fig m-fig"><img src="assets/settings/machine-bureki-real.jpg" alt="サーキットに停まる #02 BUREKI号（実車）― 深緑と銀のGREEN FALCONSカラー。背景にGREEN FALCONSのボードとWORLD FORMULAのゲート" loading="lazy" /></figure>
+        <div class="m-main">
+          <h3>#02 BUREKI号</h3>
+          <p class="catch">「すべてを予測し、寸分違わず狙いを射抜くハヤブサ」</p>
+          <p class="m-driver">番鳥武歴 専用マシン ／ 若葉精機 ・ GREEN FALCONS</p>
+          <table class="spec-table">
+            <tr><th>全長</th><td>5,240 mm</td></tr>
+            <tr><th>セッティング</th><td>安定性と再現性を最優先。どの状況でも狙った挙動を正確に再現できるよう調整した、精密性重視のマシン</td></tr>
+            <tr><th>特徴</th><td>ブレーキング時の姿勢安定、高速域での挙動の読みやすさ、データに基づく最適なギア比、長時間でも崩れにくいバランス</td></tr>
+          </table>
+          <figure class="fig" style="margin-top:1rem"><img src="assets/settings/machine-bureki.png" alt="#02 BUREKI号のマシン設定シート（構造透視図と基本スペック）" loading="lazy" /><figcaption>設定シート ― 構造透視図と基本スペック</figcaption></figure>
+        </div>
+        <div class="flip-bar start"><button class="flip-btn back" type="button" data-flip-go="char"><span aria-hidden="true">←</span> キャラ紹介に戻る</button></div>
+      </div>
+      </div>
+      </div>
+    </article>
+
+    <!-- 炎迅 -->
+    <article class="profile" data-flip>
+      <div class="flip-viewport">
+      <div class="flip-track">
+      <div class="flip-panel">
+      <div class="p-head">
+        <span class="code">ENGINE</span>
+        <span class="no">#03</span>
+      </div>
+      <div class="p-body">
+        <div class="p-photo"><img src="assets/settings/enjin-main.webp" alt="赤と黒のレーシングスーツを着た阿久瀬炎迅（正面）" loading="lazy" /></div>
+        <div class="p-main">
+          <h3>阿久瀬 炎迅 <span class="yomi">あくせ えんじん</span></h3>
+          <p class="catch">車両の状態を感じ取り、限界まで攻める爆発的な走り。真紅の鮫。</p>
+          <table class="spec-table">
+            <tr><th>年齢</th><td><b>23歳</b></td></tr>
+            <tr><th>誕生日</th><td><b>3月10日</b></td></tr>
+            <tr><th>身長</th><td><b>180cm</b></td></tr>
+            <tr><th>元の立場</th><td>ピットメカニック</td></tr>
+            <tr><th>所属</th><td><b>紅葉工業 ／ RED SHARKS</b>（モチーフ：鮫）</td></tr>
+            <tr><th>マシン</th><td><b>#03 ENGINE号</b></td></tr>
+            <tr><th>家族</th><td>車の楽しさを教えてくれた父。気が強く豪快に笑う母</td></tr>
+            <tr><th>家事分担</th><td>買い出し・雑用・力仕事・修理</td></tr>
+          </table>
+          <div class="p-text">
+            <p>しなやかな体格、褐色肌、鮮やかな赤髪の無造作センターパート、長いまつ毛、暗いワインレッドの瞳。明るくニカッと笑ったときに大きな<b>ギザ歯</b>が見える、口の悪い美青年。</p>
+            <p><b>常にキレているが、不機嫌というわけではない。</b>喜怒哀楽が全部大声の苦労人。車の音・匂い・振動には非常に鋭いのに、人の気持ちを察するのは苦手。ただし嫌だとはっきり言われたら謝るし、言葉で伝えられた気持ちは尊重する。<b>振動・身体感覚の鋭さ</b>が走りの核で、日常ではモノマネが得意。生粋のレースオタクで、義亜と武歴の走りのファンでもある。</p>
+            <p><b>毎朝起きるたび「夢じゃねえんだ」と走れる喜びを噛み締める</b>。人生観は「いつ死ぬかわかんねーなら、やれることやるしかねぇだろ！」。</p>
+          </div>
+          <div class="voice-row voice-row--enjin" aria-label="阿久瀬炎迅 ボイス">
+            <span class="voice-label">VOICE</span>
+            <div class="voice-btns">
+            <button class="voice-btn" type="button" data-voice-btn="enjin-1" aria-label="阿久瀬炎迅 ボイス1を再生"><span class="v-ico" aria-hidden="true">▶</span> ボイス①</button>
+            <button class="voice-btn" type="button" data-voice-btn="enjin-2" aria-label="阿久瀬炎迅 ボイス2を再生"><span class="v-ico" aria-hidden="true">▶</span> ボイス②</button>
+            <button class="voice-btn" type="button" data-voice-btn="enjin-3" aria-label="阿久瀬炎迅 ボイス3を再生"><span class="v-ico" aria-hidden="true">▶</span> ボイス③</button>
+            </div>
+            <audio id="voice-enjin-1" src="assets/enjin-voice-1.mp3" preload="none"></audio>
+            <audio id="voice-enjin-2" src="assets/enjin-voice-2.mp3" preload="none"></audio>
+            <audio id="voice-enjin-3" src="assets/enjin-voice-3.mp3" preload="none"></audio>
+          </div>
+        </div>
+      </div>
+      <div class="mini-gallery">
+        <figure class="fig"><img src="assets/settings/enjin-suit.webp" alt="赤と黒のレーシングスーツで身を乗り出す阿久瀬炎迅（斜め）" loading="lazy" /><figcaption>レーシングスーツ（斜め）</figcaption></figure>
+        <figure class="fig"><img src="assets/settings/enjin-run.png" alt="陸上トラックを全力で走る阿久瀬炎迅" loading="lazy" /><figcaption>帰宅部時代（助っ人）</figcaption></figure>
+        <figure class="fig"><img src="assets/settings/enjin-full.png" alt="赤黒ジャケットと白Tシャツの私服で立つ阿久瀬炎迅（全身）" loading="lazy" /><figcaption>私服（全身）</figcaption></figure>
+      </div>
+      <div class="flip-bar"><button class="flip-btn" type="button" data-flip-go="machine">愛機 ENGINE号を見る <span aria-hidden="true">→</span></button></div>
+      </div>
+      <div class="flip-panel m-panel" aria-hidden="true">
+        <div class="p-head">
+          <span class="chip" style="background:#bc3b2a">愛機 ・ MACHINE</span>
+          <span class="code">#03 ENGINE号</span>
+        </div>
+        <figure class="fig m-fig"><img src="assets/settings/machine-engine-real.jpg" alt="サーキットに停まる #03 ENGINE号（実車）― 赤と黒のRED SHARKSカラー、車体にサメのグラフィック。背景にRED SHARKSのボードとWORLD FORMULAの看板" loading="lazy" /></figure>
+        <div class="m-main">
+          <h3>#03 ENGINE号</h3>
+          <p class="catch">「どんな状況にも食らいつく、真紅のサメ」</p>
+          <p class="m-driver">阿久瀬炎迅 専用マシン ／ 紅葉工業 ・ RED SHARKS</p>
+          <table class="spec-table">
+            <tr><th>全長</th><td>5,240 mm</td></tr>
+            <tr><th>セッティング</th><td>加速力と状況変化への対応力を重視した攻撃的なセッティング。コーナー立ち上がりの加速とトラクション性能が核</td></tr>
+            <tr><th>特徴</th><td>ドライバーの感覚を活かすダイレクトな操作感、攻撃的な走りでも安定した後輪グリップ、路面変化に素早く適応できる懐の深さ</td></tr>
+          </table>
+          <figure class="fig" style="margin-top:1rem"><img src="assets/settings/machine-engine.png" alt="#03 ENGINE号のマシン設定シート（構造透視図と基本スペック）" loading="lazy" /><figcaption>設定シート ― 構造透視図と基本スペック</figcaption></figure>
+        </div>
+        <div class="flip-bar start"><button class="flip-btn back" type="button" data-flip-go="char"><span aria-hidden="true">←</span> キャラ紹介に戻る</button></div>
+      </div>
+      </div>
+      </div>
+    </article>
+
+    <div class="machines-real">
+      <figure class="fig">
+        <img src="assets/settings/machine-gear-real.jpg" alt="サーキットに停まる #01 GEAR号（実車）― 黄・白・黒のYELLOW FOXESカラー" loading="lazy" />
+        <figcaption>#01 GEAR号 ― 山吹モータース ／ YELLOW FOXES</figcaption>
+      </figure>
+      <figure class="fig">
+        <img src="assets/settings/machine-bureki-real.jpg" alt="サーキットに停まる #02 BUREKI号（実車）― 深緑と銀のGREEN FALCONSカラー" loading="lazy" />
+        <figcaption>#02 BUREKI号 ― 若葉精機 ／ GREEN FALCONS</figcaption>
+      </figure>
+      <figure class="fig">
+        <img src="assets/settings/machine-engine-real.jpg" alt="サーキットに停まる #03 ENGINE号（実車）― 赤と黒のRED SHARKSカラー" loading="lazy" />
+        <figcaption>#03 ENGINE号 ― 紅葉工業 ／ RED SHARKS</figcaption>
+      </figure>
+    </div>
+
+    <figure class="fig wide-fig">
+      <img src="assets/settings/machines-compare.png" alt="WF参戦3大エースマシンの公式設定資料集（GEAR号・BUREKI号・ENGINE号の比較）" loading="lazy" />
+      <figcaption>公式マシン設定資料集 ― 3台の比較図。共通の基本仕様のうえで、セッティングの傾向が三台三様に分かれる。</figcaption>
+    </figure>
+
+    <!-- 我曽厘 -->
+    <div class="support">
+      <figure class="fig"><img src="assets/settings/gasorin.webp" alt="黄と黒の作業着を着た我曽厘" loading="lazy" /><figcaption>元トップレーサー／現メカニック・我曽厘</figcaption></figure>
+      <div>
+        <h3>我曽 厘 <span class="yomi">がそ りん</span></h3>
+        <p>かつて<b>トップレーサー</b>として活躍し、現在はイエローフォックス（YELLOW FOXES）の<b>メカニック</b>を務める。黒髪ショート、黄×黒の作業着、<b>眉を横切る傷</b>と、柔らかく余裕のある笑みが目印。その眉の傷は、レーサー時代の<b>クラッシュ</b>で負ったもの。復帰できなくなり現役を退いたが、年齢的にも引退の頃合いだったと本人に未練はない。</p>
+        <p>現役時代の走りの核心は、<b>何があっても動じない胆力</b>。予期しない展開やプレッシャーにさらされても走りが乱れなかった。現在はチームの<b>ブレーン</b>でもあり、元トップレーサーとしての経験と戦略眼を生かして、義亜がレース戦略を相談できる相手でもある。人柄は控えめで穏やか、ノリのよい親しみやすいお兄さん。</p>
+        <p>炎迅がメカニックとして働いていた頃の先輩で、炎迅のレーサーになる夢を知り、秘密の練習を支える<b>「共犯者」</b>になった。義亜と協力して炎迅の参戦を後押しし、炎迅の勝利を聞かれて<b>「……勝ちますよ。経験がそう言ってる。」</b>と断言した人。</p>
+        <p>そして<b>番鳥武歴が、その走りに惚れた人</b>でもある。武歴はレースに出ることになった際、勉強のために見た過去のレース映像で厘の走りに恋した。「何が起きても乱れない正確な走り」は、精度・安定性・再現性を追求する武歴にとって<b>最高の理想形</b>。クラッシュがなければ同じレースで競えたかもしれないと惜しみ、厘本人の前では緊張して言葉を噛んでしまう。武歴の<b>眉のピアス風シール</b>は、厘へのリスペクトが由来（実際に穴を開けたピアスではない）。</p>
+      </div>
+      <div class="voice-row voice-row--gasorin" aria-label="我曽厘 ボイス">
+        <span class="voice-label">VOICE</span>
+        <div class="voice-btns">
+        <button class="voice-btn" type="button" data-voice-btn="gasorin-1" aria-label="我曽厘 ボイス1を再生"><span class="v-ico" aria-hidden="true">▶</span> ボイス①</button>
+        <button class="voice-btn" type="button" data-voice-btn="gasorin-2" aria-label="我曽厘 ボイス2を再生"><span class="v-ico" aria-hidden="true">▶</span> ボイス②</button>
+        <button class="voice-btn" type="button" data-voice-btn="gasorin-3" aria-label="我曽厘 ボイス3を再生"><span class="v-ico" aria-hidden="true">▶</span> ボイス③</button>
+        </div>
+        <audio id="voice-gasorin-1" src="assets/gasorin-voice-1.mp3" preload="none"></audio>
+        <audio id="voice-gasorin-2" src="assets/gasorin-voice-2.mp3" preload="none"></audio>
+        <audio id="voice-gasorin-3" src="assets/gasorin-voice-3.mp3" preload="none"></audio>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ===== 用語集 ===== -->
+  <section id="glossary">
+    <div class="sec-head"><h2>用語集</h2><span class="en">GLOSSARY ― レース入門</span></div>
+    <p class="lead">
+      分からない用語は、ここで<b>チェック</b>！ 物語に出てくる<b>レース用語</b>、全32語を五十音順に収録。検索はひらがな・カタカナ・英語にも対応。
+    </p>
+    <div class="gloss-search">
+      <label for="glossInput">用語を検索</label>
+      <input id="glossInput" type="search" placeholder="例：ぴっと ／ ピット ／ pit ／ 予選" autocomplete="off" />
+      <span class="gloss-count" id="glossCount" role="status"></span>
+    </div>
+    <div id="glossList"></div>
+    <p class="gloss-empty" id="glossEmpty" hidden>その言葉は用語集に未収録。別の表記（ひらがな・カタカナ・英語）でも試してみて。</p>
+  </section>
+
+  <!-- ===== 漫画 ===== -->
+  <section id="manga">
+    <div class="sec-head"><h2>漫画</h2><span class="en">MANGA ― 全3巻</span></div>
+    <p class="lead">
+      漫画版『Can't ストップ 円陣ッ!!』、<b>全3巻</b>。各巻の表紙は、レーサーとしての「現在」と、かつての姿「過去」を一枚に収めたデザイン。
+      第1巻、<b>試し読み先行公開中</b>――本編のほんの一部、冒頭8ページの公開。第2巻・第3巻、近日公開。
+    </p>
+
+    <div class="manga-vols">
+      <article class="vol">
+        <div class="v-cover">
+          <span class="v-badge">試し読み先行公開中！</span>
+          <img src="assets/manga/cover-gear.jpg" alt="漫画版 第1巻の表紙 ― 倉地義亜（GEAR）。左半分はレーシングスーツ姿の現在、右半分はモデル時代の過去" loading="lazy" />
+        </div>
+        <h3>第1巻 <span class="v-code">GEAR</span></h3>
+        <p>倉地義亜がサーキットへ招かれる、物語のはじまり。冒頭8ページを試し読み公開中。</p>
+        <div class="v-actions"><a class="btn primary" href="#manga-reader">試し読みする</a></div>
+      </article>
+
+      <article class="vol soon">
+        <div class="v-cover">
+          <img src="assets/manga/cover-brake.jpg" alt="漫画版 第2巻の表紙 ― 番鳥武歴（BRAKE）。左半分はレーシングスーツ姿の現在、右半分はテストドライバー時代の過去" loading="lazy" />
+          <div class="v-soon" aria-hidden="true"><span>COMING<br />SOON</span></div>
+        </div>
+        <h3>第2巻 <span class="v-code">BRAKE</span></h3>
+        <p>番鳥武歴の巻。近日公開予定。</p>
+      </article>
+
+      <article class="vol soon">
+        <div class="v-cover">
+          <img src="assets/manga/cover-engine.jpg" alt="漫画版 第3巻の表紙 ― 阿久瀬炎迅（ENGINE）。左半分はレーシングスーツ姿の現在、右半分はメカニック時代の過去" loading="lazy" />
+          <div class="v-soon" aria-hidden="true"><span>COMING<br />SOON</span></div>
+        </div>
+        <h3>第3巻 <span class="v-code">ENGINE</span></h3>
+        <p>阿久瀬炎迅の巻。近日公開予定。</p>
+      </article>
+    </div>
+
+    <div class="manga-reader-wrap" id="manga-reader">
+      <h3 class="serif" style="font-size:1.25rem;margin:0 0 .8rem">第1巻 試し読み（全8ページ）</h3>
+      <div class="viewer-shell" id="mViewerShell">
+        <div class="viewer-status" id="mViewerStatus" role="status"></div>
+
+        <div class="toolbar" aria-label="漫画ビューア操作">
+          <button class="tbtn" id="mNextBtn" type="button">← 次のページ</button>
+          <span class="page-ind">
+            <input id="mPageInput" type="number" inputmode="numeric" min="1" value="1" aria-label="漫画のページ番号" />
+            <span>/ <span id="mPageTotal">―</span></span>
+          </span>
+          <button class="tbtn" id="mPrevBtn" type="button">前のページ →</button>
+          <span class="spacer"></span>
+          <button class="tbtn" id="mZoomOut" type="button" aria-label="縮小">− 縮小</button>
+          <span class="page-ind" id="mZoomLabel">100%</span>
+          <button class="tbtn" id="mZoomIn" type="button" aria-label="拡大">＋ 拡大</button>
+        </div>
+
+        <div class="progress" aria-hidden="true"><i id="mProgressBar"></i></div>
+
+        <div class="sheet-wrap">
+          <div class="sheet" id="mSheet">
+            <div class="loading" id="mSheetLoading">ページ読み込み中…</div>
+            <img id="mPageImg" hidden alt="漫画 第1巻のページ画像" />
+            <div class="loading" id="mSheetError" hidden>
+              このページ画像を読み込めなかった。<br />
+              通信状態を確認して、もう一度試して。<br />
+              <button class="btn" id="mRetryBtn" type="button" style="margin-top:1rem">もう一度読み込む</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="bottom-nav">
+          <button class="tbtn" id="mNextBtn2" type="button">← 次のページ</button>
+          <span class="chap-now" id="mChapNow"></span>
+          <button class="tbtn" id="mPrevBtn2" type="button">前のページ →</button>
+        </div>
+      </div>
+      <p class="viewer-help">
+        操作：漫画式に右から左へ読む形式。左側のボタン／左タップ／右スワイプ／キーボードの ← キーで次のページへ、右側のボタン／右タップ／左スワイプ／ → キーで前のページへ。
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== 小説 ===== -->
+  <section id="novel">
+    <div class="sec-head"><h2>小説</h2><span class="en">NOVEL ― 第一部「まだ知らない世界」</span></div>
+    <p class="lead">
+      漫画と並ぶ、もう一つの『Can't ストップ 円陣ッ!!』。第一部<b>「まだ知らない世界」</b>、義亜の出会いから初優勝まで、<b>全24章・全103ページ（完結）</b>。
+      3人のシェアハウス――倉地邸での同居の日々と、WORLD FORMULAでの戦いを、文章でじっくり追う物語。
+    </p>
+    <figure class="novel-cover">
+      <a href="#reader" aria-label="小説を読む（リーダーへ移動）">
+        <img src="assets/novel-cover.jpg" alt="小説『Can't ストップ 円陣ッ!!』第一部 表紙 ― 夜のサーキットを背景に並ぶ倉地義亜、番鳥武歴、阿久瀬炎迅。タイトルロゴの下にレフトトースト、左上に著者名「残飯処理パン」" width="1232" height="1632" loading="lazy" />
+      </a>
+      <figcaption>表紙を押すと、リーダーで読める</figcaption>
+    </figure>
+    <div class="dl-row" style="margin-top:1.2rem">
+      <a class="btn primary" href="#reader">小説を読む</a>
+      <a class="btn" href="#toc">目次を見る</a>
+      <a class="btn gold dl-btn" href="assets/novel.pdf" download="Cant_Stop_Enjin_Part1.pdf">PDFをダウンロード</a>
+    </div>
+  </section>
+
+  <!-- ===== 目次 ===== -->
+  <section id="toc">
+    <div class="sec-head"><h2>小説 ― 目次</h2><span class="en">CONTENTS ― 第一部「まだ知らない世界」</span></div>
+    <p class="toc-legend" aria-label="目次の色分け凡例">
+      <span class="lg"><span class="mkdot gear" aria-hidden="true"></span>黄＝義亜メイン（第1〜5章）</span>
+      <span class="lg"><span class="mkdot bureki" aria-hidden="true"></span>緑＝武歴メイン（第6〜10章）</span>
+      <span class="lg"><span class="mkdot engine" aria-hidden="true"></span>赤＝炎迅メイン（第11〜23章）</span>
+      <span class="lg"><span class="mkdot none" aria-hidden="true"></span>グレー＝三人の群像回（第24章）</span>
+    </p>
+    <ol class="toc" id="tocList"></ol>
+    <p class="viewer-help">章タイトルを押すと、下のビューアへ移動して、その章の最初のページが開く。右端の数字は開始ページ。</p>
+  </section>
+
+  <!-- ===== ビューア ===== -->
+  <section id="reader">
+    <div class="sec-head"><h2>小説 ― 読む</h2><span class="en">READER ― 全103ページ</span></div>
+
+    <div class="viewer-shell" id="viewerShell">
+      <div class="viewer-status" id="viewerStatus" role="status"></div>
+
+      <div class="toolbar" aria-label="ビューア操作">
+        <button class="tbtn" id="nextBtn" type="button">← 次のページ</button>
+        <span class="page-ind">
+          <input id="pageInput" type="number" inputmode="numeric" min="1" value="1" aria-label="ページ番号" />
+          <span>/ <span id="pageTotal">―</span></span>
+        </span>
+        <button class="tbtn" id="prevBtn" type="button">前のページ →</button>
+        <span class="spacer"></span>
+        <button class="tbtn" id="zoomOut" type="button" aria-label="縮小">− 縮小</button>
+        <span class="page-ind" id="zoomLabel">100%</span>
+        <button class="tbtn" id="zoomIn" type="button" aria-label="拡大">＋ 拡大</button>
+      </div>
+
+      <div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+
+      <div class="sheet-wrap">
+        <div class="sheet" id="sheet">
+          <div class="loading" id="sheetLoading">ページ読み込み中…</div>
+          <img id="pageImg" hidden alt="小説のページ画像" />
+          <div class="loading" id="sheetError" hidden>
+            このページ画像を読み込めなかった。<br />
+            通信状態を確認して、もう一度試して。<br />
+            <button class="btn" id="retryBtn" type="button" style="margin-top:1rem">もう一度読み込む</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="bottom-nav">
+        <button class="tbtn" id="nextBtn2" type="button">← 次のページ</button>
+        <span class="chap-now" id="chapNow"></span>
+        <button class="tbtn" id="prevBtn2" type="button">前のページ →</button>
+      </div>
+    </div>
+
+    <p class="viewer-help">
+      操作：ページは右から左へ進む形式（漫画式）。左側のボタン／左タップ／右スワイプ／キーボードの ← キーで次のページへ、右側のボタン／右タップ／左スワイプ／ → キーで前のページへ。
+      ページ番号を入力して Enter を押すと、そのページへ移動。
+    </p>
+
+    <div class="dl-row" id="download">
+      <a class="btn gold dl-btn" href="assets/novel.pdf" download="Cant_Stop_Enjin_Part1.pdf">PDFをダウンロード（全103ページ）</a>
+    </div>
+  </section>
+
+  <!-- ===== AIチャット ===== -->
+  <section id="aichat">
+    <div class="sec-head"><h2>AIチャット</h2><span class="en">AI CHAT</span></div>
+    <p class="lead">
+      <b>Zeta</b>、<b>Talelynx</b>にて近日公開予定！
+    </p>
+  </section>
+
+  <!-- ===== サウンドトラック ===== -->
+  <section id="soundtrack">
+    <div class="sec-head"><h2>サウンドトラック</h2><span class="en">SOUNDTRACK</span></div>
+    <p class="lead">
+      『Can't ストップ 円陣ッ!!』の楽曲を集めたプレイリスト<b>「🚥」</b>（作：ohokzanpankune）を、音楽生成サービス <b>Suno</b> で公開中。
+      3人のマシンの名を冠したユーロビートと、「Don't sTOP 煙塵」――疾走感あふれる全4曲のサウンドトラック。
+    </p>
+    <div class="ost-box">
+      <div class="ost-head">
+        <span class="ost-title">プレイリスト「🚥」</span>
+        <span class="ost-meta">全4曲 ・ 約14分</span>
+      </div>
+      <ol class="tracklist">
+        <li>
+          <span class="t-no">1</span>
+          <span class="t-dot" style="background:var(--green)" aria-hidden="true"></span>
+          <span class="t-name">BRAKE</span>
+          <span class="t-time">3:34</span>
+        </li>
+        <li>
+          <span class="t-no">2</span>
+          <span class="t-dot" style="background:var(--red)" aria-hidden="true"></span>
+          <span class="t-name">ENGINE</span>
+          <span class="t-time">3:18</span>
+        </li>
+        <li>
+          <span class="t-no">3</span>
+          <span class="t-dot" style="background:var(--yellow)" aria-hidden="true"></span>
+          <span class="t-name">GEAR</span>
+          <span class="t-time">3:44</span>
+        </li>
+        <li>
+          <span class="t-no">4</span>
+          <span class="t-dot" style="background:#141414" aria-hidden="true"></span>
+          <span class="t-name">Don't sTOP 煙塵</span>
+          <span class="t-time">3:27</span>
+        </li>
+      </ol>
+      <div class="ost-actions">
+        <a class="btn primary" href="https://suno.com/s/aIu29qQaUqlWvlyu" target="_blank" rel="noopener">Sunoで聴く</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 設定資料 ===== -->
+  <section id="world">
+    <div class="sec-head"><h2>設定資料</h2><span class="en">SETTINGS ― WORLD FORMULA ／ 倉地邸</span></div>
+
+    <h3 class="serif" style="font-size:1.25rem;margin:0 0 .6rem">WORLD FORMULA（WF）</h3>
+    <p class="lead">
+      三人が戦うのは、世界各国を転戦する国際フォーミュラレース <b>WORLD FORMULA</b>。
+      競技は<b>基本性能を揃えたワンメイク系</b>で、エンジン出力・車体の基本構造・安全装備は共通規格。
+      勝敗を分けるのは、各チームが規則の範囲で煮詰める<b>セッティング</b>と、ドライバーの走行スタイルそのもの。
+      三人は同じチームではなく、それぞれ別の企業が運営するライバルチームに所属する三つ巴の構図だ。
+    </p>
+    <table class="spec-table" style="max-width:640px">
+      <tr><th>エンジン</th><td>2.0 L 直列4気筒ターボ（WF共通仕様）</td></tr>
+      <tr><th>最高出力</th><td>約550 PS（WF共通）</td></tr>
+      <tr><th>トランスミッション</th><td>6速シーケンシャル</td></tr>
+      <tr><th>燃料タンク容量</th><td>約100 L（WF規格）</td></tr>
+      <tr><th>ホイールベース</th><td>3,085 mm</td></tr>
+      <tr><th>全幅 ／ 全高</th><td>1,910 mm ／ 960 mm</td></tr>
+      <tr><th>車両重量</th><td>670 kg</td></tr>
+      <tr><th>最低地上高</th><td>30 mm</td></tr>
+    </table>
+
+    <h3 class="serif" style="font-size:1.25rem;margin:2.2rem 0 0">所属チーム</h3>
+    <table class="contrast">
+      <tr><th>倉地 義亜 #01</th><td><b>山吹モータース ／ YELLOW FOXES</b>（狐）― 黄・白・黒／ゴールド。白を基調に金と黄色を効かせた、高級感と洗練のブランド。<br /><a class="team-link team-link--yamabuki" href="../shan-chui-motasu-yellow-foxes-gong-shi-saito/" target="_blank" rel="noopener">チーム公式サイト <span class="arr" aria-hidden="true">▶</span></a></td></tr>
+      <tr><th>番鳥 武歴 #02</th><td><b>若葉精機 ／ GREEN FALCONS</b>（隼）― 緑・銀・黒。深緑と黒と銀、工学的な硬派さと精密さのブランド。<br /><a class="team-link team-link--wakaba" href="../ruo-xie-jing-ji-green-falcons-gong-shi-saito/" target="_blank" rel="noopener">チーム公式サイト <span class="arr" aria-hidden="true">▶</span></a></td></tr>
+      <tr><th>阿久瀬 炎迅 #03</th><td><b>紅葉工業 ／ RED SHARKS</b>（鮫）― 赤・橙・黒。太く力強い、攻撃的なスポーツブランド。<br /><a class="team-link team-link--momiji" href="../hong-xie-gong-ye-red-sharks-gong-shi-saito/" target="_blank" rel="noopener">チーム公式サイト <span class="arr" aria-hidden="true">▶</span></a></td></tr>
+    </table>
+
+    <h3 class="serif" style="font-size:1.25rem;margin:2.4rem 0 .6rem">倉地邸（シェアハウス）</h3>
+    <p class="lead">
+      世界で戦う3人のレーサーが暮らす、ガレージ付きの邸宅。レーサーになりたてで金銭的余裕のなかった炎迅が義亜の家に住む流れとなり、後に武歴も同居した。
+      三人は対等な同居人で、家事分担も決まっている（義亜＝掃除・洗濯・衣類ケア／武歴＝料理・生活管理／炎迅＝買い出し・雑用・力仕事・修理）。
+    </p>
+    <div class="house-grid">
+      <figure class="fig"><img src="assets/settings/house-exterior.png" alt="倉地邸の外観（ガレージのあるモダンな邸宅）" loading="lazy" /><figcaption>外観 ― 大きなガレージのあるモダンな豪邸</figcaption></figure>
+      <figure class="fig"><img src="assets/settings/house-interior.png" alt="倉地邸の内装イメージ集（リビング、キッチン、音楽室、トレーニング室、シミュレーター室、ガレージなど）" loading="lazy" /><figcaption>内装 ― リビング、キッチン、音楽室、個室、トレーニング室、シミュレーター室、ガレージ等</figcaption></figure>
+    </div>
+    <table class="spec-table" style="max-width:640px">
+      <tr><th>所在地</th><td>東京都大田区（羽田空港へ車で約15分）</td></tr>
+      <tr><th>構造</th><td>鉄筋コンクリート造（一部鉄骨）、地上2階・地下1階</td></tr>
+      <tr><th>延床面積</th><td>約520㎡（約157坪）＝ 2F 約160㎡ ／ 1F 約220㎡ ／ B1F 約140㎡</td></tr>
+      <tr><th>間取り</th><td>3LDK＋多目的スペース。3人の個室は全て専用バスルーム付き</td></tr>
+    </table>
+    <ul class="floor-list">
+      <li><span class="fl">2F</span><b>プライベートフロア</b> ― ギアの部屋（約28.0帖）、ブレキの部屋（約20.0帖）、エンジンの部屋（約20.0帖）。各室に専用バスルーム・ウォークインクローゼット、共用ホール。</li>
+      <li><span class="fl">1F</span><b>共用生活フロア</b> ― リビング（約32.0帖）、ダイニング（約16.0帖）、キッチン（約14.0帖）、パントリー（約6.0帖）、ランドリールーム（約8.0帖）、玄関ホール（約12.0帖）、テラス、ゲストトイレ、ガレージ（約72.0帖・4〜5台収容）。</li>
+      <li><span class="fl">B1F</span><b>趣味・トレーニングフロア</b> ― トレーニングルーム（約28.0帖）、レーシングシミュレーター室（約20.0帖）、防音ヴァイオリンルーム（約16.0帖）、シャワー・更衣室（約8.0帖）、収納室（約12.0帖）。</li>
+    </ul>
+    <figure class="fig wide-fig">
+      <img src="assets/settings/house-plan.png" alt="倉地邸（シェアハウス）の間取り図 ― 東京・大田区、地上2階・地下1階" loading="lazy" />
+      <figcaption>倉地邸 間取り図 ― 2Fは3人の個室、1Fは共用生活フロアとガレージ、B1Fはトレーニング・シミュレーター・防音ヴァイオリンルーム。</figcaption>
+    </figure>
+    <div class="chores">
+      <div class="chore"><div class="who"><span class="dot" style="background:#e9b10c"></span>義亜の担当</div><p>掃除・洗濯・衣類ケア</p></div>
+      <div class="chore"><div class="who"><span class="dot" style="background:#2e9e5b"></span>武歴の担当</div><p>料理・生活管理（体調に合わせた塩分調整まで担う）</p></div>
+      <div class="chore"><div class="who"><span class="dot" style="background:#d8482f"></span>炎迅の担当</div><p>買い出し・雑用・力仕事・修理</p></div>
+    </div>
+  </section>
+
+  <!-- ===== 外部公開・シェア ===== -->
+  <section id="share">
+    <div class="sec-head"><h2>外部公開・シェア</h2><span class="en">PUBLISH &amp; SHARE</span></div>
+    <p class="lead">
+      このサイトは、<b>HTML・画像・PDFだけでできた静的サイト</b>。サーバーやデータベースは不要。
+      静的ホスティングにファイル一式を置くだけで、誰でもURLから読める形で外部公開可能。
+    </p>
+    <div class="steps">
+      <div class="step">
+        <span class="num">1</span><h3>公開先を決める</h3>
+        <p><b>Netlify Drop / GitHub Pages / Cloudflare Pages / Vercel</b> など、無料の静的ホスティングで十分。独自ドメインを持っていれば、そちらへの割り当ても可能。</p>
+      </div>
+      <div class="step">
+        <span class="num">2</span><h3>ファイル一式をアップロード</h3>
+        <p><code>index.html</code> と <code>assets</code> フォルダ（本編PDF <code>novel.pdf</code>、設定画像、タイトルロゴ <code>logo.png</code>）を、<b>フォルダ構成そのまま</b>で置く。これで公開完了。</p>
+      </div>
+      <div class="step">
+        <span class="num">3</span><h3>発行されたURLを共有する</h3>
+        <p>ホスティングから<b>公開URL</b>が発行される。そのURLをSNSやプロフィールに貼るだけ。このページには <b>OGP（リンクカード）設定</b>入り。リンクを貼ると、タイトルと画像付きのカードで表示される。</p>
+      </div>
+      <div class="step">
+        <span class="num">4</span><h3>更新は差し替えるだけ</h3>
+        <p>誤字の修正やページの追加は、<b>ファイルを差し替えて再アップロード</b>すれば、同じURLのまま中身だけ更新可能。読者に新しいURLを伝え直す必要もなし。</p>
+      </div>
+    </div>
+    <div class="share-box">
+      <h3>読んでくれる人を増やそう!!</h3>
+      <div class="share-actions">
+        <button class="btn primary" id="shareBtn" type="button">シェアする</button>
+        <button class="btn" id="copyBtn" type="button">紹介文をコピー</button>
+        <span class="share-msg" id="shareMsg" role="status"></span>
+      </div>
+    </div>
+    <p class="src-note">※公開の際は、著者名「残飯処理パン」の表記と、このページのクレジットを残すこと。作品本文・画像の無断転載・再配布は禁止。</p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="ft">Can't ストップ 円陣ッ!! 公式サイト</div>
+  熱血青春群像劇 ― 漫画 ／ 小説 第一部「まだ知らない世界」 ／ サウンドトラック<br />
+  著：残飯処理パン
+</footer>
+
+<script>
+/* ============================================================
+   本編は assets/novel.pdf（ダウンロード用）と、
+   ビューア表示用のページ画像 assets/pages/p-001.jpg 〜 p-103.jpg を使用。
+   PDFを差し替える場合は、ページ画像も合わせて再生成すること。
+   ============================================================ */
+
+/* 目次データ */
+/* m はその章のメインキャラ（区間基準で割り当て）。
+   第1〜5章=義亜メイン gear（黄）／第6〜10章=武歴メイン bureki（緑）／
+   第11〜23章=炎迅メイン engine（赤）／第24章=三人の群像回（m なし、グレー）。
+   p は各章の開始ページ（全103ページ中、章見出しのあるページ。ページ画像で目視確認済み）。 */
+var CHAPTERS = [
+  {no:'第一章', title:'退屈な招待', m:'gear', p:1},
+  {no:'第二章', title:'線の向こう', m:'gear', p:4},
+  {no:'第三章', title:'まだ見ぬ自分', m:'gear', p:7},
+  {no:'第四章', title:'残響', m:'gear', p:9},
+  {no:'第五章', title:'初めての疾走', m:'gear', p:13},
+  {no:'第六章', title:'王者の孤独', m:'bureki', p:17},
+  {no:'第七章', title:'硝子のような軌跡', m:'bureki', p:21},
+  {no:'第八章', title:'宝物の名前', m:'bureki', p:27},
+  {no:'第九章', title:'想定の外側', m:'bureki', p:32},
+  {no:'第十章', title:'それでも、走りたい', m:'bureki', p:39},
+  {no:'第十一章', title:'車の声', m:'engine', p:43},
+  {no:'第十二章', title:'いつか、走る日', m:'engine', p:49},
+  {no:'第十三章', title:'猫ちゃんのおやつ', m:'engine', p:53},
+  {no:'第十四章', title:'勝算', m:'engine', p:59},
+  {no:'第十五章', title:'昼と夜の軌跡', m:'engine', p:64},
+  {no:'第十六章', title:'三人の対面', m:'engine', p:67},
+  {no:'第十七章', title:'最高の景色', m:'engine', p:72},
+  {no:'第十八章', title:'気配の外', m:'engine', p:75},
+  {no:'第十九章', title:'爆抜き', m:'engine', p:78},
+  {no:'第二十章', title:'初優勝', m:'engine', p:81},
+  {no:'第二十一章', title:'いちばん高いところ', m:'engine', p:85},
+  {no:'第二十二章', title:'走ったよ、勝ったよ', m:'engine', p:88},
+  {no:'第二十三章', title:'帰る場所', m:'engine', p:92},
+  {no:'第二十四章', title:'帰る場所', p:95}
+];
+
+/* ---------- 目次を描画 ---------- */
+var tocList = document.getElementById('tocList');
+function addTocItem(ch){
+  var li = document.createElement('li');
+  li.className = ch.m ? 'main-' + ch.m : 'main-none';
+  var b = document.createElement('button');
+  b.type = 'button';
+  b.innerHTML = '<span class="no"></span><span class="mkdot" aria-hidden="true"></span><span class="tt"></span><span class="pg"></span>';
+  b.querySelector('.no').textContent = ch.no;
+  b.querySelector('.mkdot').classList.add(ch.m || 'none');
+  b.querySelector('.tt').textContent = ch.title;
+  b.querySelector('.pg').textContent = 'p.' + ch.p;
+  b.setAttribute('aria-label', ch.no + '『' + ch.title + '』を読む（' + ch.p + 'ページから）');
+  b.addEventListener('click', function(){
+    showPage(ch.p);
+    document.getElementById('reader').scrollIntoView({behavior:'smooth'});
+  });
+  li.appendChild(b);
+  tocList.appendChild(li);
+}
+CHAPTERS.forEach(addTocItem);
+
+/* ---------- ビューア（全ページを画像で表示：スマホでもそのまま読める） ---------- */
+var sheet      = document.getElementById('sheet');
+var loadingEl  = document.getElementById('sheetLoading');
+var errorEl    = document.getElementById('sheetError');
+var pageImg    = document.getElementById('pageImg');
+var statusEl   = document.getElementById('viewerStatus');
+var pageInput  = document.getElementById('pageInput');
+var pageTotal  = document.getElementById('pageTotal');
+var progressBar= document.getElementById('progressBar');
+var chapNow    = document.getElementById('chapNow');
+var zoomLabel  = document.getElementById('zoomLabel');
+var prevBtns   = [document.getElementById('prevBtn'), document.getElementById('prevBtn2')];
+var nextBtns   = [document.getElementById('nextBtn'), document.getElementById('nextBtn2')];
+
+var totalPages = 103;    /* 本編の総ページ数（全103ページで完結） */
+var currentPage = 1;
+var zoom = 1.0;
+var loadToken = 0;
+
+function pageSrc(num){
+  var s = String(num);
+  while(s.length < 3) s = '0' + s;
+  return 'assets/pages/p-' + s + '.jpg';
+}
+function setStatus(html){
+  if(html){ statusEl.innerHTML = html; statusEl.classList.add('show'); }
+  else { statusEl.classList.remove('show'); statusEl.innerHTML=''; }
+}
+function applyZoom(){
+  if(zoom <= 1){
+    pageImg.style.width = '100%'; pageImg.style.maxWidth = '100%'; sheet.style.overflowX = 'hidden';
+  } else {
+    pageImg.style.width = (zoom*100)+'%'; pageImg.style.maxWidth = 'none'; sheet.style.overflowX = 'auto';
+  }
+}
+function updateUI(){
+  pageTotal.textContent = String(totalPages);
+  pageInput.value = currentPage;
+  pageInput.max = totalPages;
+  progressBar.style.width = (currentPage/totalPages*100)+'%';
+  prevBtns.forEach(function(b){ b.disabled = currentPage<=1; });
+  nextBtns.forEach(function(b){ b.disabled = currentPage>=totalPages; });
+  zoomLabel.textContent = Math.round(zoom*100)+'%';
+  chapNow.textContent = currentPage+' ページ目 / 全'+totalPages+'ページ';
+}
+function animateSheet(){
+  sheet.classList.remove('turning');
+  void sheet.offsetWidth;
+  sheet.classList.add('turning');
+}
+function preload(num){
+  if(num < 1 || num > totalPages) return;
+  var im = new Image();
+  im.src = pageSrc(num);
+}
+function showPage(num){
+  num = Math.max(1, Math.min(totalPages, num));
+  currentPage = num;
+  var token = ++loadToken;
+  loadingEl.hidden = false;
+  errorEl.hidden = true;
+  pageImg.hidden = true;
+  pageImg.alt = '『Can\'t ストップ 円陣ッ!!』第一部 '+num+'ページ目';
+  pageImg.onload = function(){
+    if(token !== loadToken) return;
+    loadingEl.hidden = true;
+    pageImg.hidden = false;
+    animateSheet();
+    preload(num+1); preload(num-1);
+  };
+  pageImg.onerror = function(){
+    if(token !== loadToken) return;
+    loadingEl.hidden = true;
+    pageImg.hidden = true;
+    errorEl.hidden = false;
+  };
+  pageImg.src = pageSrc(num);
+  if(pageImg.complete && pageImg.naturalWidth > 0){ pageImg.onload(); }
+  applyZoom();
+  updateUI();
+}
+function goPrev(){ if(currentPage>1) showPage(currentPage-1); }
+function goNext(){ if(currentPage<totalPages) showPage(currentPage+1); }
+
+prevBtns.forEach(function(b){ b.addEventListener('click', goPrev); });
+nextBtns.forEach(function(b){ b.addEventListener('click', goNext); });
+document.getElementById('retryBtn').addEventListener('click', function(){ showPage(currentPage); });
+pageInput.addEventListener('change', function(){
+  var v = parseInt(pageInput.value, 10);
+  if(!isNaN(v)) showPage(v); else pageInput.value = currentPage;
+});
+pageInput.addEventListener('keydown', function(e){ if(e.key==='Enter'){ pageInput.blur(); } });
+
+document.getElementById('zoomIn').addEventListener('click', function(){
+  zoom = Math.min(2.2, Math.round((zoom+0.2)*10)/10);
+  applyZoom(); updateUI();
+});
+document.getElementById('zoomOut').addEventListener('click', function(){
+  zoom = Math.max(0.5, Math.round((zoom-0.2)*10)/10);
+  applyZoom(); updateUI();
+});
+
+/* キーボード操作は、漫画リーダーと共通のハンドラ（末尾のスクリプト）で処理する。
+   進行方向は漫画式：← = 次のページ、→ = 前のページ */
+/* スワイプ（右へスワイプで進む／左へスワイプで戻る） */
+var touchX = null;
+sheet.addEventListener('touchstart', function(e){ touchX = e.changedTouches[0].clientX; }, {passive:true});
+sheet.addEventListener('touchend', function(e){
+  if(touchX === null) return;
+  var dx = e.changedTouches[0].clientX - touchX;
+  if(Math.abs(dx) > 55){ if(dx > 0) goNext(); else goPrev(); }
+  touchX = null;
+}, {passive:true});
+/* 画像の左右タップ（左タップで進む／右タップで戻る） */
+sheet.addEventListener('click', function(e){
+  if(zoom > 1) return;
+  var r = sheet.getBoundingClientRect();
+  var x = (e.clientX - r.left) / r.width;
+  if(x < 0.22) goNext(); else if(x > 0.78) goPrev();
+});
+/* ---------- ビューア初期化 ---------- */
+setStatus('本編 全103ページをそのまま表示中。ボタン・スワイプ・ページ番号入力で移動できる。');
+showPage(1);
+</script>
+<script>
+/* ---------- シェア・紹介文コピー ---------- */
+var SHARE_TEXT = '『Can\'t ストップ 円陣ッ!!』公式サイト ― スターティングライトの熱血青春群像劇!! あらすじ・キャラクター・漫画・小説・設定資料を公開中。著・残飯処理パン';
+var shareMsg = document.getElementById('shareMsg');
+function copyShareText(done){
+  function fallback(){
+    var ta = document.createElement('textarea');
+    ta.value = SHARE_TEXT;
+    ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); done(true); } catch(e){ done(false); }
+    document.body.removeChild(ta);
+  }
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(SHARE_TEXT).then(function(){ done(true); }, fallback);
+  } else { fallback(); }
+}
+document.getElementById('shareBtn').addEventListener('click', function(){
+  if(navigator.share){
+    navigator.share({title: document.title, text: SHARE_TEXT}).catch(function(){});
+  } else {
+    copyShareText(function(ok){
+      shareMsg.textContent = ok ? '紹介文をコピーした。SNSに貼って使って。' : 'コピーできなかった。';
+    });
+  }
+});
+document.getElementById('copyBtn').addEventListener('click', function(){
+  copyShareText(function(ok){
+    shareMsg.textContent = ok ? '紹介文をコピーした!' : 'コピーできなかった。';
+  });
+});
+</script>
+<script>
+/* ---------- トップバー（ロゴ＋ナビ）の開閉 ----------
+   スマホ（〜720px）は初期状態で閉じておき、「メニュー」ボタンで開閉。
+   PCでは従来通り開いた状態で始まり、ボタンで閉じることもできる。
+   スマホでナビのリンクを押したら、自動で閉じて本文へ移動する。 */
+(function(){
+  var bar = document.getElementById('topbar');
+  var btn = document.getElementById('menuBtn');
+  var nav = document.getElementById('siteNav');
+  if(!bar || !btn || !nav) return;
+  var mq = window.matchMedia('(max-width: 720px)');
+  function isOpen(){
+    return mq.matches ? bar.classList.contains('menu-open')
+                      : !bar.classList.contains('menu-closed');
+  }
+  function render(){ btn.setAttribute('aria-expanded', isOpen() ? 'true' : 'false'); }
+  function setOpen(open){
+    if(mq.matches){ bar.classList.toggle('menu-open', open); }
+    else { bar.classList.toggle('menu-closed', !open); }
+    render();
+  }
+  btn.addEventListener('click', function(){ setOpen(!isOpen()); });
+  nav.addEventListener('click', function(e){
+    var a = e.target && e.target.closest ? e.target.closest('a') : null;
+    if(a && mq.matches) setOpen(false);
+  });
+  if(mq.addEventListener) mq.addEventListener('change', render);
+  render();
+})();
+</script>
+<script>
+/* ---------- キャラ紹介 ⇔ 愛機紹介 カードスライダー ---------- */
+(function(){
+  var cards = document.querySelectorAll('[data-flip]');
+  function syncHeight(card){
+    var vp = card.querySelector('.flip-viewport');
+    var panels = card.querySelectorAll('.flip-panel');
+    var active = card.classList.contains('show-machine') ? panels[1] : panels[0];
+    if(vp && active) vp.style.height = active.offsetHeight + 'px';
+  }
+  function syncAll(){ for(var i=0;i<cards.length;i++) syncHeight(cards[i]); }
+  for(var i=0;i<cards.length;i++){
+    (function(card){
+      var panels = card.querySelectorAll('.flip-panel');
+      function setPanelState(){
+        var machine = card.classList.contains('show-machine');
+        panels[0].setAttribute('aria-hidden', machine ? 'true' : 'false');
+        panels[1].setAttribute('aria-hidden', machine ? 'false' : 'true');
+        if('inert' in panels[0]){ panels[0].inert = machine; panels[1].inert = !machine; }
+      }
+      var btns = card.querySelectorAll('[data-flip-go]');
+      for(var j=0;j<btns.length;j++){
+        btns[j].addEventListener('click', function(){
+          var toMachine = this.getAttribute('data-flip-go') === 'machine';
+          card.classList.toggle('show-machine', toMachine);
+          setPanelState();
+          syncHeight(card);
+        });
+      }
+      setPanelState();
+      syncHeight(card);
+    })(cards[i]);
+  }
+  window.addEventListener('resize', syncAll);
+  window.addEventListener('load', syncAll);
+})();
+</script>
+<script>
+/* ============================================================
+   漫画リーダー（第1巻 試し読み・全8ページ）
+   画像は assets/manga/mp-001.jpg 〜 mp-008.jpg。
+   進行方向は漫画式（右から左）：左ボタン／←キー＝次のページ。
+   ============================================================ */
+var mSheet      = document.getElementById('mSheet');
+var mLoadingEl  = document.getElementById('mSheetLoading');
+var mErrorEl    = document.getElementById('mSheetError');
+var mPageImg    = document.getElementById('mPageImg');
+var mStatusEl   = document.getElementById('mViewerStatus');
+var mPageInput  = document.getElementById('mPageInput');
+var mPageTotal  = document.getElementById('mPageTotal');
+var mProgressBar= document.getElementById('mProgressBar');
+var mChapNow    = document.getElementById('mChapNow');
+var mZoomLabel  = document.getElementById('mZoomLabel');
+var mPrevBtns   = [document.getElementById('mPrevBtn'), document.getElementById('mPrevBtn2')];
+var mNextBtns   = [document.getElementById('mNextBtn'), document.getElementById('mNextBtn2')];
+
+var mTotalPages = 8;
+var mCurrentPage = 1;
+var mZoom = 1.0;
+var mLoadToken = 0;
+
+function mPageSrc(num){
+  var s = String(num);
+  while(s.length < 3) s = '0' + s;
+  return 'assets/manga/mp-' + s + '.jpg';
+}
+function mSetStatus(html){
+  if(html){ mStatusEl.innerHTML = html; mStatusEl.classList.add('show'); }
+  else { mStatusEl.classList.remove('show'); mStatusEl.innerHTML=''; }
+}
+function mApplyZoom(){
+  if(mZoom <= 1){
+    mPageImg.style.width = '100%'; mPageImg.style.maxWidth = '100%'; mSheet.style.overflowX = 'hidden';
+  } else {
+    mPageImg.style.width = (mZoom*100)+'%'; mPageImg.style.maxWidth = 'none'; mSheet.style.overflowX = 'auto';
+  }
+}
+function mUpdateUI(){
+  mPageTotal.textContent = String(mTotalPages);
+  mPageInput.value = mCurrentPage;
+  mPageInput.max = mTotalPages;
+  mProgressBar.style.width = (mCurrentPage/mTotalPages*100)+'%';
+  mPrevBtns.forEach(function(b){ b.disabled = mCurrentPage<=1; });
+  mNextBtns.forEach(function(b){ b.disabled = mCurrentPage>=mTotalPages; });
+  mZoomLabel.textContent = Math.round(mZoom*100)+'%';
+  mChapNow.textContent = '第1巻 試し読み '+mCurrentPage+' ページ目 / 全'+mTotalPages+'ページ';
+}
+function mPreload(num){
+  if(num < 1 || num > mTotalPages) return;
+  var im = new Image();
+  im.src = mPageSrc(num);
+}
+function mShowPage(num){
+  num = Math.max(1, Math.min(mTotalPages, num));
+  mCurrentPage = num;
+  var token = ++mLoadToken;
+  mLoadingEl.hidden = false;
+  mErrorEl.hidden = true;
+  mPageImg.hidden = true;
+  mPageImg.alt = '漫画『Can\'t ストップ 円陣ッ!!』第1巻 '+num+'ページ目';
+  mPageImg.onload = function(){
+    if(token !== mLoadToken) return;
+    mLoadingEl.hidden = true;
+    mPageImg.hidden = false;
+    mSheet.classList.remove('turning');
+    void mSheet.offsetWidth;
+    mSheet.classList.add('turning');
+    mPreload(num+1); mPreload(num-1);
+  };
+  mPageImg.onerror = function(){
+    if(token !== mLoadToken) return;
+    mLoadingEl.hidden = true;
+    mPageImg.hidden = true;
+    mErrorEl.hidden = false;
+  };
+  mPageImg.src = mPageSrc(num);
+  if(mPageImg.complete && mPageImg.naturalWidth > 0){ mPageImg.onload(); }
+  mApplyZoom();
+  mUpdateUI();
+}
+function mGoPrev(){ if(mCurrentPage>1) mShowPage(mCurrentPage-1); }
+function mGoNext(){ if(mCurrentPage<mTotalPages) mShowPage(mCurrentPage+1); }
+
+mPrevBtns.forEach(function(b){ b.addEventListener('click', mGoPrev); });
+mNextBtns.forEach(function(b){ b.addEventListener('click', mGoNext); });
+document.getElementById('mRetryBtn').addEventListener('click', function(){ mShowPage(mCurrentPage); });
+mPageInput.addEventListener('change', function(){
+  var v = parseInt(mPageInput.value, 10);
+  if(!isNaN(v)) mShowPage(v); else mPageInput.value = mCurrentPage;
+});
+mPageInput.addEventListener('keydown', function(e){ if(e.key==='Enter'){ mPageInput.blur(); } });
+document.getElementById('mZoomIn').addEventListener('click', function(){
+  mZoom = Math.min(2.2, Math.round((mZoom+0.2)*10)/10);
+  mApplyZoom(); mUpdateUI();
+});
+document.getElementById('mZoomOut').addEventListener('click', function(){
+  mZoom = Math.max(0.5, Math.round((mZoom-0.2)*10)/10);
+  mApplyZoom(); mUpdateUI();
+});
+/* スワイプ（右へスワイプで進む／左へスワイプで戻る） */
+var mTouchX = null;
+mSheet.addEventListener('touchstart', function(e){ mTouchX = e.changedTouches[0].clientX; }, {passive:true});
+mSheet.addEventListener('touchend', function(e){
+  if(mTouchX === null) return;
+  var dx = e.changedTouches[0].clientX - mTouchX;
+  if(Math.abs(dx) > 55){ if(dx > 0) mGoNext(); else mGoPrev(); }
+  mTouchX = null;
+}, {passive:true});
+/* 画像の左右タップ（左タップで進む／右タップで戻る） */
+mSheet.addEventListener('click', function(e){
+  if(mZoom > 1) return;
+  var r = mSheet.getBoundingClientRect();
+  var x = (e.clientX - r.left) / r.width;
+  if(x < 0.22) mGoNext(); else if(x > 0.78) mGoPrev();
+});
+mSetStatus('第1巻の冒頭8ページを試し読み公開中。左ボタン（←）で次のページへ進む。');
+mShowPage(1);
+
+/* ---------- キーボード操作（小説・漫画リーダー共通） ----------
+   画面内にある方のリーダーを操作する。← = 次のページ、→ = 前のページ。 */
+document.addEventListener('keydown', function(e){
+  if(e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+  if(e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) return;
+  function visible(el){
+    if(!el) return false;
+    var r = el.getBoundingClientRect();
+    return r.top < window.innerHeight && r.bottom > 0;
+  }
+  var novelEl = document.getElementById('viewerShell');
+  var mangaEl = document.getElementById('mViewerShell');
+  var useManga = visible(mangaEl) && !visible(novelEl);
+  if(!useManga && !visible(novelEl) && !visible(mangaEl)) return;
+  if(useManga){
+    if(e.key==='ArrowLeft'){ mGoNext(); } else { mGoPrev(); }
+  } else if(visible(novelEl)){
+    if(e.key==='ArrowLeft'){ goNext(); } else { goPrev(); }
+  }
+});
+</script>
+<script>
+/* ============================================================
+   用語集（五十音順・検索つき）
+   yomi は読み仮名（ひらがな）。検索はひらがな／カタカナ／英語の
+   表記ゆれを吸収して照合する。keys には英語などの別表記を入れる。
+   ============================================================ */
+var GLOSSARY = [
+  {g:'あ', term:'エンジン（パワーユニット）', yomi:'えんじん', keys:'engine power unit',
+   def:'車を走らせる力を生む心臓部。最近のレースでは、モーターと組み合わせた「パワーユニット」の呼び名も。本作のWFでは、全車共通の2.0Lターボエンジン。'},
+  {g:'あ', term:'オーバーテイク', yomi:'おーばーていく', keys:'overtake',
+   def:'前の車を追い抜くこと。レースいちばんの見せ場。'},
+  {g:'か', term:'カート', yomi:'かーと', keys:'kart',
+   def:'小さな一人乗りのレーシングカー。多くのレーサーのキャリアの出発点となる入門カテゴリー。義亜もカートで勝ち続け、王者に。'},
+  {g:'か', term:'決勝', yomi:'けっしょう', keys:'race final',
+   def:'レース本番。予選で決まった順番でスタートし、決められた周回を走って順位を競う一戦。'},
+  {g:'か', term:'グリッド', yomi:'ぐりっど', keys:'grid',
+   def:'決勝のスタート位置。並び順全体の呼び名でもあり、予選で速かった順に前から並ぶ配置。'},
+  {g:'さ', term:'サーキット', yomi:'さーきっと', keys:'circuit',
+   def:'レースをするための周回コース。公道ではなく、レース専用に作られた（または封鎖された）道。'},
+  {g:'さ', term:'シーケンシャルギアボックス', yomi:'しーけんしゃるぎあぼっくす', keys:'sequential gearbox transmission',
+   def:'ギアを1→2→3…と順番に切り替える変速機。素早い変速が可能なため、レーシングカーの主流。本作のWFは6速シーケンシャル。'},
+  {g:'さ', term:'シャシー', yomi:'しゃしー', keys:'chassis',
+   def:'車体の骨格。エンジンやタイヤを取り付ける土台。本作のWFでは、全車共通のシャシー。'},
+  {g:'さ', term:'シミュレーター', yomi:'しみゅれーたー', keys:'simulator',
+   def:'実際のコースや車の動きを再現する練習装置。走りの練習やセッティングの検証用。倉地邸の地下にもシミュレーター室。'},
+  {g:'さ', term:'スターティングライト', yomi:'すたーてぃんぐらいと', keys:'starting lights starting light christmas tree 信号機組 信号機トリオ しんごうきぐみ しんごうきとりお くりすますつりー',
+   def:'倉地義亜・番鳥武歴・阿久瀬炎迅の3人を指す異名。世界的に著名なレース評論家が、日本から同時代に3人ものトップレーサーが誕生したことを称え、コラムの締めくくりに使った表現。発表翌日、世界中のスポーツメディアが「STARTING LIGHTS」と引用し、日本のレース界の新時代を象徴する比喩が、3人そのものを指す固有の異名に。3人のマシンカラーは黄・緑・赤のシグナルカラー。数年後、3人が世界ランキング1位・2位・3位を独占し、「予言が現実になった」と語られる存在に。ファンからの愛称は、海外で「クリスマスツリー」、日本で「信号機組」「信号機トリオ」。', wf:true},
+  {g:'さ', term:'スタート', yomi:'すたーと', keys:'start',
+   def:'決勝の発進の瞬間。出遅れれば大きく順位を落とす、最初の勝負どころ。'},
+  {g:'さ', term:'スリップストリーム', yomi:'すりっぷすとりーむ', keys:'slipstream',
+   def:'前の車のすぐ後ろで空気抵抗が小さくなり、速度が伸びる現象。追い抜きの足がかり。'},
+  {g:'さ', term:'スポンサー', yomi:'すぽんさー', keys:'sponsor',
+   def:'活動資金を提供する企業や団体。車体やレーシングスーツに入るロゴの提供者。'},
+  {g:'さ', term:'セッティング', yomi:'せってぃんぐ', keys:'setting setup',
+   def:'コースやドライバーに合わせて車を調整すること。本作のWFは基本性能が揃っているため、その差が勝敗を大きく左右する要素。'},
+  {g:'さ', term:'セーフティカー', yomi:'せーふてぃかー', keys:'safety car',
+   def:'事故などでコースが危険なとき、先頭を走って全車の速度を抑える車。出動中は追い越し禁止。'},
+  {g:'た', term:'チェッカーフラッグ', yomi:'ちぇっかーふらっぐ', keys:'chequered flag checkered',
+   def:'レース終了を知らせる、白黒の市松模様の旗。1位の車に真っ先に振られる合図。'},
+  {g:'た', term:'テストドライバー', yomi:'てすとどらいばー', keys:'test driver',
+   def:'レースには出ず、新しい車や部品の性能を試す走行を担当するドライバー。武歴の元の立場。'},
+  {g:'た', term:'トルク', yomi:'とるく', keys:'torque',
+   def:'エンジンが車を押し出す「力の強さ」。加速の力強さの目安。馬力が「速さ」なら、トルクは「力持ちさ」。'},
+  {g:'は', term:'パドック', yomi:'ぱどっく', keys:'paddock',
+   def:'サーキットの裏側にある、チームの作業場所。車の整備や作戦会議の場で、関係者以外は立ち入り禁止。'},
+  {g:'は', term:'馬力（PS）', yomi:'ばりき', keys:'horsepower ps',
+   def:'エンジンの力の大きさを表す単位。数字が大きいほどパワフル。本作のWFエンジンは約550PS。'},
+  {g:'は', term:'ピット／ピットイン', yomi:'ぴっと ぴっといん', keys:'pit pit in',
+   def:'コース脇にある整備エリアが「ピット」。レース中に車がピットへ入り、タイヤ交換などを行う「ピットイン」。'},
+  {g:'は', term:'ピットクルー', yomi:'ぴっとくるー', keys:'pit crew',
+   def:'ピットで待機し、車が入ってきた瞬間にタイヤ交換などを一斉に行う整備チーム。わずか数秒の作業で勝敗が分かれる存在。'},
+  {g:'は', term:'ファステストラップ', yomi:'ふぁすてすとらっぷ', keys:'fastest lap',
+   def:'決勝の中で記録された、いちばん速い1周のタイム。そのレースで最も速く走れた証し。'},
+  {g:'は', term:'フォーミュラカー', yomi:'ふぉーみゅらかー', keys:'formula car',
+   def:'タイヤが車体からはみ出した、一人乗りのレーシングカーの総称。速く走るためだけに設計された専用マシン。'},
+  {g:'は', term:'ポールポジション', yomi:'ぽーるぽじしょん', keys:'pole position',
+   def:'予選で1位になったドライバーが就く、決勝の一番前のスタート位置。もっとも有利な場所。'},
+  {g:'は', term:'表彰台（ポディウム）', yomi:'ひょうしょうだい ぽでぃうむ', keys:'podium',
+   def:'決勝で3位以内に入ったドライバーが上がる台。シャンパンを掛け合って祝う「シャンパンファイト」がお約束。'},
+  {g:'は', term:'ホイールベース', yomi:'ほいーるべーす', keys:'wheelbase',
+   def:'前輪と後輪の中心のあいだの距離。長さによって、曲がりやすさや安定感が変わる数値。'},
+  {g:'ま', term:'メカニック', yomi:'めかにっく', keys:'mechanic',
+   def:'車の整備や調整を担当する技術者。炎迅の元の立場で、我曽厘も現役のメカニック。'},
+  {g:'や', term:'予選', yomi:'よせん', keys:'qualifying',
+   def:'決勝のスタート順を決めるタイムアタック。各車がいちばん速い1周を目指して走る前哨戦。'},
+  {g:'ら', term:'ラップ', yomi:'らっぷ', keys:'lap',
+   def:'コース1周のこと。「ファステストラップ」は、最速の1周タイムの意味。'},
+  {g:'わ', term:'ワンメイク', yomi:'わんめいく', keys:'one make one-make',
+   def:'全員が同じ仕様の車で戦う方式。車の性能差が小さい分、ドライバーの腕とセッティングが際立つ。本作のWFがこの方式。'},
+  {g:'わ', term:'WORLD FORMULA（WF）', yomi:'わーるどふぉーみゅら', keys:'world formula wf',
+   def:'本作に登場する、世界各国を転戦する国際フォーミュラレース。基本性能を揃えたワンメイク方式で、三人が別々のチームに所属して戦う舞台。', wf:true}
+];
+
+var glossList  = document.getElementById('glossList');
+var glossInput = document.getElementById('glossInput');
+var glossCount = document.getElementById('glossCount');
+var glossEmpty = document.getElementById('glossEmpty');
+var G_ORDER = ['あ','か','さ','た','な','は','ま','や','ら','わ'];
+var G_LABEL = {'あ':'あ行','か':'か行','さ':'さ行','た':'た行','な':'な行','は':'は行','ま':'ま行','や':'や行','ら':'ら行','わ':'わ行'};
+var G_COLORS = ['var(--yellow)','var(--green)','var(--red)'];
+var glossGroups = []; /* {head, grid, cards:[el]} */
+
+function glossNorm(s){
+  return (s || '').toLowerCase()
+    .replace(/[ァ-ヶ]/g, function(c){ return String.fromCharCode(c.charCodeAt(0) - 0x60); })
+    .replace(/[\s　・／\/（）()「」]/g, '');
+}
+
+G_ORDER.forEach(function(g, gi){
+  var items = GLOSSARY.filter(function(t){ return t.g === g; });
+  if(!items.length) return;
+  var head = document.createElement('h3');
+  head.className = 'gloss-group';
+  var dot = document.createElement('span');
+  dot.className = 'g-dot';
+  dot.style.background = G_COLORS[gi % G_COLORS.length];
+  dot.setAttribute('aria-hidden', 'true');
+  head.appendChild(dot);
+  head.appendChild(document.createTextNode(G_LABEL[g]));
+  var grid = document.createElement('div');
+  grid.className = 'gloss-grid';
+  var cards = [];
+  items.forEach(function(t){
+    var card = document.createElement('article');
+    card.className = 'term';
+    var h = document.createElement('h3');
+    h.textContent = t.term;
+    if(t.wf){
+      var tag = document.createElement('span');
+      tag.className = 'wf-tag';
+      tag.textContent = '本作の用語';
+      h.appendChild(tag);
+    }
+    var y = document.createElement('div');
+    y.className = 'yomi';
+    y.textContent = t.yomi;
+    var p = document.createElement('p');
+    p.textContent = t.def;
+    card.appendChild(h); card.appendChild(y); card.appendChild(p);
+    card._hay = glossNorm(t.term + ' ' + t.yomi + ' ' + (t.keys || '') + ' ' + t.def);
+    grid.appendChild(card);
+    cards.push(card);
+  });
+  glossList.appendChild(head);
+  glossList.appendChild(grid);
+  glossGroups.push({head: head, grid: grid, cards: cards});
+});
+
+function glossFilter(){
+  var tokens = glossNorm(glossInput.value).length
+    ? glossInput.value.trim().split(/[\s　]+/).map(glossNorm).filter(Boolean)
+    : [];
+  var hit = 0;
+  glossGroups.forEach(function(gr){
+    var visible = 0;
+    gr.cards.forEach(function(card){
+      var ok = tokens.every(function(tok){ return card._hay.indexOf(tok) !== -1; });
+      card.hidden = !ok;
+      if(ok){ visible++; hit++; }
+    });
+    gr.head.hidden = visible === 0;
+    gr.grid.hidden = visible === 0;
+  });
+  glossEmpty.hidden = hit !== 0;
+  glossCount.textContent = tokens.length ? (hit + ' 件ヒット ／ 全' + GLOSSARY.length + '語') : ('全' + GLOSSARY.length + '語');
+}
+glossInput.addEventListener('input', glossFilter);
+glossFilter();
+</script>
+<script>
+(function(){
+  var voiceBtns = Array.prototype.slice.call(document.querySelectorAll('[data-voice-btn]'));
+  var audios = {};
+  voiceBtns.forEach(function(btn){
+    var id = btn.getAttribute('data-voice-btn');
+    var audio = document.getElementById('voice-' + id);
+    if(audio) audios[id] = audio;
+  });
+  var VOICE_LABELS = {
+    'gia-1': '倉地義亜 ボイス1',
+    'gia-2': '倉地義亜 ボイス2',
+    'gia-3': '倉地義亜 ボイス3',
+    'bureki-1': '番鳥武歴 ボイス1',
+    'bureki-2': '番鳥武歴 ボイス2',
+    'bureki-3': '番鳥武歴 ボイス3',
+    'enjin-1': '阿久瀬炎迅 ボイス1',
+    'enjin-2': '阿久瀬炎迅 ボイス2',
+    'enjin-3': '阿久瀬炎迅 ボイス3',
+    'gasorin-1': '我曽厘 ボイス1',
+    'gasorin-2': '我曽厘 ボイス2',
+    'gasorin-3': '我曽厘 ボイス3'
+  };
+  function setBtnState(btn, playing){
+    var ico = btn.querySelector('.v-ico');
+    if(ico) ico.textContent = playing ? '■' : '▶';
+    btn.classList.toggle('is-playing', playing);
+    var base = VOICE_LABELS[btn.getAttribute('data-voice-btn')] || 'ボイス';
+    btn.setAttribute('aria-label', playing ? (base + 'を停止') : (base + 'を再生'));
+  }
+  function stopAll(exceptId){
+    Object.keys(audios).forEach(function(key){
+      if(key !== exceptId){
+        var a = audios[key];
+        if(!a.paused){ a.pause(); }
+        try{ a.currentTime = 0; }catch(e){}
+      }
+    });
+    voiceBtns.forEach(function(b){
+      if(b.getAttribute('data-voice-btn') !== exceptId) setBtnState(b, false);
+    });
+  }
+  voiceBtns.forEach(function(btn){
+    var id = btn.getAttribute('data-voice-btn');
+    var audio = audios[id];
+    if(!audio) return;
+    btn.addEventListener('click', function(){
+      if(!audio.paused){
+        audio.pause();
+        try{ audio.currentTime = 0; }catch(e){}
+        setBtnState(btn, false);
+      } else {
+        stopAll(id);
+        var p = audio.play();
+        if(p && p.catch) p.catch(function(){ setBtnState(btn, false); });
+        setBtnState(btn, true);
+      }
+    });
+    audio.addEventListener('ended', function(){ setBtnState(btn, false); });
+    audio.addEventListener('pause', function(){
+      if(audio.ended || audio.currentTime === 0 || audio.paused) {
+        // 同期ズレ防止：再生中でない場合はボタンを戻す（ただし他で再生開始直後は除く）
+        if(audio.paused && !audio.seeking) {
+          // 自分が再生対象でない場合は既に stopAll で戻っている
+          if(audio.currentTime === 0 || audio.ended) setBtnState(btn, false);
+        }
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
