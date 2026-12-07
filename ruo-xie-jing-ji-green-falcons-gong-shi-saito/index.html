@@ -1,0 +1,869 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="data:," />
+    <title>若葉精機 | GREEN FALCONS 公式サイト</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,700;1,700;1,800;1,900&family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root{
+        --bg:#04140b;
+        --bg-2:#061f10;
+        --panel:#08281566;
+        --deep:#020d06;
+        --green:#2fe07c;
+        --green-hi:#63ff9f;
+        --green-dim:#1a9e57;
+        --line:rgba(88,255,158,.28);
+        --line-soft:rgba(88,255,158,.14);
+        --ink:#f2f9f3;
+        --ink-sub:#b9d6c0;
+        --ink-mute:#7fa58b;
+      }
+      *{ box-sizing:border-box; }
+      html{ scroll-behavior:smooth; }
+      body{
+        margin:0;
+        background:var(--bg);
+        color:var(--ink);
+        font-family:"Noto Sans JP", sans-serif;
+        -webkit-font-smoothing:antialiased;
+        overflow-x:hidden;
+      }
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height:2rem; }
+      a{ color:inherit; text-decoration:none; }
+      .en{ font-family:"Archivo", "Noto Sans JP", sans-serif; }
+
+      /* ---------- Header ---------- */
+      .site-header{
+        background:linear-gradient(180deg,#03170c,#020f07);
+        border-bottom:1px solid var(--line-soft);
+      }
+      .header-inner{
+        max-width:1560px; margin:0 auto;
+        display:flex; align-items:center; gap:26px;
+        padding:12px 28px;
+      }
+      .brand{ display:flex; align-items:center; gap:14px; flex:none; }
+      .brand-name{ line-height:1.15; display:flex; flex-direction:column; }
+      .brand-name .jp{ font-size:24px; font-weight:700; letter-spacing:.06em; white-space:nowrap; }
+      .brand-name .jp .co{ font-size:15px; font-weight:500; letter-spacing:.08em; }
+      .brand-name .romaji{ display:block; font-size:9.5px; letter-spacing:.34em; color:var(--ink-sub); font-family:"Archivo",sans-serif; margin-top:3px; white-space:nowrap; }
+      .header-divider{ width:1px; align-self:stretch; background:var(--line); flex:none; }
+      .tagline{ line-height:1.35; min-width:0; }
+      .tagline .jp{ font-size:16.5px; font-weight:500; letter-spacing:.05em; white-space:nowrap; }
+      .tagline .en-line{ font-size:11.5px; color:var(--ink-sub); font-family:"Archivo",sans-serif; letter-spacing:.02em; white-space:nowrap; }
+      .header-right{ margin-left:auto; display:flex; align-items:center; gap:0; flex:none; }
+      .header-links{ display:flex; align-items:center; }
+      .header-links a{
+        font-size:13px; padding:10px 16px; min-height:36px; display:inline-flex; align-items:center;
+        border-right:1px solid var(--line-soft); letter-spacing:.06em; white-space:nowrap;
+      }
+      .header-links a:last-child{ border-right:none; }
+      .header-links a:hover{ color:var(--green-hi); }
+      .icon-btn{
+        background:none; border:none; color:var(--ink); cursor:pointer;
+        width:40px; height:40px; display:inline-flex; align-items:center; justify-content:center;
+      }
+      .icon-btn:hover{ color:var(--green-hi); }
+      .lang-switch{ display:flex; align-items:center; margin-left:6px; border-left:1px solid var(--line-soft); padding-left:14px; }
+      .lang-switch button{
+        background:none; border:none; cursor:pointer; color:var(--ink-mute);
+        font-family:"Archivo",sans-serif; font-size:14px; font-weight:700; letter-spacing:.05em;
+        padding:8px 7px; min-height:36px;
+      }
+      .lang-switch button.active{ color:var(--green-hi); box-shadow:inset 0 -2px 0 var(--green); }
+      .lang-switch .sep{ color:var(--ink-mute); font-size:12px; }
+
+      /* search bar (toggled) */
+      .search-bar{
+        display:none; max-width:1560px; margin:0 auto; padding:0 28px 14px;
+      }
+      .search-bar.open{ display:block; }
+      .search-bar input{
+        width:100%; background:#0a2c16; border:1px solid var(--line); color:var(--ink);
+        font-size:15px; padding:10px 14px; border-radius:4px; outline:none; font-family:inherit;
+      }
+      .search-bar input:focus{ border-color:var(--green); }
+      .search-note{ font-size:12px; color:var(--ink-mute); margin-top:6px; }
+
+      /* ---------- Global nav ---------- */
+      .gnav{ background:#03130a; border-bottom:1px solid var(--line-soft); }
+      .gnav-inner{
+        max-width:1560px; margin:0 auto; padding:0 28px;
+        display:flex; justify-content:space-between;
+      }
+      .gnav a{
+        position:relative; flex:1; text-align:center;
+        font-size:15.5px; font-weight:500; letter-spacing:.1em;
+        padding:15px 6px 13px; min-height:48px; display:flex; align-items:center; justify-content:center;
+        white-space:nowrap;
+      }
+      .gnav a:hover{ color:var(--green-hi); }
+      .gnav a.active{ color:#fff; }
+      .gnav a.active::after{
+        content:""; position:absolute; left:12%; right:12%; bottom:0; height:3px;
+        background:linear-gradient(90deg,var(--green-dim),var(--green-hi),var(--green-dim));
+      }
+
+      /* ---------- Hero ---------- */
+      .hero{
+        position:relative; overflow:hidden; background:#020d06;
+        border-bottom:1px solid var(--line-soft);
+      }
+      .hero-photo{
+        position:absolute; inset:0; width:100%; height:100%;
+        object-fit:cover; object-position:center 42%;
+      }
+      .hero-shade{
+        position:absolute; inset:0;
+        background:
+          linear-gradient(180deg, rgba(2,13,6,.42) 0%, rgba(2,13,6,0) 26%, rgba(2,13,6,0) 62%, rgba(3,18,9,.88) 100%),
+          linear-gradient(97deg, rgba(3,22,11,.95) 0%, rgba(3,22,11,.86) 30%, rgba(3,22,11,.38) 55%, rgba(3,22,11,.05) 74%, rgba(3,22,11,0) 100%);
+      }
+      .hero-grid{
+        position:absolute; inset:0; opacity:.5; pointer-events:none;
+        background:
+          repeating-linear-gradient(0deg, rgba(80,255,160,.07) 0 1px, transparent 1px 44px),
+          repeating-linear-gradient(90deg, rgba(80,255,160,.07) 0 1px, transparent 1px 44px);
+        -webkit-mask-image:linear-gradient(90deg,#000 0%,#000 42%,transparent 72%);
+                mask-image:linear-gradient(90deg,#000 0%,#000 42%,transparent 72%);
+      }
+      .hero-slash{
+        position:absolute; top:-10%; bottom:-10%; left:44%; width:2px;
+        background:linear-gradient(180deg,transparent,var(--green) 30%,var(--green) 70%,transparent);
+        transform:rotate(14deg); opacity:.55; pointer-events:none;
+      }
+      .hero-inner{
+        position:relative; max-width:1560px; margin:0 auto;
+        padding:56px 28px 64px; min-height:520px;
+        display:flex; flex-direction:column; justify-content:center;
+      }
+      .hero-eyebrow{
+        font-family:"Archivo",sans-serif; font-style:italic; font-weight:700;
+        font-size:12.5px; letter-spacing:.32em; color:var(--green-hi);
+        display:flex; align-items:center; gap:10px; margin-bottom:14px;
+      }
+      .hero-eyebrow::before{ content:""; width:9px; height:9px; background:var(--green); transform:skewX(-20deg); display:inline-block; }
+      .team-lockup{ display:flex; align-items:center; gap:18px; }
+      .team-lockup .falcon{ flex:none; filter:drop-shadow(0 4px 14px rgba(0,0,0,.55)); }
+      .team-name{
+        font-family:"Archivo",sans-serif; font-style:italic; font-weight:900;
+        font-size:clamp(38px,4.6vw,64px); line-height:.98; letter-spacing:.005em;
+        color:#fff; text-shadow:0 4px 22px rgba(0,0,0,.6);
+      }
+      .team-name .thin{ display:block; }
+      .hero-catch{
+        margin-top:30px;
+        font-family:"Archivo",sans-serif; font-style:italic; font-weight:900;
+        font-size:clamp(44px,6.2vw,92px); line-height:1.02; letter-spacing:.005em;
+        color:#fff; text-shadow:0 6px 30px rgba(0,0,0,.65);
+      }
+      .hero-sub{
+        margin-top:16px; display:flex; align-items:center; gap:18px;
+        font-size:clamp(17px,1.8vw,24px); font-weight:500; letter-spacing:.22em; color:#eafff1;
+        text-shadow:0 2px 12px rgba(0,0,0,.7);
+      }
+      .hero-sub::after{ content:""; height:2px; width:min(300px,32vw); background:linear-gradient(90deg,var(--green),transparent); }
+      .hero-wf{
+        position:absolute; right:28px; top:22px;
+        font-family:"Archivo",sans-serif; font-style:italic; font-weight:800;
+        font-size:12px; letter-spacing:.26em; color:rgba(255,255,255,.85);
+        border:1px solid rgba(255,255,255,.35); padding:7px 12px; background:rgba(2,13,6,.35);
+        backdrop-filter:blur(2px);
+      }
+
+      /* ---------- Tech strip ---------- */
+      .tech{
+        max-width:1560px; margin:0 auto; padding:0 28px;
+        margin-top:-6px; position:relative; z-index:3;
+      }
+      .tech-grid{ display:grid; grid-template-columns:1fr 1.25fr 1fr; gap:10px; }
+      .tech-card{
+        position:relative; overflow:hidden; min-height:158px;
+        display:flex; align-items:stretch; text-decoration:none;
+        clip-path:polygon(0 0, 100% 0, calc(100% - 26px) 100%, 0 100%);
+        background:#05220f; border-top:1px solid var(--line);
+      }
+      .tech-card:first-child{ clip-path:polygon(26px 0, 100% 0, calc(100% - 26px) 100%, 0 100%); }
+      .tech-card img.bg{
+        position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
+      }
+      .tech-card .shade{
+        position:absolute; inset:0;
+        background:linear-gradient(90deg, rgba(3,18,9,.18) 0%, rgba(3,18,9,.55) 52%, rgba(3,18,9,.93) 82%);
+      }
+      .tech-card.wire .shade{ background:linear-gradient(90deg, rgba(3,18,9,.35) 0%, rgba(3,18,9,.25) 45%, rgba(3,18,9,.88) 100%); }
+      .tech-body{
+        position:relative; margin-left:auto; text-align:left;
+        padding:20px 40px 16px 18px; display:flex; flex-direction:column; justify-content:center;
+        max-width:62%;
+      }
+      .tech-card.wire .tech-body{ justify-content:flex-start; padding-top:18px; }
+      .tech-title{
+        font-family:"Archivo",sans-serif; font-style:italic; font-weight:800;
+        font-size:clamp(17px,1.5vw,22px); line-height:1.12; letter-spacing:.03em; color:#fff;
+        text-shadow:0 2px 10px rgba(0,0,0,.8);
+      }
+      .tech-desc{ margin-top:9px; font-size:12.5px; line-height:1.55; color:var(--ink-sub); }
+      .tech-arrow{
+        margin-top:auto; align-self:flex-end; color:var(--green-hi);
+        font-size:20px; font-weight:700; line-height:1; padding-top:6px;
+      }
+      .tech-card:hover .tech-title{ color:var(--green-hi); }
+
+      /* ---------- Driver bar ---------- */
+      .driver{
+        margin-top:10px;
+        background:
+          linear-gradient(90deg, rgba(4,26,13,.97) 0%, rgba(4,26,13,.9) 46%, rgba(4,26,13,.55) 75%, rgba(4,26,13,.75) 100%),
+          url("assets/bureki-car.jpg") right 30% / cover no-repeat;
+        border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+      }
+      .driver-inner{
+        max-width:1560px; margin:0 auto; padding:20px 28px;
+        display:flex; align-items:center; gap:30px; flex-wrap:wrap;
+      }
+      .driver-label{
+        font-family:"Archivo",sans-serif; font-style:italic; font-weight:800;
+        color:var(--green-hi); font-size:16px; letter-spacing:.14em;
+        border-left:3px solid var(--green); padding-left:14px; line-height:1;
+      }
+      .driver-who{ display:flex; align-items:baseline; gap:20px; flex-wrap:wrap; }
+      .driver-name{ line-height:1.1; }
+      .driver-name .kanji{
+        font-family:"Noto Serif JP",serif; font-weight:700;
+        font-size:clamp(30px,3.4vw,44px); letter-spacing:.14em; color:#fff;
+        text-shadow:0 2px 14px rgba(0,0,0,.6);
+      }
+      .driver-name .romaji{
+        font-family:"Archivo",sans-serif; font-size:11.5px; letter-spacing:.3em; color:var(--ink-sub); margin-top:4px;
+      }
+      .driver-num{
+        font-family:"Archivo",sans-serif; font-style:italic; font-weight:900;
+        font-size:clamp(34px,3.6vw,50px); color:var(--green-hi); line-height:1;
+        text-shadow:0 0 22px rgba(47,224,124,.35);
+      }
+      .driver-slash{ width:1px; align-self:stretch; background:var(--line); transform:skewX(-16deg); }
+      .driver-team{ line-height:1.15; }
+      .driver-team .t1{
+        font-family:"Archivo",sans-serif; font-style:italic; font-weight:700;
+        font-size:13px; letter-spacing:.3em; color:var(--green-hi);
+      }
+      .driver-team .t2{
+        font-family:"Archivo",sans-serif; font-style:italic; font-weight:900;
+        font-size:clamp(20px,2.2vw,29px); letter-spacing:.02em; color:#fff;
+      }
+
+      /* ---------- News / Next race ---------- */
+      .lower{
+        max-width:1560px; margin:0 auto; padding:34px 28px 46px;
+        display:grid; grid-template-columns:1.9fr 1fr; gap:44px;
+      }
+      .news-head{ display:flex; align-items:baseline; gap:16px; margin-bottom:8px; }
+      .news-head .en-big{
+        font-family:"Archivo",sans-serif; font-style:italic; font-weight:900;
+        font-size:30px; letter-spacing:.02em; color:#fff;
+      }
+      .news-head .jp-small{ font-size:12.5px; color:var(--ink-mute); letter-spacing:.14em; }
+      .news-list{ list-style:none; margin:0; padding:0; }
+      .news-item{ border-bottom:1px solid var(--line-soft); }
+      .news-item a{
+        display:flex; align-items:center; gap:18px; padding:15px 6px; min-height:52px;
+      }
+      .news-item a:hover .news-title{ color:var(--green-hi); }
+      .news-date{ font-family:"Archivo",sans-serif; font-size:14.5px; letter-spacing:.06em; color:var(--ink-sub); flex:none; width:96px; }
+      .news-tag{
+        flex:none; font-family:"Archivo",sans-serif; font-style:italic; font-weight:800;
+        font-size:11px; letter-spacing:.12em; padding:4px 0; width:64px; text-align:center;
+      }
+      .tag-race{ background:var(--green); color:#03240f; }
+      .tag-team{ background:#0d3a1e; color:var(--green-hi); border:1px solid var(--green-dim); }
+      .tag-tech{ background:#233028; color:#cfe6d6; }
+      .news-title{ font-size:15px; letter-spacing:.03em; }
+      .news-item .chev{ margin-left:auto; color:var(--green-hi); font-size:18px; flex:none; }
+      .news-item.hidden{ display:none; }
+      .news-empty{ display:none; padding:18px 6px; color:var(--ink-mute); font-size:14px; }
+      .news-empty.show{ display:block; }
+
+      .next-race{
+        position:relative; align-self:start;
+        background:linear-gradient(120deg,#07280f,#041a0b);
+        border:1px solid var(--line);
+        clip-path:polygon(22px 0, 100% 0, 100% 100%, 0 100%, 0 22px);
+        padding:20px 24px 20px 34px;
+        display:flex; gap:20px; align-items:center; flex-wrap:wrap;
+      }
+      .next-race .nr-head{ flex:none; }
+      .next-race .nr-title{
+        font-family:"Archivo",sans-serif; font-style:italic; font-weight:900;
+        font-size:21px; color:#fff; letter-spacing:.02em;
+      }
+      .next-race .nr-round{ font-size:13.5px; color:var(--green-hi); margin-top:5px; letter-spacing:.06em; font-weight:700; }
+      .next-race .track{ flex:none; opacity:.9; }
+      .next-race .nr-meta{ margin-left:auto; text-align:left; }
+      .next-race .nr-date{ font-family:"Archivo",sans-serif; font-size:15px; font-weight:700; letter-spacing:.02em; color:#fff; }
+      .next-race .nr-place{ font-family:"Archivo",sans-serif; font-size:11.5px; letter-spacing:.14em; color:var(--ink-sub); margin-top:5px; white-space:nowrap; }
+      .next-race .chev{ color:var(--green-hi); font-size:20px; flex:none; }
+
+      /* ---------- News article modal ---------- */
+      body.modal-open{ overflow:hidden; }
+      .news-modal{ position:fixed; inset:0; z-index:60; display:none; }
+      .news-modal.open{ display:block; }
+      .news-modal .backdrop{ position:absolute; inset:0; background:rgba(1,8,4,.8); }
+      .news-modal .panel{
+        position:absolute; left:50%; top:50%; transform:translate(-50%,-50%);
+        width:min(720px, calc(100vw - 32px)); max-height:86vh; overflow-y:auto;
+        background:linear-gradient(140deg,#082a13,#041a0b);
+        border:1px solid var(--line);
+        clip-path:polygon(20px 0, 100% 0, 100% calc(100% - 20px), calc(100% - 20px) 100%, 0 100%, 0 20px);
+        padding:30px 38px 32px;
+      }
+      .modal-close{
+        position:absolute; top:10px; right:12px;
+        background:none; border:none; color:var(--ink-sub); cursor:pointer;
+        font-size:28px; line-height:1; width:40px; height:40px;
+        display:inline-flex; align-items:center; justify-content:center;
+      }
+      .modal-close:hover{ color:var(--green-hi); }
+      .modal-meta{ display:flex; align-items:center; gap:14px; padding-right:44px; }
+      .modal-title{
+        margin:14px 0 0; font-size:clamp(20px,2.4vw,27px); line-height:1.4;
+        letter-spacing:.04em; color:#fff; font-weight:700;
+        border-bottom:1px solid var(--line); padding-bottom:16px;
+      }
+      .modal-body{ margin-top:18px; }
+      .modal-body p{ margin:0 0 16px; font-size:15px; line-height:1.9; color:var(--ink); letter-spacing:.02em; }
+      .modal-body p:last-child{ margin-bottom:0; }
+      .modal-body .quote{ color:var(--ink-sub); }
+      .modal-back{
+        margin-top:24px; background:none; border:1px solid var(--green-dim); color:var(--green-hi);
+        font-family:inherit; font-size:13.5px; letter-spacing:.08em; padding:9px 20px; cursor:pointer;
+      }
+      .modal-back:hover{ border-color:var(--green); color:#fff; }
+      @media (max-width:760px){
+        .news-modal .panel{ padding:24px 20px 26px; }
+      }
+
+      /* ---------- Official goods ---------- */
+      .goods{
+        border-top:1px solid var(--line-soft);
+        background:linear-gradient(180deg, rgba(47,224,124,.045), rgba(47,224,124,0) 46%), #03130a;
+      }
+      .goods-inner{ max-width:1560px; margin:0 auto; padding:38px 28px 52px; }
+      .goods-head{ display:flex; align-items:baseline; gap:16px; margin-bottom:18px; }
+      .goods-head .en-big{
+        font-family:"Archivo",sans-serif; font-style:italic; font-weight:900;
+        font-size:30px; letter-spacing:.02em; color:#fff;
+      }
+      .goods-head .jp-small{ font-size:12.5px; color:var(--ink-mute); letter-spacing:.14em; }
+      .goods-panel{
+        display:grid; grid-template-columns:minmax(0,1.45fr) minmax(320px,.85fr);
+        border:1px solid var(--line); background:#020d06; overflow:hidden;
+        clip-path:polygon(22px 0, 100% 0, 100% calc(100% - 22px), calc(100% - 22px) 100%, 0 100%, 0 22px);
+      }
+      .goods-photo{ background:#fff; min-height:320px; }
+      .goods-photo img{ display:block; width:100%; height:100%; object-fit:cover; }
+      .goods-info{ padding:28px 30px 24px; display:flex; flex-direction:column; }
+      .goods-info .goods-kicker{
+        font-family:"Archivo",sans-serif; font-style:italic; font-weight:800;
+        font-size:12px; letter-spacing:.24em; color:var(--green-hi); margin-bottom:10px;
+      }
+      .goods-info h2{
+        margin:0; font-size:clamp(22px,2.2vw,31px); line-height:1.3; letter-spacing:.04em; color:#fff;
+      }
+      .goods-info .goods-lead{ margin:12px 0 6px; font-size:14px; line-height:1.75; color:var(--ink-sub); }
+      .goods-list{ list-style:none; margin:14px 0 0; padding:0; }
+      .goods-list li{
+        display:grid; grid-template-columns:42px 1fr; gap:12px;
+        padding:13px 0; border-top:1px solid var(--line-soft);
+      }
+      .goods-list .num{
+        font-family:"Archivo",sans-serif; font-style:italic; font-weight:900;
+        font-size:17px; color:var(--green-hi); line-height:1.35;
+      }
+      .goods-list .name{ font-size:15.5px; font-weight:700; letter-spacing:.04em; color:#fff; }
+      .goods-list .desc{ margin-top:3px; font-size:12.5px; line-height:1.6; color:var(--ink-mute); }
+      @media (max-width:900px){
+        .goods-panel{ grid-template-columns:1fr; clip-path:none; }
+        .goods-photo{ min-height:0; }
+        .goods-photo img{ height:auto; }
+      }
+
+      /* ---------- Footer ---------- */
+      footer{
+        border-top:1px solid var(--line-soft); background:#020d06;
+      }
+      .footer-inner{
+        max-width:1560px; margin:0 auto; padding:26px 28px 30px;
+        display:flex; gap:22px; align-items:flex-start; flex-wrap:wrap;
+      }
+      .footer-brand{ font-size:14px; font-weight:700; letter-spacing:.08em; }
+      .footer-brand .romaji{ display:block; font-family:"Archivo",sans-serif; font-size:9px; letter-spacing:.3em; color:var(--ink-mute); margin-top:4px; font-weight:500; }
+      .footer-note{ margin-left:auto; max-width:560px; font-size:11.5px; line-height:1.7; color:var(--ink-mute); }
+      .footer-copy{ width:100%; font-size:11px; color:var(--ink-mute); letter-spacing:.06em; border-top:1px solid var(--line-soft); padding-top:14px; font-family:"Archivo",sans-serif; }
+
+      /* ---------- Responsive ---------- */
+      @media (max-width:1280px){
+        .lower{ grid-template-columns:1fr; gap:30px; }
+      }
+      @media (max-width:1080px){
+        .tagline{ display:none; }
+        .header-divider{ display:none; }
+      }
+      @media (max-width:760px){
+        .header-inner{ padding:10px 16px; gap:14px; flex-wrap:wrap; }
+        .brand-name .jp{ font-size:20px; }
+        .header-links{ display:none; }
+        .gnav-inner{ padding:0 8px; flex-wrap:wrap; }
+        .gnav a{ flex:1 1 33.33%; font-size:13.5px; padding:12px 2px 10px; }
+        .hero-inner{ padding:38px 18px 44px; min-height:420px; }
+        .hero-sub{ font-size:16px; letter-spacing:.14em; flex-wrap:wrap; row-gap:8px; }
+        .hero-sub::after{ width:120px; }
+        .hero-wf{ display:none; }
+        .team-lockup{ gap:12px; }
+        .team-lockup .falcon{ width:76px; height:auto; }
+        .tech{ padding:0 14px; }
+        .tech-grid{ grid-template-columns:1fr; gap:8px; }
+        .tech-card, .tech-card:first-child{ clip-path:none; min-height:132px; }
+        .tech-body{ max-width:70%; padding-right:30px; }
+        .driver-inner{ padding:18px 16px; gap:16px; }
+        .driver-slash{ display:none; }
+        .lower{ padding:26px 16px 36px; }
+        .goods-inner{ padding:30px 16px 40px; }
+        .goods-head{ flex-wrap:wrap; gap:6px 14px; }
+        .goods-info{ padding:22px 20px 18px; }
+        .news-item a{ flex-wrap:wrap; gap:8px 12px; }
+        .news-date{ width:auto; }
+        .news-title{ flex-basis:100%; order:3; }
+        .news-item .chev{ order:2; }
+        .next-race{ flex-wrap:wrap; clip-path:none; padding:18px 20px; }
+        .next-race .nr-meta{ margin-left:0; }
+        .footer-inner{ padding:22px 16px 26px; }
+        .footer-note{ margin-left:0; }
+      }
+    </style>
+  </head>
+  <body id="top">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#top" aria-label="若葉精機株式会社 トップへ">
+          <svg width="46" height="40" viewBox="0 0 46 40" aria-hidden="true">
+            <path d="M23 38 C22 26 14 16 3 12 C5 25 12 34 23 38 Z" fill="#1a9e57"/>
+            <path d="M23 38 C24 24 32 13 43 9 C41 24 34 34 23 38 Z" fill="#2fe07c"/>
+            <path d="M23 38 C23 30 23 20 23 6" stroke="#63ff9f" stroke-width="1.6" fill="none"/>
+          </svg>
+          <span class="brand-name">
+            <span class="jp">若葉精機 <span class="co">株式会社</span></span>
+            <span class="romaji">WAKABA SEIKI CO., LTD.</span>
+          </span>
+        </a>
+        <div class="header-divider"></div>
+        <div class="tagline">
+          <div class="jp" data-en="Precision Engineering for a Higher Performance.">精密技術で、次の性能へ。</div>
+          <div class="en-line" data-en="WAKABA SEIKI CO., LTD.">Precision Engineering for a Higher Performance.</div>
+        </div>
+        <div class="header-right">
+          <nav class="header-links" aria-label="企業メニュー">
+            <a href="#news" data-en="Corporate">企業情報</a>
+            <a href="#news" data-en="Careers">採用情報</a>
+            <a href="#news" data-en="Contact">お問い合わせ</a>
+          </nav>
+          <button class="icon-btn" id="searchBtn" aria-label="検索" aria-expanded="false">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16 L21.5 21.5"/></svg>
+          </button>
+          <div class="lang-switch" role="group" aria-label="言語切替">
+            <button id="langJp" class="active" type="button">JP</button>
+            <span class="sep">|</span>
+            <button id="langEn" type="button">EN</button>
+          </div>
+        </div>
+      </div>
+      <div class="search-bar" id="searchBar">
+        <input type="search" id="searchInput" placeholder="ニュース・技術を検索" aria-label="サイト内検索" />
+        <div class="search-note">入力すると下のニュース一覧が絞り込まれます。</div>
+      </div>
+    </header>
+
+    <!-- ===== Global nav ===== -->
+    <nav class="gnav" aria-label="グローバルナビゲーション">
+      <div class="gnav-inner">
+        <a href="#top" data-en="HOME">ホーム</a>
+        <a href="#tech" data-en="PRODUCTS &amp; TECHNOLOGY">製品・技術</a>
+        <a href="#tech" data-en="SOLUTIONS">ソリューション</a>
+        <a href="#news" data-en="SUSTAINABILITY">サステナビリティ</a>
+        <a href="#news" data-en="NEWS">ニュース</a>
+        <a href="#driver" class="active" data-en="MOTORSPORT">モータースポーツ</a>
+      </div>
+    </nav>
+
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="hero">
+      <img class="hero-photo" src="assets/bureki-car.jpg" alt="サーキットを走るGREEN FALCONSのWFマシン、BUREKI号（#02）" />
+      <div class="hero-shade"></div>
+      <div class="hero-grid"></div>
+      <div class="hero-slash"></div>
+      <div class="hero-wf">WF — WORLD FORMULA</div>
+      <div class="hero-inner">
+        <div class="hero-eyebrow">WAKABA SEIKI MOTORSPORTS</div>
+        <div class="team-lockup">
+          <svg class="falcon" width="118" height="86" viewBox="0 0 120 86" aria-hidden="true">
+            <defs>
+              <linearGradient id="falconSilver" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#ffffff"/>
+                <stop offset=".55" stop-color="#c9d4cc"/>
+                <stop offset="1" stop-color="#7e8f84"/>
+              </linearGradient>
+            </defs>
+            <path d="M10 44 L2 30 L18 28 C24 14 40 6 58 8 L86 2 L74 14 L102 10 L84 24 L108 24 L84 36 L96 46 L66 46 C58 56 44 60 32 56 L44 50 L24 54 L30 44 Z" fill="url(#falconSilver)"/>
+            <path d="M14 66 L52 60 L44 72 L22 76 Z" fill="#2fe07c"/>
+            <circle cx="35" cy="29" r="4.4" fill="#2fe07c"/>
+            <circle cx="35" cy="29" r="1.8" fill="#02140a"/>
+          </svg>
+          <h1 class="team-name"><span class="thin">GREEN</span>FALCONS</h1>
+        </div>
+        <div class="hero-catch">PRECISION WINS.</div>
+        <div class="hero-sub" data-en="Precision makes victory.">精度が、勝利をつくる。</div>
+      </div>
+    </section>
+
+    <!-- ===== Tech strip ===== -->
+    <section class="tech" id="tech" aria-label="技術紹介">
+      <div class="tech-grid">
+        <a class="tech-card" href="#news">
+          <img class="bg" src="assets/brake.jpg" alt="フォーミュラマシンのカーボンブレーキディスクとキャリパー" />
+          <div class="shade"></div>
+          <div class="tech-body">
+            <div class="tech-title">BRAKE<br />SYSTEM</div>
+            <div class="tech-desc" data-en="High-response, high-heat-resistance braking system">高応答・高耐熱<br />ブレーキシステム</div>
+            <div class="tech-arrow">›</div>
+          </div>
+        </a>
+        <a class="tech-card" href="#news">
+          <img class="bg" src="assets/data.jpg" alt="テレメトリーのモニター群を見つめるレースエンジニア" />
+          <div class="shade"></div>
+          <div class="tech-body">
+            <div class="tech-title">DATA ANALYSIS</div>
+            <div class="tech-desc" data-en="Braking and vehicle dynamics analysis from real running data">実走データによる<br />制動・車両挙動解析</div>
+            <div class="tech-arrow">›</div>
+          </div>
+        </a>
+        <a class="tech-card wire" href="#news">
+          <img class="bg" src="assets/wireframe.webp" alt="フォーミュラマシンのワイヤーフレーム3Dモデル" />
+          <div class="shade"></div>
+          <div class="tech-body">
+            <div class="tech-title">VEHICLE<br />CONTROL</div>
+            <div class="tech-desc" data-en="Vehicle control and dynamics simulation">車両制御・運動解析</div>
+            <div class="tech-arrow">›</div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===== Driver bar ===== -->
+    <section class="driver" id="driver">
+      <div class="driver-inner">
+        <div class="driver-label">DRIVER</div>
+        <div class="driver-who">
+          <div class="driver-name">
+            <div class="kanji">番鳥 武歴</div>
+            <div class="romaji">HANDORI BUREKI</div>
+          </div>
+          <div class="driver-num">#02</div>
+        </div>
+        <div class="driver-slash"></div>
+        <div class="driver-team">
+          <div class="t1">TEAM</div>
+          <div class="t2">GREEN FALCONS</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== News / Next race ===== -->
+    <div class="lower">
+      <section class="news" id="news" aria-label="ニュース">
+        <div class="news-head">
+          <span class="en-big">NEWS</span>
+          <span class="jp-small" data-en="Team News">チームニュース</span>
+        </div>
+        <ul class="news-list" id="newsList">
+          <li class="news-item">
+            <a href="#news">
+              <span class="news-date">2025.03.10</span>
+              <span class="news-tag tag-race">RACE</span>
+              <span class="news-title">第2戦 富士大会　決勝レポートを公開しました</span>
+              <span class="chev">›</span>
+            </a>
+          </li>
+          <li class="news-item">
+            <a href="#news">
+              <span class="news-date">2025.03.05</span>
+              <span class="news-tag tag-team">TEAM</span>
+              <span class="news-title">Rd.2 公式予選　チームコメント</span>
+              <span class="chev">›</span>
+            </a>
+          </li>
+          <li class="news-item">
+            <a href="#news">
+              <span class="news-date">2025.02.28</span>
+              <span class="news-tag tag-tech">TECH</span>
+              <span class="news-title">ブレーキシステムの開発アップデートを公開</span>
+              <span class="chev">›</span>
+            </a>
+          </li>
+        </ul>
+        <div class="news-empty" id="newsEmpty">該当するニュースはありません。</div>
+      </section>
+
+      <aside class="next-race" aria-label="次戦情報">
+        <div class="nr-head">
+          <div class="nr-title">NEXT RACE</div>
+          <div class="nr-round">Rd.3 もてぎ大会</div>
+        </div>
+        <svg class="track" width="86" height="58" viewBox="0 0 120 80" fill="none" stroke="#d9f5e3" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true">
+          <path d="M14 62 C6 50 10 34 24 30 L44 24 C52 10 74 6 88 14 L104 22 C114 28 112 44 100 50 L78 58 C70 70 44 74 30 70 Z"/>
+        </svg>
+        <div class="nr-meta">
+          <div class="nr-date">2025.04.19 (Sat) – 04.20 (Sun)</div>
+          <div class="nr-place">MOBILITY RESORT MOTEGI</div>
+        </div>
+        <span class="chev">›</span>
+      </aside>
+    </div>
+
+    <!-- ===== Official goods ===== -->
+    <section class="goods" id="goods" aria-label="オフィシャルグッズ">
+      <div class="goods-inner">
+        <div class="goods-head">
+          <span class="en-big">OFFICIAL GOODS</span>
+          <span class="jp-small">公式グッズ</span>
+        </div>
+        <div class="goods-panel">
+          <div class="goods-photo">
+            <img src="assets/goods.webp" alt="GREEN FALCONS公式グッズ。ファルコンロゴ入りの緑のチームTシャツ、黒のチームキャップ、緑のチームタオル、BUREKI号 #02のモデルカー" />
+          </div>
+          <div class="goods-info">
+            <div class="goods-kicker">GREEN FALCONS TEAM COLLECTION</div>
+            <h2>サーキットでも、日常でも。<br />ファルコンを身に着ける。</h2>
+            <p class="goods-lead">チームカラーの深緑とファルコンロゴで統一した、GREEN FALCONSのオフィシャルグッズです。</p>
+            <ul class="goods-list">
+              <li>
+                <span class="num">01</span>
+                <div>
+                  <div class="name">チームTシャツ</div>
+                  <div class="desc">深緑のボディに、ファルコンロゴとチーム名「GREEN FALCONS」を配置。</div>
+                </div>
+              </li>
+              <li>
+                <span class="num">02</span>
+                <div>
+                  <div class="name">チームキャップ</div>
+                  <div class="desc">ブラック×グリーンの配色に、ロゴ刺繍をあしらったキャップ。</div>
+                </div>
+              </li>
+              <li>
+                <span class="num">03</span>
+                <div>
+                  <div class="name">チームタオル</div>
+                  <div class="desc">観戦のお供に。ロゴと幾何学ラインを織り込んだタオル。</div>
+                </div>
+              </li>
+              <li>
+                <span class="num">04</span>
+                <div>
+                  <div class="name">BUREKI号 #02 モデルカー</div>
+                  <div class="desc">#02のグリーンのカラーリングを再現したディスプレイモデル。</div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <footer>
+      <div class="footer-inner">
+        <div class="footer-brand">若葉精機株式会社<span class="romaji">WAKABA SEIKI CO., LTD.</span></div>
+        <p class="footer-note">本サイトは、漫画『Can't ストップ 円陣ッ!!』の世界観に登場する架空の企業・レーシングチーム「GREEN FALCONS」を題材にしたファンメイドページです。登場する企業・団体・大会は実在のものとは関係ありません。</p>
+        <div class="footer-copy">© WAKABA SEIKI CO., LTD. — GREEN FALCONS / WORLD FORMULA</div>
+      </div>
+    </footer>
+
+    <!-- ===== News article modal ===== -->
+    <div class="news-modal" id="newsModal" aria-hidden="true">
+      <div class="backdrop" id="newsModalBackdrop"></div>
+      <div class="panel" role="dialog" aria-modal="true" aria-labelledby="newsModalTitle">
+        <button class="modal-close" id="newsModalClose" type="button" aria-label="閉じる">×</button>
+        <div class="modal-meta">
+          <span class="news-date" id="newsModalDate"></span>
+          <span class="news-tag" id="newsModalTag"></span>
+        </div>
+        <h2 class="modal-title" id="newsModalTitle"></h2>
+        <div class="modal-body" id="newsModalBody"></div>
+        <button class="modal-back" id="newsModalBack" type="button">一覧に戻る</button>
+      </div>
+    </div>
+
+    <script>
+      (function () {
+        // Search toggle + news filter
+        var btn = document.getElementById('searchBtn');
+        var bar = document.getElementById('searchBar');
+        var input = document.getElementById('searchInput');
+        var items = Array.prototype.slice.call(document.querySelectorAll('#newsList .news-item'));
+        var empty = document.getElementById('newsEmpty');
+        btn.addEventListener('click', function () {
+          var open = bar.classList.toggle('open');
+          btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+          if (open) { input.focus(); }
+        });
+        input.addEventListener('input', function () {
+          var q = input.value.trim().toLowerCase();
+          var visible = 0;
+          items.forEach(function (li) {
+            var hit = !q || li.textContent.toLowerCase().indexOf(q) !== -1;
+            li.classList.toggle('hidden', !hit);
+            if (hit) { visible++; }
+          });
+          empty.classList.toggle('show', visible === 0);
+        });
+
+        // JP / EN toggle for labelled strings
+        var jpBtn = document.getElementById('langJp');
+        var enBtn = document.getElementById('langEn');
+        var tagged = Array.prototype.slice.call(document.querySelectorAll('[data-en]'));
+        tagged.forEach(function (el) { el.setAttribute('data-jp', el.innerHTML); });
+        function setLang(en) {
+          currentEn = en;
+          tagged.forEach(function (el) {
+            el.innerHTML = en ? el.getAttribute('data-en') : el.getAttribute('data-jp');
+          });
+          jpBtn.classList.toggle('active', !en);
+          enBtn.classList.toggle('active', en);
+          document.documentElement.lang = en ? 'en' : 'ja';
+          if (openArticle >= 0) { renderArticle(); }
+        }
+        jpBtn.addEventListener('click', function () { setLang(false); });
+        enBtn.addEventListener('click', function () { setLang(true); });
+
+        // News article modal
+        var currentEn = false;
+        var openArticle = -1;
+        var lastFocus = null;
+        var articles = [
+          {
+            date: '2025.03.10', tag: 'RACE', tagClass: 'tag-race',
+            titleJp: '第2戦 富士大会　決勝レポートを公開しました',
+            titleEn: 'Round 2 Fuji — Final Race Report Published',
+            bodyJp: [
+              'WORLD FORMULA 第2戦 富士大会の決勝が、富士スピードウェイで開催されました。GREEN FALCONSの番鳥武歴（#02）は、予選で得たグリッドから安定したペースで周回を重ね、最後まで上位争いに加わる走りを見せました。',
+              '今大会の鍵となったのは、制動の安定性でした。1コーナーへのハードブレーキングが繰り返される富士のレイアウトにおいて、若葉精機製ブレーキシステムは決勝を通してペダルフィールを維持。武歴はブレーキングポイントを攻め続けながらも、タイヤへの負担を抑えるマネジメント走行を両立させました。',
+              '番鳥武歴コメント：「ブレーキの手応えが、最初から最後まで変わらなかったのが大きい。データで予測した通りの制動ができるから、自分の走りに集中できた。もてぎでも、この精度を武器に戦います」',
+              'チームは本大会で得た実走データを解析し、次戦・第3戦もてぎ大会（4月19日〜20日、モビリティリゾートもてぎ）に向けた車両制御の最適化を進めます。引き続き、GREEN FALCONSへのご声援をよろしくお願いいたします。'
+            ],
+            bodyEn: [
+              'The WORLD FORMULA Round 2 final was held at Fuji Speedway. GREEN FALCONS driver Bureki Handori (#02) ran a steady, consistent pace from his qualifying grid position and stayed in the fight at the front until the very end.',
+              'The key to this race was braking stability. On a Fuji layout that demands repeated hard braking into Turn 1, the Wakaba Seiki brake system kept its pedal feel throughout the entire final, letting Bureki attack his braking points while still managing tyre wear.',
+              'Bureki Handori: "The brake feel never changed from the first lap to the last — that made the difference. When the braking matches what the data predicts, I can focus entirely on my driving. We will take this precision to Motegi."',
+              'The team will now analyse the running data from Fuji and optimise the vehicle control setup for Round 3 at Mobility Resort Motegi (19–20 April). Thank you for your continued support of GREEN FALCONS.'
+            ]
+          },
+          {
+            date: '2025.03.05', tag: 'TEAM', tagClass: 'tag-team',
+            titleJp: 'Rd.2 公式予選　チームコメント',
+            titleEn: 'Rd.2 Official Qualifying — Team Comments',
+            bodyJp: [
+              'WORLD FORMULA 第2戦 富士大会の公式予選を終えた、ドライバーの番鳥武歴とチームエンジニアのコメントをお届けします。',
+              '番鳥武歴：「予選アタックではブレーキバランスの調整が決まって、狙った通りのラインで攻めることができた。決勝はロングランになるので、一周ごとのペースの再現性を大事にしたい」',
+              'チーフエンジニア：「実走データの解析から、制動時の車両挙動は想定の範囲内に収まっています。決勝に向けては気温の変化に合わせたセットアップの微調整を行い、武歴が安心して攻められるマシンを用意します」',
+              '決勝に向けて、チーム一丸となって準備を進めてまいります。サーキット、そして中継でのご声援をよろしくお願いいたします。'
+            ],
+            bodyEn: [
+              'Comments from driver Bureki Handori and the team\u2019s chief engineer after official qualifying for WORLD FORMULA Round 2 at Fuji.',
+              'Bureki Handori: "The brake balance changes worked in my qualifying attack, and I could take exactly the lines I wanted. The final is a long run, so I will focus on repeating the same pace, lap after lap."',
+              'Chief Engineer: "Analysis of the running data shows the car\u2019s behaviour under braking is within our predicted range. For the final, we will fine-tune the setup for the temperature change and give Bureki a car he can attack with confidence."',
+              'The whole team is now preparing as one for the final. Thank you for your support at the circuit and on the broadcast.'
+            ]
+          },
+          {
+            date: '2025.02.28', tag: 'TECH', tagClass: 'tag-tech',
+            titleJp: 'ブレーキシステムの開発アップデートを公開',
+            titleEn: 'Brake System Development Update',
+            bodyJp: [
+              '若葉精機は、GREEN FALCONSのWFマシンに搭載するブレーキシステムの開発アップデートを公開しました。',
+              '今回のアップデートでは、カーボンブレーキディスクとパッドの組み合わせを見直し、高温域における制動力の安定性と、ペダル踏力に対する応答性を向上させました。ベンチテストに加えて実走行データによる制動・車両挙動解析を重ね、ドライバーのフィーリングとデータの両面から最適化を行っています。',
+              '新しいブレーキシステムは、第2戦 富士大会より実戦投入を予定しています。若葉精機は「精度が、勝利をつくる。」の理念のもと、モータースポーツで培った精密技術を、製品開発へフィードバックしてまいります。'
+            ],
+            bodyEn: [
+              'Wakaba Seiki has released a development update for the brake system fitted to the GREEN FALCONS WORLD FORMULA machine.',
+              'The update revises the carbon brake disc and pad combination, improving braking stability at high temperatures and response to pedal input. Alongside bench testing, the team has run repeated braking and vehicle-dynamics analysis on real running data, optimising the system from both the driver\u2019s feel and the data.',
+              'The new brake system is scheduled to make its race debut at Round 2, Fuji. Under our philosophy — "Precision makes victory" — Wakaba Seiki will continue feeding the precision engineering honed in motorsport back into product development.'
+            ]
+          }
+        ];
+        var modal = document.getElementById('newsModal');
+        var modalDate = document.getElementById('newsModalDate');
+        var modalTag = document.getElementById('newsModalTag');
+        var modalTitle = document.getElementById('newsModalTitle');
+        var modalBody = document.getElementById('newsModalBody');
+        var modalClose = document.getElementById('newsModalClose');
+        var modalBack = document.getElementById('newsModalBack');
+        function renderArticle() {
+          var a = articles[openArticle];
+          if (!a) { return; }
+          modalDate.textContent = a.date;
+          modalTag.textContent = a.tag;
+          modalTag.className = 'news-tag ' + a.tagClass;
+          modalTitle.textContent = currentEn ? a.titleEn : a.titleJp;
+          var paras = currentEn ? a.bodyEn : a.bodyJp;
+          modalBody.innerHTML = paras.map(function (p) {
+            var cls = (p.indexOf('：') !== -1 || p.indexOf(': "') !== -1) ? ' class="quote"' : '';
+            return '<p' + cls + '></p>';
+          }).join('');
+          Array.prototype.forEach.call(modalBody.children, function (el, i) {
+            el.textContent = paras[i];
+          });
+          modalClose.setAttribute('aria-label', currentEn ? 'Close' : '閉じる');
+          modalBack.textContent = currentEn ? 'Back to list' : '一覧に戻る';
+        }
+        function openNews(idx, trigger) {
+          openArticle = idx;
+          lastFocus = trigger || null;
+          renderArticle();
+          modal.classList.add('open');
+          modal.setAttribute('aria-hidden', 'false');
+          document.body.classList.add('modal-open');
+          modalClose.focus();
+        }
+        function closeNews() {
+          openArticle = -1;
+          modal.classList.remove('open');
+          modal.setAttribute('aria-hidden', 'true');
+          document.body.classList.remove('modal-open');
+          if (lastFocus) { lastFocus.focus(); }
+        }
+        items.forEach(function (li, idx) {
+          var link = li.querySelector('a');
+          if (!link) { return; }
+          link.addEventListener('click', function (ev) {
+            ev.preventDefault();
+            openNews(idx, link);
+          });
+        });
+        modalClose.addEventListener('click', closeNews);
+        modalBack.addEventListener('click', closeNews);
+        document.getElementById('newsModalBackdrop').addEventListener('click', closeNews);
+        document.addEventListener('keydown', function (ev) {
+          if (ev.key === 'Escape' && openArticle >= 0) { closeNews(); }
+        });
+      })();
+    </script>
+  </body>
+</html>
