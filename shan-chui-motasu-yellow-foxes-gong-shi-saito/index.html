@@ -1,0 +1,887 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href="data:," />
+    <title>山吹モータース | YELLOW FOXES 公式サイト</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,200;0,300;0,400;0,500;0,600;1,200;1,300;1,400;1,600&family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2rem; }
+
+      :root {
+        --gold: #b08d3e;
+        --gold-bright: #c9a227;
+        --gold-pale: #f5eedd;
+        --ink: #1c1c1c;
+        --ink-soft: #4a4a48;
+        --line: #e3e0d8;
+        --paper: #ffffff;
+        --paper-off: #faf9f6;
+        --dark: #17171a;
+        --en: "Jost", "Noto Sans JP", sans-serif;
+        --jp: "Noto Sans JP", sans-serif;
+        --min: "Noto Serif JP", serif;
+      }
+
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: var(--jp);
+        font-weight: 300;
+        line-height: 1.8;
+        -webkit-font-smoothing: antialiased;
+      }
+      img { display: block; max-width: 100%; }
+      a { color: inherit; text-decoration: none; }
+
+      /* ---------- Header ---------- */
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        background: rgba(255, 255, 255, 0.97);
+        border-bottom: 1px solid var(--line);
+      }
+      .header-top {
+        max-width: 1440px;
+        margin: 0 auto;
+        padding: 18px 40px 14px;
+        display: flex;
+        align-items: center;
+        gap: 28px;
+      }
+      .brand { display: flex; align-items: center; gap: 26px; min-width: 0; }
+      .brand-corp { display: flex; align-items: center; gap: 12px; }
+      .brand-corp .mark { flex: none; }
+      .brand-corp .name {
+        font-family: var(--min);
+        font-size: 24px;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        line-height: 1.15;
+        white-space: nowrap;
+      }
+      .brand-corp .name small {
+        display: block;
+        font-family: var(--en);
+        font-size: 9.5px;
+        font-weight: 500;
+        letter-spacing: 0.34em;
+        color: var(--ink-soft);
+      }
+      .brand-div { width: 1px; height: 44px; background: var(--gold); opacity: 0.65; flex: none; }
+      .brand-team { display: flex; align-items: center; gap: 12px; }
+      .brand-team .team-name { line-height: 1.05; white-space: nowrap; }
+      .brand-team .team-name .rt {
+        display: block;
+        font-family: var(--en);
+        font-size: 10.5px;
+        font-weight: 500;
+        letter-spacing: 0.52em;
+        color: var(--ink);
+      }
+      .brand-team .team-name .yf {
+        display: block;
+        font-family: var(--en);
+        font-style: italic;
+        font-size: 29px;
+        font-weight: 600;
+        letter-spacing: 0.04em;
+      }
+      .header-utils {
+        margin-left: auto;
+        display: flex;
+        align-items: center;
+        gap: 22px;
+        flex: none;
+      }
+      .lang {
+        display: inline-flex; align-items: center; gap: 6px;
+        font-family: var(--en); font-size: 14px; font-weight: 500; letter-spacing: 0.08em;
+        padding: 8px 4px; min-height: 36px;
+      }
+      .lang svg { color: var(--ink); }
+      .icon-btn {
+        display: inline-flex; align-items: center; justify-content: center;
+        width: 38px; height: 38px; border: 0; background: none; cursor: pointer; color: var(--ink);
+      }
+      .contact-btn {
+        display: inline-flex; align-items: center; gap: 8px;
+        border: 1px solid var(--gold);
+        color: var(--ink);
+        font-size: 13.5px; font-weight: 500; letter-spacing: 0.1em;
+        padding: 9px 22px; min-height: 40px;
+        background: #fff;
+        transition: background 0.25s, color 0.25s;
+      }
+      .contact-btn:hover { background: var(--gold); color: #fff; }
+
+      .global-nav { border-top: 1px solid var(--line); }
+      .global-nav ul {
+        max-width: 1440px; margin: 0 auto; padding: 0 40px;
+        list-style: none;
+        display: flex; justify-content: space-between; align-items: stretch;
+      }
+      .global-nav a {
+        position: relative;
+        display: flex; align-items: center;
+        font-family: var(--en);
+        font-size: 15.5px; font-weight: 500; letter-spacing: 0.22em;
+        padding: 15px 10px 13px;
+        min-height: 48px;
+      }
+      .global-nav a::after {
+        content: ""; position: absolute; left: 10px; right: 10px; bottom: 6px;
+        height: 2px; background: var(--gold-bright);
+        transform: scaleX(0); transform-origin: left; transition: transform 0.3s;
+      }
+      .global-nav a:hover::after { transform: scaleX(1); }
+      .global-nav a.active::after { transform: scaleX(1); }
+
+      /* ---------- Hero ---------- */
+      .hero { position: relative; overflow: hidden; background: #0c0c0e; }
+      .hero-photo { width: 100%; height: min(62vh, 620px); min-height: 380px; object-fit: cover; object-position: center 42%; }
+      .hero-shade {
+        position: absolute; inset: 0;
+        background: linear-gradient(90deg, rgba(10,10,12,0) 46%, rgba(10,10,12,0.38) 78%, rgba(10,10,12,0.55) 100%);
+        pointer-events: none;
+      }
+      .hero-copy {
+        position: absolute; top: 50%; right: 6.5%; transform: translateY(-58%);
+        text-align: left; color: #fff; pointer-events: none;
+      }
+      .hero-copy .beyond {
+        font-family: var(--en);
+        font-style: italic;
+        font-weight: 200;
+        font-size: clamp(44px, 6.4vw, 96px);
+        line-height: 1.12;
+        letter-spacing: 0.06em;
+        margin: 0;
+        text-shadow: 0 2px 30px rgba(0,0,0,0.35);
+      }
+      .hero-copy .rule { width: 56px; height: 1px; background: var(--gold-bright); margin: 26px 0 20px auto; }
+      .hero-copy .jp {
+        font-family: var(--min);
+        font-size: clamp(16px, 1.7vw, 23px);
+        letter-spacing: 0.42em;
+        text-align: right;
+        margin: 0;
+      }
+      .hero .diag {
+        position: absolute; width: 1px; height: 190px;
+        background: linear-gradient(var(--gold-bright), transparent);
+        transform: rotate(32deg); pointer-events: none; opacity: 0.85;
+      }
+      .hero .diag.tr { top: -30px; right: 3.2%; }
+      .hero .diag.br { bottom: 40px; right: 1.4%; height: 240px; transform: rotate(32deg); background: linear-gradient(transparent, var(--gold-bright)); }
+
+      /* Info band under hero */
+      .info-band {
+        position: relative; z-index: 2;
+        display: flex; align-items: stretch;
+        max-width: 100%;
+        margin-top: -64px;
+        filter: drop-shadow(0 -6px 24px rgba(0,0,0,0.18));
+      }
+      .band-driver-label {
+        flex: 0 0 21%;
+        background: linear-gradient(105deg, #26241f 0%, #17171a 70%);
+        color: #fff;
+        clip-path: polygon(0 0, 100% 0, calc(100% - 34px) 100%, 0 100%);
+        padding: 26px 30px 24px 6.5%;
+        display: flex; flex-direction: column; justify-content: center;
+      }
+      .band-driver-label .jp { font-size: 17px; letter-spacing: 0.3em; font-weight: 400; }
+      .band-driver-label .en { font-family: var(--en); font-size: 11px; letter-spacing: 0.44em; color: var(--gold-bright); margin-top: 4px; }
+      .band-driver-name {
+        flex: 0 0 34%;
+        background: #fff;
+        clip-path: polygon(34px 0, 100% 0, calc(100% - 34px) 100%, 0 100%);
+        margin-left: -34px;
+        padding: 20px 40px 18px 64px;
+        display: flex; flex-direction: column; justify-content: center;
+      }
+      .band-driver-name .nm {
+        font-family: var(--min);
+        font-size: clamp(24px, 2.6vw, 36px);
+        font-weight: 500;
+        letter-spacing: 0.14em;
+        line-height: 1.25;
+      }
+      .band-driver-name .nm .no { font-family: var(--en); font-style: italic; font-weight: 400; letter-spacing: 0.06em; }
+      .band-driver-name .roma { font-family: var(--en); font-size: 12.5px; letter-spacing: 0.4em; color: var(--ink-soft); margin-top: 2px; }
+      .band-next {
+        flex: 1;
+        background: #fff;
+        margin-left: -34px;
+        padding: 20px 6.5% 18px 58px;
+        display: flex; align-items: center; gap: 34px;
+        border-top: 1px solid var(--line);
+      }
+      .band-next .nr {
+        font-family: var(--en); font-size: 13px; font-weight: 500; letter-spacing: 0.3em;
+        color: var(--gold); border-bottom: 1px solid var(--gold); padding-bottom: 8px; white-space: nowrap;
+      }
+      .band-next .detail { line-height: 1.5; }
+      .band-next .detail .round { font-size: 16.5px; font-weight: 500; letter-spacing: 0.08em; }
+      .band-next .detail .date {
+        font-family: var(--en); font-size: 15px; letter-spacing: 0.1em; color: var(--ink-soft);
+        display: flex; align-items: center; gap: 7px; margin-top: 2px;
+      }
+      .band-next .chev { margin-left: auto; color: var(--ink-soft); flex: none; }
+
+      /* ---------- Sections ---------- */
+      .section { max-width: 1200px; margin: 0 auto; padding: 96px 40px 0; }
+      .sec-head { display: flex; align-items: baseline; gap: 22px; border-bottom: 1px solid var(--line); padding-bottom: 18px; margin-bottom: 44px; }
+      .sec-head .en {
+        font-family: var(--en); font-size: clamp(30px, 3.6vw, 44px); font-weight: 500;
+        letter-spacing: 0.16em; line-height: 1; margin: 0;
+      }
+      .sec-head .en i { font-style: italic; color: var(--gold); }
+      .sec-head .jp { font-size: 13px; letter-spacing: 0.3em; color: var(--ink-soft); }
+
+      .team-lead {
+        font-family: var(--min);
+        font-size: clamp(20px, 2.4vw, 28px);
+        line-height: 2.1; letter-spacing: 0.06em; margin: 0 0 26px;
+      }
+      .team-body { max-width: 820px; color: var(--ink-soft); font-size: 15.5px; }
+      .team-facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); margin-top: 48px; }
+      .team-facts div { background: #fff; padding: 26px 28px; }
+      .team-facts dt { font-family: var(--en); font-size: 11px; letter-spacing: 0.34em; color: var(--gold); margin-bottom: 8px; }
+      .team-facts dd { margin: 0; font-size: 16.5px; font-weight: 500; letter-spacing: 0.06em; }
+
+      /* Driver */
+      .driver-grid { display: grid; grid-template-columns: 340px 1fr; gap: 56px; align-items: start; }
+      .driver-plate {
+        background: var(--dark); color: #fff; padding: 38px 34px 34px; position: relative; overflow: hidden;
+      }
+      .driver-plate::before {
+        content: "01"; position: absolute; right: -8px; bottom: -34px;
+        font-family: var(--en); font-style: italic; font-weight: 600; font-size: 170px;
+        color: rgba(201,162,39,0.16); line-height: 1;
+      }
+      .driver-plate .code { font-family: var(--en); letter-spacing: 0.4em; font-size: 12px; color: var(--gold-bright); }
+      .driver-plate .nm { font-family: var(--min); font-size: 40px; font-weight: 600; letter-spacing: 0.12em; margin: 12px 0 2px; }
+      .driver-plate .roma { font-family: var(--en); letter-spacing: 0.38em; font-size: 13px; color: #cfcbc2; }
+      .driver-plate .no { font-family: var(--en); font-style: italic; font-size: 21px; margin-top: 20px; color: var(--gold-bright); }
+      .driver-info table { width: 100%; border-collapse: collapse; font-size: 15px; }
+      .driver-info th, .driver-info td { text-align: left; padding: 13px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
+      .driver-info th { width: 150px; font-weight: 500; letter-spacing: 0.14em; color: var(--ink-soft); font-size: 13.5px; }
+      .driver-info .catch {
+        font-family: var(--min); font-size: 19px; line-height: 2; letter-spacing: 0.05em; margin: 0 0 24px;
+      }
+      .staff-note { margin-top: 40px; border: 1px dashed var(--gold); background: var(--gold-pale); padding: 24px 28px; font-size: 14.5px; }
+      .staff-note b { font-weight: 700; letter-spacing: 0.06em; }
+      .staff-note .role { font-family: var(--en); font-size: 11px; letter-spacing: 0.3em; color: var(--gold); display: block; margin-bottom: 6px; }
+
+      /* Machine */
+      .machine-wrap { display: grid; grid-template-columns: 1.25fr 1fr; gap: 0; border: 1px solid var(--line); }
+      .machine-wrap figure { margin: 0; }
+      .machine-wrap figure img { width: 100%; height: 100%; object-fit: cover; }
+      .machine-spec { padding: 40px 42px; background: var(--paper-off); }
+      .machine-spec .code { font-family: var(--en); font-size: 12px; letter-spacing: 0.4em; color: var(--gold); }
+      .machine-spec h3 { font-family: var(--en); font-style: italic; font-weight: 600; font-size: 34px; margin: 8px 0 4px; letter-spacing: 0.04em; }
+      .machine-spec .sub { font-size: 13.5px; color: var(--ink-soft); letter-spacing: 0.14em; margin-bottom: 24px; }
+      .machine-spec table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+      .machine-spec th, .machine-spec td { text-align: left; padding: 10px 4px; border-bottom: 1px solid var(--line); }
+      .machine-spec th { width: 42%; font-weight: 500; color: var(--ink-soft); font-size: 13px; letter-spacing: 0.1em; }
+      .machine-spec p { font-size: 14.5px; color: var(--ink-soft); margin: 22px 0 0; }
+
+      /* News */
+      .news-list { list-style: none; margin: 0; padding: 0; }
+      .news-list li { border-bottom: 1px solid var(--line); }
+      .news-list .news-link {
+        display: flex; align-items: baseline; gap: 26px; width: 100%;
+        padding: 20px 6px; min-height: 48px;
+        background: none; border: 0; cursor: pointer;
+        font: inherit; color: inherit; text-align: left;
+        transition: background 0.2s;
+      }
+      .news-list .news-link:hover { background: var(--paper-off); }
+      .news-list .news-link:focus-visible { outline: 2px solid var(--gold-bright); outline-offset: -2px; }
+      .news-list time { font-family: var(--en); font-size: 14px; letter-spacing: 0.12em; color: var(--ink-soft); flex: none; }
+      .news-list .tag {
+        flex: none; font-family: var(--en); font-size: 10.5px; font-weight: 600; letter-spacing: 0.24em;
+        border: 1px solid var(--gold); color: var(--gold); padding: 3px 10px 2px; min-width: 86px; text-align: center;
+      }
+      .news-list .ttl { font-size: 15.5px; font-weight: 400; letter-spacing: 0.04em; }
+      .news-list .chev { margin-left: auto; color: var(--gold); flex: none; align-self: center; }
+
+      /* News article modal */
+      .news-modal { position: fixed; inset: 0; z-index: 100; display: none; }
+      .news-modal.open { display: block; }
+      .news-modal .backdrop { position: absolute; inset: 0; background: rgba(16, 16, 18, 0.62); }
+      .news-modal .panel {
+        position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+        width: min(720px, calc(100vw - 32px)); max-height: min(82vh, 860px);
+        overflow-y: auto; background: #fff; color: var(--ink);
+        padding: 44px 48px 40px; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+      }
+      .news-modal .meta { display: flex; align-items: center; gap: 16px; margin-bottom: 18px; }
+      .news-modal .meta time { font-family: var(--en); font-size: 14px; letter-spacing: 0.12em; color: var(--ink-soft); }
+      .news-modal .meta .tag {
+        font-family: var(--en); font-size: 10.5px; font-weight: 600; letter-spacing: 0.24em;
+        border: 1px solid var(--gold); color: var(--gold); padding: 3px 10px 2px;
+      }
+      .news-modal h3 {
+        font-family: var(--min); font-size: clamp(21px, 3vw, 27px); font-weight: 600;
+        line-height: 1.6; letter-spacing: 0.05em; margin: 0 0 22px;
+        padding-bottom: 20px; border-bottom: 1px solid var(--line);
+      }
+      .news-modal .article-body { font-size: 15px; line-height: 2; color: var(--ink); }
+      .news-modal .article-body p { margin: 0 0 18px; }
+      .news-modal .article-body p:last-child { margin-bottom: 0; }
+      .news-modal .article-body .lead { font-size: 15.5px; font-weight: 500; }
+      .news-modal blockquote {
+        margin: 24px 0; padding: 20px 26px; background: var(--gold-pale);
+        border-left: 3px solid var(--gold-bright);
+        font-family: var(--min); font-size: 15.5px; line-height: 2; letter-spacing: 0.04em;
+      }
+      .news-modal blockquote p { margin: 0; }
+      .news-modal blockquote .from { display: block; margin-top: 10px; font-family: var(--jp); font-size: 12.5px; color: var(--ink-soft); letter-spacing: 0.1em; }
+      .news-modal .fact-table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 4px 0 22px; }
+      .news-modal .fact-table th, .news-modal .fact-table td { text-align: left; padding: 10px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
+      .news-modal .fact-table th { width: 130px; font-weight: 500; color: var(--ink-soft); font-size: 13px; letter-spacing: 0.12em; }
+      .news-modal .close-btn {
+        position: absolute; top: 12px; right: 12px;
+        display: inline-flex; align-items: center; justify-content: center;
+        width: 40px; height: 40px; border: 0; background: none; cursor: pointer; color: var(--ink-soft);
+      }
+      .news-modal .close-btn:hover { color: var(--ink); }
+      .news-modal .close-foot {
+        display: block; margin: 30px auto 0; padding: 10px 40px; min-height: 44px;
+        border: 1px solid var(--gold); background: #fff; color: var(--ink);
+        font-size: 13.5px; font-weight: 500; letter-spacing: 0.16em; cursor: pointer;
+        transition: background 0.25s, color 0.25s;
+      }
+      .news-modal .close-foot:hover { background: var(--gold); color: #fff; }
+      body.modal-open { overflow: hidden; }
+
+      /* Schedule */
+      .sched { width: 100%; border-collapse: collapse; font-size: 15px; }
+      .sched th, .sched td { text-align: left; padding: 16px 10px; border-bottom: 1px solid var(--line); }
+      .sched thead th { font-family: var(--en); font-size: 11px; letter-spacing: 0.3em; color: var(--ink-soft); font-weight: 500; }
+      .sched .rd { font-family: var(--en); font-weight: 600; letter-spacing: 0.1em; white-space: nowrap; }
+      .sched .date { font-family: var(--en); letter-spacing: 0.08em; white-space: nowrap; }
+      .sched tr.next td { background: var(--gold-pale); }
+      .sched .badge {
+        font-family: var(--en); font-size: 10px; font-weight: 600; letter-spacing: 0.22em;
+        background: var(--gold-bright); color: #17171a; padding: 3px 9px 2px; margin-left: 10px; vertical-align: 2px;
+      }
+      .sched tr.done td { color: var(--ink-soft); }
+      .sched .res { font-weight: 500; }
+
+      /* Goods */
+      .goods-lead { max-width: 820px; color: var(--ink-soft); font-size: 15.5px; margin: 0 0 36px; }
+      .goods-figure { margin: 0; border: 1px solid var(--line); background: #fff; }
+      .goods-figure img { width: 100%; height: auto; }
+      .goods-figure figcaption {
+        font-size: 12.5px; letter-spacing: 0.14em; color: var(--ink-soft);
+        padding: 14px 22px; border-top: 1px solid var(--line);
+        display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px 18px;
+      }
+      .goods-figure figcaption .en { font-family: var(--en); letter-spacing: 0.3em; font-size: 11px; color: var(--gold); }
+      .goods-items { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); margin-top: 36px; }
+      .goods-items div { background: #fff; padding: 24px 24px 22px; }
+      .goods-items .cat { font-family: var(--en); font-size: 10.5px; font-weight: 600; letter-spacing: 0.3em; color: var(--gold); display: block; margin-bottom: 8px; }
+      .goods-items .name { font-size: 15.5px; font-weight: 500; letter-spacing: 0.05em; line-height: 1.5; display: block; }
+      .goods-items p { font-size: 13px; color: var(--ink-soft); margin: 8px 0 0; line-height: 1.7; }
+
+      /* Partner */
+      .partner-band { border: 1px solid var(--line); padding: 44px 48px; display: flex; flex-wrap: wrap; gap: 18px 54px; align-items: center; justify-content: center; background: #fff; }
+      .partner-band span { font-family: var(--en); font-weight: 500; letter-spacing: 0.18em; font-size: 16px; color: var(--ink-soft); white-space: nowrap; }
+      .partner-band span.jp { font-family: var(--min); letter-spacing: 0.2em; }
+
+      /* Footer */
+      footer { margin-top: 110px; background: var(--dark); color: #d9d5cc; }
+      .footer-in { max-width: 1200px; margin: 0 auto; padding: 56px 40px 40px; }
+      .footer-brand { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+      .footer-brand .yf { font-family: var(--en); font-style: italic; font-weight: 600; font-size: 22px; color: #fff; letter-spacing: 0.05em; }
+      .footer-brand .rt { font-family: var(--en); font-size: 9.5px; letter-spacing: 0.5em; color: var(--gold-bright); display: block; }
+      .footer-in p { font-size: 12.5px; color: #9b978e; letter-spacing: 0.08em; margin: 6px 0; }
+      .footer-nav { display: flex; flex-wrap: wrap; gap: 6px 30px; margin: 26px 0 30px; }
+      .footer-nav a { font-family: var(--en); font-size: 12.5px; letter-spacing: 0.26em; padding: 8px 0; min-height: 36px; display: inline-flex; align-items: center; }
+      .footer-nav a:hover { color: var(--gold-bright); }
+      .copy { border-top: 1px solid #33322e; padding-top: 22px; font-family: var(--en); font-size: 11px; letter-spacing: 0.2em; color: #8a867e; }
+
+      /* ---------- Responsive ---------- */
+      @media (max-width: 980px) {
+        .header-top { padding: 14px 20px 10px; gap: 16px; flex-wrap: wrap; }
+        .brand { gap: 16px; flex-wrap: wrap; }
+        .brand-corp .name { font-size: 20px; }
+        .brand-team .team-name .yf { font-size: 23px; }
+        .brand-div { height: 36px; }
+        .header-utils { gap: 8px; }
+        .contact-btn { padding: 8px 14px; font-size: 12.5px; }
+        .global-nav ul { padding: 0 12px; flex-wrap: wrap; justify-content: flex-start; column-gap: 6px; }
+        .global-nav a { font-size: 13.5px; letter-spacing: 0.16em; padding: 12px 8px 10px; }
+        .hero-photo { height: 52vh; min-height: 340px; object-position: 32% 42%; }
+        .hero-copy { right: 5%; transform: translateY(-50%); }
+        .info-band { flex-direction: column; margin-top: 0; filter: none; }
+        .band-driver-label, .band-driver-name, .band-next {
+          flex: none; clip-path: none; margin-left: 0; padding: 20px 22px;
+        }
+        .band-driver-label { flex-direction: row; align-items: baseline; gap: 16px; }
+        .band-next { border-top: 1px solid var(--line); gap: 20px; }
+        .section { padding: 64px 20px 0; }
+        .driver-grid { grid-template-columns: 1fr; gap: 32px; }
+        .machine-wrap { grid-template-columns: 1fr; }
+        .team-facts { grid-template-columns: 1fr; }
+        .goods-items { grid-template-columns: 1fr 1fr; }
+        .news-list .news-link { flex-wrap: wrap; gap: 6px 16px; }
+        .news-modal .panel { padding: 36px 22px 30px; max-height: 86vh; }
+        .news-list .ttl { flex-basis: 100%; order: 3; }
+        .sched th:nth-child(4), .sched td:nth-child(4) { display: none; }
+        .partner-band { padding: 32px 22px; gap: 14px 30px; }
+        .footer-in { padding: 44px 20px 32px; }
+      }
+      @media (max-width: 560px) {
+        .goods-items { grid-template-columns: 1fr; }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ================= Header ================= -->
+    <header class="site-header">
+      <div class="header-top">
+        <div class="brand">
+          <div class="brand-corp">
+            <svg class="mark" width="52" height="40" viewBox="0 0 52 40" aria-hidden="true">
+              <g fill="#b08d3e">
+                <polygon points="14,2 24,2 12,38 2,38" />
+                <polygon points="28,2 38,2 26,38 16,38" />
+                <polygon points="42,2 52,2 40,38 30,38" opacity="0.55" />
+              </g>
+            </svg>
+            <div class="name">山吹モータース<small>YAMABUKI MOTORS</small></div>
+          </div>
+          <div class="brand-div" aria-hidden="true"></div>
+          <div class="brand-team">
+            <svg width="46" height="44" viewBox="0 0 48 44" aria-hidden="true">
+              <path d="M7 3 L19 12 L24 9 L29 12 L41 3 L38 21 L24 41 L10 21 Z" fill="#b08d3e" />
+              <path d="M14.5 19.5 L21.5 22.5 L14.5 25 Z M33.5 19.5 L26.5 22.5 L33.5 25 Z" fill="#fff" />
+            </svg>
+            <div class="team-name">
+              <span class="rt">RACING TEAM</span>
+              <span class="yf">YELLOW FOXES</span>
+            </div>
+          </div>
+        </div>
+        <div class="header-utils">
+          <a class="lang" href="#" aria-label="言語切替">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.7 2.6 4 5.6 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.6-4-9s1.3-6.4 4-9z" /></svg>
+            JP
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 9l7 7 7-7" /></svg>
+          </a>
+          <button class="icon-btn" type="button" aria-label="検索">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7" /><path d="M20 20l-3.8-3.8" /></svg>
+          </button>
+          <a class="contact-btn" href="#partner">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="1.5" /><path d="M3.5 6.5L12 13l8.5-6.5" /></svg>
+            お問い合わせ
+          </a>
+        </div>
+      </div>
+      <nav class="global-nav" aria-label="メインナビゲーション">
+        <ul>
+          <li><a class="active" href="#top">TOP</a></li>
+          <li><a href="#team">TEAM</a></li>
+          <li><a href="#driver">DRIVER</a></li>
+          <li><a href="#machine">MACHINE</a></li>
+          <li><a href="#news">NEWS</a></li>
+          <li><a href="#schedule">SCHEDULE</a></li>
+          <li><a href="#goods">GOODS</a></li>
+          <li><a href="#partner">PARTNER</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- ================= Hero ================= -->
+    <section class="hero" id="top">
+      <img class="hero-photo" src="assets/gear.jpg" alt="ピットレーンに停まるYELLOW FOXESのマシン、GEAR号（#01）" />
+      <div class="hero-shade"></div>
+      <div class="hero-copy">
+        <p class="beyond">BEYOND<br />BEAUTY.</p>
+        <div class="rule"></div>
+        <p class="jp">美しさの、その先へ。</p>
+      </div>
+      <div class="diag tr" aria-hidden="true"></div>
+      <div class="diag br" aria-hidden="true"></div>
+    </section>
+
+    <!-- Info band -->
+    <div class="info-band">
+      <div class="band-driver-label">
+        <span class="jp">所属ドライバー</span>
+        <span class="en">DRIVER</span>
+      </div>
+      <a class="band-driver-name" href="#driver">
+        <span class="nm">倉地 義亜 <span class="no">#01</span></span>
+        <span class="roma">KURACHI GIA</span>
+      </a>
+      <a class="band-next" href="#schedule">
+        <span class="nr">NEXT RACE</span>
+        <span class="detail">
+          <span class="round">Round 6　富士スピードウェイ</span>
+          <span class="date">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="16" rx="1.5" /><path d="M3 10h18M8 3v4M16 3v4" /></svg>
+            2025.06.22 (Sun)
+          </span>
+        </span>
+        <svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5l7 7-7 7" /></svg>
+      </a>
+    </div>
+
+    <!-- ================= Team ================= -->
+    <section class="section" id="team">
+      <div class="sec-head">
+        <h2 class="en">TEAM<i>.</i></h2>
+        <span class="jp">チームについて</span>
+      </div>
+      <p class="team-lead">美しさは、速さの証明である。<br />山吹モータースが世界に挑む、黄金の狐たち。</p>
+      <p class="team-body">
+        YELLOW FOXESは、山吹モータースが運営するレーシングチームです。世界各国を転戦する国際フォーミュラレース「WORLD FORMULA（WF）」に参戦し、ドライバー倉地義亜とマシン「GEAR号」のコンビでシリーズを戦います。造形美と空力、そして駆け引きの妙――私たちは「美しい走り」こそが最速への近道であると信じ、サーキットにその答えを示し続けます。
+      </p>
+      <dl class="team-facts">
+        <div><dt>TEAM</dt><dd>YELLOW FOXES</dd></div>
+        <div><dt>OPERATOR</dt><dd>山吹モータース</dd></div>
+        <div><dt>SERIES</dt><dd>WORLD FORMULA（WF）</dd></div>
+      </dl>
+    </section>
+
+    <!-- ================= Driver ================= -->
+    <section class="section" id="driver">
+      <div class="sec-head">
+        <h2 class="en">DRIVER<i>.</i></h2>
+        <span class="jp">所属ドライバー</span>
+      </div>
+      <div class="driver-grid">
+        <div class="driver-plate">
+          <div class="code">GEAR</div>
+          <div class="nm">倉地 義亜</div>
+          <div class="roma">KURACHI GIA</div>
+          <div class="no">#01</div>
+        </div>
+        <div class="driver-info">
+          <p class="catch">変態的技巧派。相手の予測を裏切る駆け引きと技術で魅せる、黄金の狐。</p>
+          <table>
+            <tr><th>カーナンバー</th><td>#01</td></tr>
+            <tr><th>コードネーム</th><td>GEAR</td></tr>
+            <tr><th>年齢</th><td>24歳</td></tr>
+            <tr><th>誕生日</th><td>8月17日</td></tr>
+            <tr><th>身長</th><td>178cm</td></tr>
+            <tr><th>経歴</th><td>元モデル。ヴァイオリンの名手としても知られる。</td></tr>
+            <tr><th>マシン</th><td>GEAR号</td></tr>
+          </table>
+          <div class="staff-note">
+            <span class="role">STAFF — MECHANIC / TEAM BRAIN</span>
+            <b>我曽厘</b>　元トップレーサーの経歴を持つ、YELLOW FOXESのメカニックにしてチームのブレーン。経験と戦略眼で倉地の走りを支える。
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Machine ================= -->
+    <section class="section" id="machine">
+      <div class="sec-head">
+        <h2 class="en">MACHINE<i>.</i></h2>
+        <span class="jp">マシン紹介</span>
+      </div>
+      <div class="machine-wrap">
+        <figure>
+          <img src="assets/gear.jpg" alt="GEAR号の全体像。黄・黒・白のカラーリングに狐のエンブレムをまとう" />
+        </figure>
+        <div class="machine-spec">
+          <div class="code">YELLOW FOXES — CAR No.01</div>
+          <h3>GEAR</h3>
+          <div class="sub">倉地義亜の愛機「GEAR号」</div>
+          <table>
+            <tr><th>カーナンバー</th><td>#01</td></tr>
+            <tr><th>ドライバー</th><td>倉地 義亜</td></tr>
+            <tr><th>カラーリング</th><td>山吹イエロー × ブラック × ホワイト</td></tr>
+            <tr><th>エンブレム</th><td>狐（YELLOW FOXES）</td></tr>
+            <tr><th>参戦シリーズ</th><td>WORLD FORMULA（WF）</td></tr>
+          </table>
+          <p>黄金の狐のエンブレムを側面に大きく描いた、YELLOW FOXESのフラッグシップマシン。美しさと攻撃性を両立させた造形は、倉地の技巧派の走りを体現する。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= News ================= -->
+    <section class="section" id="news">
+      <div class="sec-head">
+        <h2 class="en">NEWS<i>.</i></h2>
+        <span class="jp">お知らせ</span>
+      </div>
+      <ul class="news-list">
+        <li>
+          <button class="news-link" type="button" data-article="race-r6">
+            <time datetime="2025-06-15">2025.06.15</time>
+            <span class="tag">RACE</span>
+            <span class="ttl">Round 6 富士スピードウェイ大会　参戦体制のお知らせ</span>
+            <svg class="chev" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5l7 7-7 7" /></svg>
+          </button>
+        </li>
+        <li>
+          <button class="news-link" type="button" data-article="driver-comment">
+            <time datetime="2025-06-08">2025.06.08</time>
+            <span class="tag">DRIVER</span>
+            <span class="ttl">倉地義亜　富士大会への意気込みコメントを発表</span>
+            <svg class="chev" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5l7 7-7 7" /></svg>
+          </button>
+        </li>
+        <li>
+          <button class="news-link" type="button" data-article="machine-update">
+            <time datetime="2025-05-30">2025.05.30</time>
+            <span class="tag">MACHINE</span>
+            <span class="ttl">GEAR号　富士大会に向けたアップデートを実施</span>
+            <svg class="chev" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5l7 7-7 7" /></svg>
+          </button>
+        </li>
+        <li>
+          <button class="news-link" type="button" data-article="site-open">
+            <time datetime="2025-05-18">2025.05.18</time>
+            <span class="tag">TEAM</span>
+            <span class="ttl">YELLOW FOXES 公式サイトを公開しました</span>
+            <svg class="chev" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5l7 7-7 7" /></svg>
+          </button>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ================= Schedule ================= -->
+    <section class="section" id="schedule">
+      <div class="sec-head">
+        <h2 class="en">SCHEDULE<i>.</i></h2>
+        <span class="jp">2025 WORLD FORMULA 開催日程</span>
+      </div>
+      <table class="sched">
+        <thead>
+          <tr><th>ROUND</th><th>DATE</th><th>CIRCUIT</th><th>RESULT — GIA KURACHI</th></tr>
+        </thead>
+        <tbody>
+          <tr class="done"><td class="rd">Round 1</td><td class="date">2025.03.09 (Sun)</td><td>開幕戦</td><td class="res">決勝 出走</td></tr>
+          <tr class="done"><td class="rd">Round 2</td><td class="date">2025.03.30 (Sun)</td><td>第2戦</td><td class="res">決勝 出走</td></tr>
+          <tr class="done"><td class="rd">Round 3</td><td class="date">2025.04.20 (Sun)</td><td>第3戦</td><td class="res">決勝 出走</td></tr>
+          <tr class="done"><td class="rd">Round 4</td><td class="date">2025.05.11 (Sun)</td><td>第4戦</td><td class="res">決勝 出走</td></tr>
+          <tr class="done"><td class="rd">Round 5</td><td class="date">2025.06.01 (Sun)</td><td>第5戦</td><td class="res">決勝 出走</td></tr>
+          <tr class="next"><td class="rd">Round 6<span class="badge">NEXT RACE</span></td><td class="date">2025.06.22 (Sun)</td><td>富士スピードウェイ</td><td class="res">―</td></tr>
+          <tr><td class="rd">Round 7</td><td class="date">2025.07.20 (Sun)</td><td>第7戦</td><td class="res">―</td></tr>
+          <tr><td class="rd">Round 8</td><td class="date">2025.08.24 (Sun)</td><td>最終戦</td><td class="res">―</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ================= Goods ================= -->
+    <section class="section" id="goods">
+      <div class="sec-head">
+        <h2 class="en">OFFICIAL GOODS<i>.</i></h2>
+        <span class="jp">オフィシャルグッズ</span>
+      </div>
+      <p class="goods-lead">
+        白を基調に、黄金の狐のエンブレムをあしらったYELLOW FOXESのオフィシャルグッズ。サーキットでの応援にも、日常の装いにも寄り添うラインナップです。
+      </p>
+      <figure class="goods-figure">
+        <img src="assets/goods.webp" alt="YELLOW FOXESオフィシャルグッズ。狐のエンブレムを刺繍した白いTシャツとキャップ、マフラータオル、GEAR号（#01）のミニカー" />
+        <figcaption>
+          <span>YELLOW FOXES オフィシャルグッズ ラインナップ</span>
+          <span class="en">OFFICIAL MERCHANDISE</span>
+        </figcaption>
+      </figure>
+      <div class="goods-items">
+        <div>
+          <span class="cat">APPAREL</span>
+          <span class="name">チームTシャツ</span>
+          <p>胸元に黄金の狐のエンブレムと「YELLOW FOXES」のロゴをあしらった、白基調の一着。</p>
+        </div>
+        <div>
+          <span class="cat">APPAREL</span>
+          <span class="name">チームキャップ</span>
+          <p>ゴールドのボディに、狐のエンブレムと「YELLOW FOXES」のロゴをあしらった一品。</p>
+        </div>
+        <div>
+          <span class="cat">SUPPORTER</span>
+          <span class="name">マフラータオル</span>
+          <p>四隅に狐のエンブレム、両端にゴールドのフリンジ。観戦の応援に欠かせない定番アイテム。</p>
+        </div>
+        <div>
+          <span class="cat">MODEL CAR</span>
+          <span class="name">GEAR号 ミニカー #01</span>
+          <p>倉地義亜の愛機「GEAR号」を再現したミニカー。白×ゴールドのカラーリングと#01のゼッケンが目印。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Partner ================= -->
+    <section class="section" id="partner">
+      <div class="sec-head">
+        <h2 class="en">PARTNER<i>.</i></h2>
+        <span class="jp">パートナー</span>
+      </div>
+      <div class="partner-band">
+        <span class="jp">山吹モータース</span>
+        <span>YAMABUKI MOTORS</span>
+        <span>WF — WORLD FORMULA</span>
+        <span>YELLOW FOXES</span>
+      </div>
+    </section>
+
+    <!-- ================= Footer ================= -->
+    <footer>
+      <div class="footer-in">
+        <div class="footer-brand">
+          <svg width="34" height="32" viewBox="0 0 48 44" aria-hidden="true">
+            <path d="M7 3 L19 12 L24 9 L29 12 L41 3 L38 21 L24 41 L10 21 Z" fill="#c9a227" />
+            <path d="M14.5 19.5 L21.5 22.5 L14.5 25 Z M33.5 19.5 L26.5 22.5 L33.5 25 Z" fill="#17171a" />
+          </svg>
+          <div>
+            <span class="rt">RACING TEAM</span>
+            <span class="yf">YELLOW FOXES</span>
+          </div>
+        </div>
+        <p>山吹モータース | RACING TEAM YELLOW FOXES 公式サイト</p>
+        <nav class="footer-nav" aria-label="フッターナビゲーション">
+          <a href="#top">TOP</a>
+          <a href="#team">TEAM</a>
+          <a href="#driver">DRIVER</a>
+          <a href="#machine">MACHINE</a>
+          <a href="#news">NEWS</a>
+          <a href="#schedule">SCHEDULE</a>
+          <a href="#goods">GOODS</a>
+          <a href="#partner">PARTNER</a>
+        </nav>
+        <div class="copy">© 2025 YAMABUKI MOTORS — RACING TEAM YELLOW FOXES</div>
+      </div>
+    </footer>
+
+    <!-- ================= News article modal ================= -->
+    <div class="news-modal" id="newsModal" role="dialog" aria-modal="true" aria-labelledby="newsModalTitle" hidden>
+      <div class="backdrop" data-close></div>
+      <div class="panel">
+        <button class="close-btn" type="button" data-close aria-label="記事を閉じる">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 5l14 14M19 5L5 19" /></svg>
+        </button>
+        <div class="meta">
+          <time id="newsModalDate" datetime=""></time>
+          <span class="tag" id="newsModalTag"></span>
+        </div>
+        <h3 id="newsModalTitle"></h3>
+        <div class="article-body" id="newsModalBody"></div>
+        <button class="close-foot" type="button" data-close>閉じる</button>
+      </div>
+    </div>
+
+    <script>
+      (function () {
+        var ARTICLES = {
+          "race-r6": {
+            date: "2025.06.15",
+            datetime: "2025-06-15",
+            tag: "RACE",
+            title: "Round 6 富士スピードウェイ大会　参戦体制のお知らせ",
+            body:
+              '<p class="lead">YELLOW FOXESは、2025年6月22日（日）に富士スピードウェイで開催されるWORLD FORMULA（WF）Round 6に、下記の体制で参戦いたします。</p>' +
+              '<table class="fact-table">' +
+              "<tr><th>大会</th><td>WORLD FORMULA Round 6</td></tr>" +
+              "<tr><th>開催日</th><td>2025年6月22日（日）</td></tr>" +
+              "<tr><th>サーキット</th><td>富士スピードウェイ</td></tr>" +
+              "<tr><th>ドライバー</th><td>倉地 義亜（#01）</td></tr>" +
+              "<tr><th>マシン</th><td>GEAR号</td></tr>" +
+              "</table>" +
+              "<p>シリーズもいよいよ中盤戦。富士スピードウェイは長いホームストレートとテクニカルなセクター3が同居するコースであり、トップスピードと低速域でのトラクション、その両立が求められます。チームは第5戦までの走行データを基にセッティングを煮詰め、予選から決勝を見据えた週末の組み立てを進めてまいりました。</p>" +
+              "<p>戦略面では、メカニック兼チームブレーンの我曽厘がレース展開の読みを担当。タイヤの使い方とピットタイミングを軸に、倉地の技巧派の走りを最大限に活かす作戦を準備しています。</p>" +
+              "<p>現地で、また画面越しで応援してくださる皆さまに、美しく、そして速い走りをお届けできるよう、チーム一丸となって臨みます。ご声援のほど、よろしくお願いいたします。</p>"
+          },
+          "driver-comment": {
+            date: "2025.06.08",
+            datetime: "2025-06-08",
+            tag: "DRIVER",
+            title: "倉地義亜　富士大会への意気込みコメントを発表",
+            body:
+              "<p class=\"lead\">Round 6 富士スピードウェイ大会を前に、ドライバー倉地義亜のコメントをお届けします。</p>" +
+              "<blockquote><p>富士は、僕の好きなコースのひとつです。長いストレートの先に待つ1コーナー、そして最終セクターのトリッキーな連続コーナー。速さだけでは攻略できないからこそ、駆け引きの余地がある。</p><p>相手がどう出るかを読むのも、自分のラインを信じて踏み切るのも、全部含めてレースです。今回はアップデートされたGEAR号と一緒に、ひとつ上の景色を見にいきます。美しく勝つ――それが僕たちのやり方です。</p><span class=\"from\">―― 倉地 義亜（#01 / GEAR）</span></blockquote>" +
+              "<p>倉地は今シーズン、予選・決勝を通じて安定した走りを続けており、富士大会でも上位争いが期待されます。チームは倉地のコメントを受け、決勝に向けた最終調整を進めています。大会当日の走りに、どうぞご注目ください。</p>"
+          },
+          "machine-update": {
+            date: "2025.05.30",
+            datetime: "2025-05-30",
+            tag: "MACHINE",
+            title: "GEAR号　富士大会に向けたアップデートを実施",
+            body:
+              "<p class=\"lead\">YELLOW FOXESは、Round 6 富士スピードウェイ大会に向けて、倉地義亜のマシン「GEAR号」にアップデートを実施いたしました。</p>" +
+              "<p>今回のアップデートの主眼は、富士スピードウェイの特性への対応です。長いホームストレートでのドラッグ低減と、セクター3の低速コーナーにおけるフロントの応答性を両立させるため、フロントウイングの翼端形状とフロアまわりの空力パーツを見直しました。あわせて、路面温度の変化に合わせたタイヤの使い方の幅を広げるべく、サスペンションセッティングの選択肢も拡充しています。</p>" +
+              "<blockquote><p>数字の上では小さな変更の積み重ねですが、ドライバーが「信じて踏める」と感じるかどうかは、こういう細部で決まります。義亜の感性に合うマシンに仕上がったと感じています。</p><span class=\"from\">―― 我曽厘（メカニック／チームブレーン）</span></blockquote>" +
+              "<p>アップデートを施したGEAR号は、大会週末のフリー走行で最終確認を行ったうえで、予選・決勝に臨みます。進化した黄金の狐の走りにご期待ください。</p>"
+          },
+          "site-open": {
+            date: "2025.05.18",
+            datetime: "2025-05-18",
+            tag: "TEAM",
+            title: "YELLOW FOXES 公式サイトを公開しました",
+            body:
+              "<p class=\"lead\">山吹モータースが運営するレーシングチーム「YELLOW FOXES」の公式サイトを公開いたしました。</p>" +
+              "<p>本サイトでは、チームの活動方針やドライバー倉地義亜のプロフィール、愛機「GEAR号」の紹介をはじめ、WORLD FORMULA（WF）の開催スケジュール、最新ニュース、オフィシャルグッズの情報などを発信してまいります。</p>" +
+              "<p>「BEYOND BEAUTY. ― 美しさの、その先へ。」を掲げ、美しい走りで世界に挑むYELLOW FOXESの姿を、サーキットの外でも感じていただける場所を目指します。今後の更新にもどうぞご期待ください。</p>" +
+              "<p>引き続き、YELLOW FOXESへのご声援をよろしくお願いいたします。</p>"
+          }
+        };
+
+        var modal = document.getElementById("newsModal");
+        var dateEl = document.getElementById("newsModalDate");
+        var tagEl = document.getElementById("newsModalTag");
+        var titleEl = document.getElementById("newsModalTitle");
+        var bodyEl = document.getElementById("newsModalBody");
+        var lastFocus = null;
+
+        function openArticle(key) {
+          var a = ARTICLES[key];
+          if (!a) return;
+          dateEl.textContent = a.date;
+          dateEl.setAttribute("datetime", a.datetime);
+          tagEl.textContent = a.tag;
+          titleEl.textContent = a.title;
+          bodyEl.innerHTML = a.body;
+          lastFocus = document.activeElement;
+          modal.hidden = false;
+          modal.classList.add("open");
+          document.body.classList.add("modal-open");
+          modal.querySelector(".panel").scrollTop = 0;
+          modal.querySelector(".close-btn").focus();
+        }
+
+        function closeArticle() {
+          modal.classList.remove("open");
+          modal.hidden = true;
+          document.body.classList.remove("modal-open");
+          if (lastFocus && lastFocus.focus) lastFocus.focus();
+        }
+
+        var links = document.querySelectorAll(".news-link[data-article]");
+        for (var i = 0; i < links.length; i++) {
+          links[i].addEventListener("click", function () {
+            openArticle(this.getAttribute("data-article"));
+          });
+        }
+        var closers = modal.querySelectorAll("[data-close]");
+        for (var j = 0; j < closers.length; j++) {
+          closers[j].addEventListener("click", closeArticle);
+        }
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape" && modal.classList.contains("open")) closeArticle();
+        });
+      })();
+    </script>
+  </body>
+</html>
