@@ -704,7 +704,6 @@
       <a href="#novel">小説</a>
       <a href="#soundtrack">サウンドトラック</a>
       <a href="#world">設定資料</a>
-      <a href="#share">公開・シェア</a>
     </nav>
   </div>
 </div>
@@ -1386,41 +1385,6 @@
     </div>
   </section>
 
-  <!-- ===== 外部公開・シェア ===== -->
-  <section id="share">
-    <div class="sec-head"><h2>外部公開・シェア</h2><span class="en">PUBLISH &amp; SHARE</span></div>
-    <p class="lead">
-      このサイトは、<b>HTML・画像・PDFだけでできた静的サイト</b>。サーバーやデータベースは不要。
-      静的ホスティングにファイル一式を置くだけで、誰でもURLから読める形で外部公開可能。
-    </p>
-    <div class="steps">
-      <div class="step">
-        <span class="num">1</span><h3>公開先を決める</h3>
-        <p><b>Netlify Drop / GitHub Pages / Cloudflare Pages / Vercel</b> など、無料の静的ホスティングで十分。独自ドメインを持っていれば、そちらへの割り当ても可能。</p>
-      </div>
-      <div class="step">
-        <span class="num">2</span><h3>ファイル一式をアップロード</h3>
-        <p><code>index.html</code> と <code>assets</code> フォルダ（本編PDF <code>novel.pdf</code>、設定画像、タイトルロゴ <code>logo.png</code>）を、<b>フォルダ構成そのまま</b>で置く。これで公開完了。</p>
-      </div>
-      <div class="step">
-        <span class="num">3</span><h3>発行されたURLを共有する</h3>
-        <p>ホスティングから<b>公開URL</b>が発行される。そのURLをSNSやプロフィールに貼るだけ。このページには <b>OGP（リンクカード）設定</b>入り。リンクを貼ると、タイトルと画像付きのカードで表示される。</p>
-      </div>
-      <div class="step">
-        <span class="num">4</span><h3>更新は差し替えるだけ</h3>
-        <p>誤字の修正やページの追加は、<b>ファイルを差し替えて再アップロード</b>すれば、同じURLのまま中身だけ更新可能。読者に新しいURLを伝え直す必要もなし。</p>
-      </div>
-    </div>
-    <div class="share-box">
-      <h3>読んでくれる人を増やそう!!</h3>
-      <div class="share-actions">
-        <button class="btn primary" id="shareBtn" type="button">シェアする</button>
-        <button class="btn" id="copyBtn" type="button">紹介文をコピー</button>
-        <span class="share-msg" id="shareMsg" role="status"></span>
-      </div>
-    </div>
-    <p class="src-note">※公開の際は、著者名「残飯処理パン」の表記と、このページのクレジットを残すこと。作品本文・画像の無断転載・再配布は禁止。</p>
-  </section>
 
 </main>
 
@@ -1614,39 +1578,6 @@ sheet.addEventListener('click', function(e){
 /* ---------- ビューア初期化 ---------- */
 setStatus('本編 全103ページをそのまま表示中。ボタン・スワイプ・ページ番号入力で移動できる。');
 showPage(1);
-</script>
-<script>
-/* ---------- シェア・紹介文コピー ---------- */
-var SHARE_TEXT = '『Can\'t ストップ 円陣ッ!!』公式サイト ― スターティングライトの熱血青春群像劇!! あらすじ・キャラクター・漫画・小説・設定資料を公開中。著・残飯処理パン';
-var shareMsg = document.getElementById('shareMsg');
-function copyShareText(done){
-  function fallback(){
-    var ta = document.createElement('textarea');
-    ta.value = SHARE_TEXT;
-    ta.style.position = 'fixed'; ta.style.opacity = '0';
-    document.body.appendChild(ta);
-    ta.select();
-    try { document.execCommand('copy'); done(true); } catch(e){ done(false); }
-    document.body.removeChild(ta);
-  }
-  if(navigator.clipboard && navigator.clipboard.writeText){
-    navigator.clipboard.writeText(SHARE_TEXT).then(function(){ done(true); }, fallback);
-  } else { fallback(); }
-}
-document.getElementById('shareBtn').addEventListener('click', function(){
-  if(navigator.share){
-    navigator.share({title: document.title, text: SHARE_TEXT}).catch(function(){});
-  } else {
-    copyShareText(function(ok){
-      shareMsg.textContent = ok ? '紹介文をコピーした。SNSに貼って使って。' : 'コピーできなかった。';
-    });
-  }
-});
-document.getElementById('copyBtn').addEventListener('click', function(){
-  copyShareText(function(ok){
-    shareMsg.textContent = ok ? '紹介文をコピーした!' : 'コピーできなかった。';
-  });
-});
 </script>
 <script>
 /* ---------- トップバー（ロゴ＋ナビ）の開閉 ----------
