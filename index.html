@@ -1107,7 +1107,7 @@
     <div class="sec-head"><h2>漫画</h2><span class="en">MANGA ― 全3巻</span></div>
     <p class="lead">
       漫画版『Can't ストップ 円陣ッ!!』、<b>全3巻</b>。各巻の表紙は、レーサーとしての「現在」と、かつての姿「過去」を一枚に収めたデザイン。
-      第1巻、<b>試し読み先行公開中</b>――本編のほんの一部、冒頭8ページの公開。第2巻・第3巻、近日公開。
+      第1巻、<b>試し読み先行公開中</b>――本編のほんの一部、冒頭11ページの公開。第2巻・第3巻、近日公開。
     </p>
 
     <div class="manga-vols">
@@ -1117,7 +1117,7 @@
           <img src="assets/manga/cover-gear.jpg" alt="漫画版 第1巻の表紙 ― 倉地義亜（GEAR）。左半分はレーシングスーツ姿の現在、右半分はモデル時代の過去" loading="lazy" />
         </div>
         <h3>第1巻 <span class="v-code">GEAR</span></h3>
-        <p>倉地義亜がサーキットへ招かれる、物語のはじまり。冒頭8ページを試し読み公開中。</p>
+        <p>倉地義亜がサーキットへ招かれる、物語のはじまり。冒頭11ページを試し読み公開中。</p>
         <div class="v-actions"><a class="btn primary" href="#manga-reader">試し読みする</a></div>
       </article>
 
@@ -1141,7 +1141,7 @@
     </div>
 
     <div class="manga-reader-wrap" id="manga-reader">
-      <h3 class="serif" style="font-size:1.25rem;margin:0 0 .8rem">第1巻 試し読み（全8ページ）</h3>
+      <h3 class="serif" style="font-size:1.25rem;margin:0 0 .8rem">第1巻 試し読み（全11ページ）</h3>
       <div class="viewer-shell" id="mViewerShell">
         <div class="viewer-status" id="mViewerStatus" role="status"></div>
 
@@ -1672,8 +1672,8 @@ showPage(1);
 </script>
 <script>
 /* ============================================================
-   漫画リーダー（第1巻 試し読み・全8ページ）
-   画像は assets/manga/mp-001.jpg 〜 mp-008.jpg。
+   漫画リーダー（第1巻 試し読み・全11ページ）
+   画像は assets/manga/mp-001.jpg 〜 mp-011.jpg。
    進行方向は漫画式（右から左）：左ボタン／←キー＝次のページ。
    ============================================================ */
 var mSheet      = document.getElementById('mSheet');
@@ -1689,7 +1689,7 @@ var mZoomLabel  = document.getElementById('mZoomLabel');
 var mPrevBtns   = [document.getElementById('mPrevBtn'), document.getElementById('mPrevBtn2')];
 var mNextBtns   = [document.getElementById('mNextBtn'), document.getElementById('mNextBtn2')];
 
-var mTotalPages = 8;
+var mTotalPages = 11;
 var mCurrentPage = 1;
 var mZoom = 1.0;
 var mLoadToken = 0;
@@ -1788,7 +1788,7 @@ mSheet.addEventListener('click', function(e){
   var x = (e.clientX - r.left) / r.width;
   if(x < 0.22) mGoNext(); else if(x > 0.78) mGoPrev();
 });
-mSetStatus('第1巻の冒頭8ページを試し読み公開中。左ボタン（←）で次のページへ進む。');
+mSetStatus('第1巻の冒頭11ページを試し読み公開中。左ボタン（←）で次のページへ進む。');
 mShowPage(1);
 
 /* ---------- キーボード操作（小説・漫画リーダー共通） ----------
